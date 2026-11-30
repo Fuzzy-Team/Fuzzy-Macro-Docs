@@ -7,7 +7,7 @@
 * [How to Install](getting-started/how-to-install.md)
 * [Video - Installation Tutorial](getting-started/video-installation-tutorial.md)
 * [Migrating from Existance Macro (macOS)](getting-started/migrating-from-existance-macro.md)
-* [Reinstall macro (macOS)](getting-started/reinstall-macro.md)
+* [Reinstall macro](getting-started/reinstall-macro.md)
 
 ## System Settings
 
