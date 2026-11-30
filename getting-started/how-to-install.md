@@ -20,12 +20,12 @@ Command:
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Fuzzy-Team/macro-auto-install/refs/heads/main/macos/install.command)"
 ```
 
-## Installing on Windows:
+## Installing on Windows (beta):
 
 Open up PowerShell (as Administrator) and paste this command:
 
 ```ps1
-& ([ScriptBlock]::Create((irm "https://raw.githubusercontent.com/Fuzzy-Team/macro-auto-install/refs/heads/main/windows/install.ps1")))
+& ([ScriptBlock]::Create((irm "https://raw.githubusercontent.com/Fuzzy-Team/macro-auto-install/refs/heads/main/windows/install.ps1"))) main
 ```
 
 {% hint style="success" %}

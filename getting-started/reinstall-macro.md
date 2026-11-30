@@ -43,5 +43,5 @@ And then provide a commit ID/beta tester ID to roll back your macro to that vers
 Open PowerShell (as Administrator) and run the installer again. It keeps your profiles, patterns and data, and sends the old folder to the Recycle Bin.
 
 ```ps1
-& ([ScriptBlock]::Create((irm "https://raw.githubusercontent.com/Fuzzy-Team/macro-auto-install/refs/heads/main/windows/install.ps1")))
+& ([ScriptBlock]::Create((irm "https://raw.githubusercontent.com/Fuzzy-Team/macro-auto-install/refs/heads/main/windows/install.ps1"))) main
 ```
