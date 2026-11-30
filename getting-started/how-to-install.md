@@ -17,7 +17,7 @@ To install, open Terminal and paste this command.
 Command:
 
 ```bash
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Fuzzy-Team/macro-auto-install/refs/heads/main/fuzzy_installer.command)"
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Fuzzy-Team/macro-auto-install/refs/heads/main/macos/install.command)"
 ```
 
 ## Installing on Windows (beta):
@@ -25,12 +25,8 @@ Command:
 Open up PowerShell (as Administrator) and paste this command:
 
 ```ps1
-& ([ScriptBlock]::Create((irm "https://raw.githubusercontent.com/Fuzzy-Team/macro-auto-install/refs/heads/main/windows/installmacrob.ps1")))
+& ([ScriptBlock]::Create((irm "https://raw.githubusercontent.com/Fuzzy-Team/macro-auto-install/refs/heads/main/windows/install.ps1"))) main
 ```
-
-{% hint style="warning" %}
-Windows is not yet 100% working or supported. More info here: [https://discord.gg/c4XM7XJjrP](https://discord.gg/c4XM7XJjrP)
-{% endhint %}
 
 {% hint style="success" %}
 After running the installer, go through the remaining pages; all pages before the Discord setup section are mandatory. If the installer stops with an error, fix the error it shows and run the command again. **The rest of the pages do not need to be done if you have used Existance Macro previously.**

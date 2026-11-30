@@ -4,34 +4,44 @@ description: >-
   updates that were buggy.
 ---
 
-# Reinstall macro (macOS)
+# Reinstall macro
 
-{% hint style="danger" %}
-Please note: this command will act like you are migrating from existance macro, even though this is not true please play pretend for me.
-{% endhint %}
+## macOS
 
-**This is just the same command as migrating from Existance Macro**
+Running the installer again reinstalls the macro. Your profiles, patterns and data are kept, and the old folder goes to the Trash.
 
-To do so, open Terminal and paste this command.
-
-Command:
+Open Terminal and paste this command:
 
 ```bash
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Fuzzy-Team/macro-auto-install/refs/heads/main/migrate_from_existance.command)"
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Fuzzy-Team/macro-auto-install/refs/heads/main/macos/install.command)"
+```
+
+### Macro is not in Downloads
+
+The installer reinstalls the macro in your Downloads folder. If your Fuzzy Macro folder is somewhere else, use the migrate command instead. It asks you to pick your macro folder.
+
+```bash
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Fuzzy-Team/macro-auto-install/refs/heads/main/macos/migrate_from_existance.command)"
 ```
 
 {% hint style="warning" %}
 **PLEASE make sure you select the folder of your old macro folder when prompted by Finder.**
 {% endhint %}
 
-
-
-## Reinstall old version
+### Reinstall old version
 
 If you need to, for whatever reason, reinstall an old version, you can run this command:
 
 ```bash
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Fuzzy-Team/macro-auto-install/refs/heads/main/update_from_commit.command)"
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Fuzzy-Team/macro-auto-install/refs/heads/main/macos/update_from_commit.command)"
 ```
 
 And then provide a commit ID/beta tester ID to roll back your macro to that version. You can get a tester ID from the Discord server.
+
+## Windows
+
+Open PowerShell (as Administrator) and run the installer again. It keeps your profiles, patterns and data, and sends the old folder to the Recycle Bin.
+
+```ps1
+& ([ScriptBlock]::Create((irm "https://raw.githubusercontent.com/Fuzzy-Team/macro-auto-install/refs/heads/main/windows/install.ps1"))) main
+```
