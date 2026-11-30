@@ -1,0 +1,17 @@
+# Rebuilds fuzzymacro.com whenever the docs change, so the website never falls behind GitBook.
+# Needs a VERCEL_DEPLOY_HOOK repository secret: a Vercel deploy hook URL for the website project's main branch.
+name: Deploy website
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger website rebuild
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: curl -fsS -X POST "$HOOK"
