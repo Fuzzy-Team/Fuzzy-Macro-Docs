@@ -15,7 +15,7 @@ How to use this book
 
 * Use the left-hand navigation to browse sections.
 * Start with the Getting Started guide if you're new.
-* Search for keywords using the GitBook search bar.
+* Use the search bar at the top to find a page by keyword.
 
 Contributing
 
