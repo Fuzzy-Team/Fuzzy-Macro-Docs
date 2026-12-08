@@ -1,3 +1,7 @@
+---
+description: Share a live view of your screen to Discord from Fuzzy Macro using cloudflared on macOS or Windows.
+---
+
 # Stream setup
 
 Fuzzy Macro can share a live view of your screen through a temporary link. The link is sent to Discord when the stream starts.

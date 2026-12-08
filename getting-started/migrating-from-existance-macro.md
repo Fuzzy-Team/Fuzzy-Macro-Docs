@@ -1,3 +1,7 @@
+---
+description: Switch from Existance Macro to Fuzzy Macro on macOS with one Terminal command that reads your old macro folder.
+---
+
 # Migrating from Existance Macro
 
 **Moving from Existance Macro:**

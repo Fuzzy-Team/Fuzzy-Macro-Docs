@@ -1,3 +1,7 @@
+---
+description: Create a Discord bot for Fuzzy Macro to get notifications and control the macro remotely with slash commands.
+---
+
 # Discord Bot Setup
 
 {% hint style="success" %}

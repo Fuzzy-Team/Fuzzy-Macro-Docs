@@ -1,5 +1,5 @@
 ---
-description: This is how to install the macro on macOS or Windows.
+description: Install Fuzzy Macro on macOS or Windows (beta) with one command, or follow the manual install steps.
 ---
 
 # How to Install

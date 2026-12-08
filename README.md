@@ -1,14 +1,18 @@
+---
+description: Guides for installing, setting up and troubleshooting Fuzzy Macro, the free Bee Swarm Simulator macro for macOS and Windows.
+---
+
 # Welcome to Fuzzy Macro Docs
 
 Welcome! This documentation site provides everything you need to install, configure, and use the Fuzzy Macro.
 
 Quick links
 
-* [Getting Started](https://app.gitbook.com/s/Kl9fPF4X0qmFDF4j0rMB/getting-started)
-* [System Settings](https://app.gitbook.com/s/Kl9fPF4X0qmFDF4j0rMB/system-settings)
-* [Macro Settings](https://app.gitbook.com/s/Kl9fPF4X0qmFDF4j0rMB/macro-settings)
-* [Common Fixes](https://app.gitbook.com/s/Kl9fPF4X0qmFDF4j0rMB/common-fixes)
-* [Discord Setup](https://app.gitbook.com/s/Kl9fPF4X0qmFDF4j0rMB/discord-setup)
+* [Getting Started](getting-started/how-to-install.md)
+* [System Settings](system-settings/display-settings.md)
+* [Macro Settings](macro-settings/important-settings.md)
+* [Common Fixes](common-fixes/terminal-permissions.md)
+* [Discord Setup](discord-setup/discord-bot-setup.md)
 * [**Our NEW Website**](https://fuzzymacro.com/)
 
 How to use this book

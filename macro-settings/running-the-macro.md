@@ -1,3 +1,7 @@
+---
+description: Start Fuzzy Macro on macOS or Windows, what to check first, and how to fix errors when it won't open.
+---
+
 # Running the Macro
 
 **Before you start the macro, make sure you have done the following things:**

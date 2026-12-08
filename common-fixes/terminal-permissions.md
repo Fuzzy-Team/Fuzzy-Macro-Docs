@@ -1,7 +1,5 @@
 ---
-description: >-
-  This could be the solution if the macro is failing to detect what is on
-  screen.
+description: Give Terminal the macOS permissions Fuzzy Macro needs. Try this first if the macro can't see what's on screen.
 ---
 
 # Terminal Permissions

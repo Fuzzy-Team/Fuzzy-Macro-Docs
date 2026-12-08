@@ -1,5 +1,5 @@
 ---
-description: The tools on the Tools tab, what each one does, and how to start and stop them.
+description: Fuzzy Macro's standalone tools, including the auto clicker, what each one does and how to start and stop them.
 ---
 
 # Standalone tools

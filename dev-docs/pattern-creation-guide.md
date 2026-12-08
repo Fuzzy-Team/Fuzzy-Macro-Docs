@@ -1,7 +1,5 @@
 ---
-description: >-
-  This guide explains how to create custom gathering patterns for the Fuzzy
-  Macro.
+description: Write custom gathering patterns for Fuzzy Macro to control how your character moves in a field.
 ---
 
 # Pattern Creation Guide

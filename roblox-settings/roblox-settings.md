@@ -1,3 +1,7 @@
+---
+description: The Roblox camera, movement and display settings to use when running Fuzzy Macro in Bee Swarm Simulator.
+---
+
 # Roblox Settings
 
 Make sure your Roblox settings are set as follows:

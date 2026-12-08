@@ -1,3 +1,7 @@
+---
+description: Turn off macOS Game Mode for Roblox on macOS 14 Sonoma or later, and what to do if it keeps turning back on.
+---
+
 # Disable game mode
 
 {% hint style="warning" %}

@@ -1,5 +1,5 @@
 ---
-description: This guide explains how to create custom navigation paths for the Fuzzy Macro.
+description: Write custom navigation paths for Fuzzy Macro to move your character between places in Bee Swarm Simulator.
 ---
 
 # Path Creation Guide

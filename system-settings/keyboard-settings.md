@@ -1,10 +1,8 @@
 ---
-description: >-
-  This should be automatically set by the install script, but it is good to
-  double check.
+description: Add and select the ABC input source on macOS so Fuzzy Macro's key presses work in Roblox.
 ---
 
-# Keyboard
+# Keyboard Settings
 
 Make sure that you have the ABC input source added and selected.
 

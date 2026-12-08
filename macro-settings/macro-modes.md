@@ -1,5 +1,5 @@
 ---
-description: What each macro mode runs, and why an enabled task may be skipped.
+description: What each Fuzzy Macro mode runs, the order tasks run in, and why an enabled task may be skipped.
 ---
 
 # Macro modes and task order

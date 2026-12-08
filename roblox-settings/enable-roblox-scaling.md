@@ -1,8 +1,8 @@
 ---
-description: For Macs with built-in cameras.
+description: On Macs with a built-in camera notch, turn on Roblox's scale-to-fit option so the macro sees the full game window.
 ---
 
-# Disable Roblox scaling
+# Enable Roblox scaling
 
 {% hint style="warning" %}
 **This step is not applicable for all Macs. If you do not see the option described below, you can skip this step. It mainly applies to Macs with built-in (embedded) cameras.**
