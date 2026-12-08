@@ -1,3 +1,7 @@
+---
+description: Send Fuzzy Macro notifications to a Discord channel with a webhook, and when to use a bot instead.
+---
+
 # Discord Webhook Setup
 
 {% hint style="warning" %}

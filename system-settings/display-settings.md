@@ -1,3 +1,7 @@
+---
+description: Screen resolutions and color settings Fuzzy Macro needs to detect what's on screen in Bee Swarm Simulator.
+---
+
 # Display Settings
 
 ## Display Resolutions

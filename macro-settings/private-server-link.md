@@ -1,3 +1,7 @@
+---
+description: Add your Bee Swarm Simulator private server link to Fuzzy Macro so it can rejoin your server.
+---
+
 # Private Server Link
 
 {% stepper %}

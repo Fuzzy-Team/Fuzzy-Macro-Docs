@@ -1,3 +1,7 @@
+---
+description: Set your movespeed, hive slot and sprinkler before running Fuzzy Macro, and turn off Game Mode.
+---
+
 # Important settings
 
 

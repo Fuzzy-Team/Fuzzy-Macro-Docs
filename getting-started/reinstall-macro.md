@@ -1,7 +1,5 @@
 ---
-description: >-
-  This will keep your settings and patterns; this is mostly used to undo beta
-  updates that were buggy.
+description: Reinstall Fuzzy Macro without losing your profiles, patterns or data. Useful for undoing a buggy beta update.
 ---
 
 # Reinstall macro

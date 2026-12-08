@@ -1,5 +1,5 @@
 ---
-description: What to send when you ask for help, and what the macro does when Roblox will not let it back in.
+description: Export a debug folder when asking for help with Fuzzy Macro, and what the macro does when Roblox won't let it back in.
 ---
 
 # Troubleshooting and getting support

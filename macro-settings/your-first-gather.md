@@ -1,5 +1,5 @@
 ---
-description: Set up a gather field, choose how the macro gets there and back, and know what each option does.
+description: Set up a gather field in Fuzzy Macro, choose how it gets there and back, and learn what each option does.
 ---
 
 # Your first gather

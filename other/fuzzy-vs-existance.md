@@ -1,5 +1,5 @@
 ---
-description: Please note that this comparison is constantly updating.
+description: How Fuzzy Macro compares to Existance Macro, feature by feature, for Bee Swarm Simulator on macOS and Windows.
 ---
 
 # Fuzzy Macro vs Existance Macro

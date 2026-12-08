@@ -1,3 +1,7 @@
+---
+description: Watch a video walkthrough of installing Fuzzy Macro on macOS.
+---
+
 # Video - Installation Tutorial
 
 ## macOS Tutorial:

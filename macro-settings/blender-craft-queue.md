@@ -1,5 +1,5 @@
 ---
-description: Choose what the blender crafts, how many, and how many times.
+description: Choose what Fuzzy Macro's blender crafts, how many, and how many times.
 ---
 
 # Blender craft queue

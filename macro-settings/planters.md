@@ -1,5 +1,5 @@
 ---
-description: Choose a planter mode, set when planters are harvested, and keep nectar up with Auto planters.
+description: Set up planters in Fuzzy Macro. Pick manual or auto mode, set harvest timing and keep your nectars up.
 ---
 
 # Set up and maintain planters
