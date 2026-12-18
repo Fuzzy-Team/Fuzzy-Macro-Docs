@@ -78,4 +78,4 @@ The **...** menu has everything else:
 
 ## Remote Access
 
-The **Remote Access** tab links an instance to Fuzzy Remote so you can control and watch the macro from your phone or another computer. See [Fuzzy Remote](fuzzy-remote.md) for setup.
+The **Remote Access** tab links this computer and all of its instances to Fuzzy Remote so you can control and watch the macro from your phone or another computer. See [Fuzzy Remote](fuzzy-remote.md) for setup.

@@ -4,7 +4,7 @@ description: Pair Fuzzy Macro with Fuzzy Remote to start, stop and watch the mac
 
 # Fuzzy Remote
 
-Fuzzy Remote is a web dashboard at [dashboard.fuzzymacro.com](https://dashboard.fuzzymacro.com). Once you pair an instance, you can start and stop the macro, watch its stream, read its logs and see live reports without touching your computer or using Discord commands. It works the same on your phone.
+Fuzzy Remote is a web dashboard at [dashboard.fuzzymacro.com](https://dashboard.fuzzymacro.com). Once you pair a computer, you can start and stop the macro, watch its stream, read its logs and see live reports without touching your computer or using Discord commands. It works the same on your phone.
 
 {% hint style="warning" %}
 Fuzzy Remote is in beta and invite only. To get access, join the Discord and DM Logan. Slots are limited.
@@ -12,14 +12,16 @@ Fuzzy Remote is in beta and invite only. To get access, join the Discord and DM 
 
 ## What you need
 
-- The [Fuzzy Macro Launcher](fuzzy-macro-launcher.md), version 0.7.3 or newer. Remote runs through the launcher, not Fuzzy Macro itself.
-- Fuzzy Macro 1.4.1d or newer on the instance you pair, so the two can link up
+- The [Fuzzy Macro Launcher](fuzzy-macro-launcher.md), version 0.7.4 or newer. Remote runs through the launcher, not Fuzzy Macro itself.
+- Fuzzy Macro 1.4.1d or newer on the instances you want to control, so they can link up
 - An invited account on the dashboard
+
+You pair a whole computer, not one instance. Every instance in the launcher on that computer shows up on the dashboard, where they're called profiles, and they all share the same access settings.
 
 ## Choose what to share
 
-1. In the launcher, open **Remote Access** and pick the instance.
-2. Tick what the dashboard can see and do:
+1. In the launcher, open **Remote Access**.
+2. Tick what the dashboard can see and do on this computer:
    - **Allow remote controls** lets you launch, start, pause and stop the macro.
    - **Show live stream to owner**
    - **Share interactive reports**
@@ -29,42 +31,40 @@ Fuzzy Remote is in beta and invite only. To get access, join the Discord and DM 
 
 ![The Remote Access tab in the launcher](../.gitbook/assets/launcher-remote-access.png)
 
-## Pair the instance
+## Pair the computer
 
-1. In **Remote Access**, press **Pair Remote**. Keep or change the device name.
+1. In **Remote Access**, press **Pair Remote**.
 2. Press **Open Dashboard** and sign in.
 
-   ![The Pair Remote dialog in the launcher](../.gitbook/assets/launcher-pair-remote.png)
+   ![The Pair this computer dialog in the launcher](../.gitbook/assets/launcher-pair-remote.png)
 
-3. On the dashboard, open **Devices** and press **+ Pair device**.
+3. On the dashboard, open **Devices** and press **+ Pair computer**.
 4. Complete the Cloudflare check and copy the one-time code. It expires after five minutes.
 
-   ![Pair a device on the dashboard](../.gitbook/assets/remote-pair-device.png)
+   ![Pair a computer on the dashboard](../.gitbook/assets/remote-pair-device.png)
 
 5. Back in the launcher, paste the code into **Pairing code** and press **Pair**.
-6. Close the dialog on the dashboard and refresh. The instance now shows on the Devices page.
+6. Close the dialog on the dashboard and refresh. The computer and all of its instances now show on the Devices page.
 
-Pairing replaces any key the instance had before. To unpair it, press **Revoke** next to it on the Devices page.
+Pairing again replaces the computer's previous key. If you paired single instances with an older launcher, pair the computer again with a new code. The old pairings are removed.
 
 ## Overview
 
-Overview totals honey earned, honey per hour, macro time and active instances across everything you've paired. Below that is each computer with its instances and the latest activity.
+Overview totals honey earned, honey per hour, macro time and how many profiles are running across every computer you've paired. Below that is each computer with its profiles and the latest activity.
 
-![Overview with a closed instance and its Launch button](../.gitbook/assets/remote-overview-launch.png)
+![Overview with two paired computers](../.gitbook/assets/remote-overview.png)
 
-The button on each instance changes with its state:
+The button on each profile changes with its state:
 
 - **Launch** opens Fuzzy Macro when it's closed. The launcher on that computer does the opening.
 - **Start** starts the macro once it's open.
 - **Pause** and **Stop** show while it runs.
 
-The **...** menu jumps to that instance's reports, stream or activity, edits it, or closes the macro.
+Each computer runs one profile at a time. While one is open, the others on that computer say "Close Macro to switch profiles".
 
-![The ... menu for an instance](../.gitbook/assets/remote-overview-menu.png)
+The **...** menu edits the profile. While the macro is open it also jumps to that profile's reports, stream or activity, and can close the macro.
 
-While the macro runs, each instance shows what it's doing, such as "gather · pine tree" or "travelling · hive".
-
-![Overview with the macro running](../.gitbook/assets/remote-overview-running.png)
+While the macro runs, each profile shows what it's doing, such as "gather · pine tree" or "travelling · hive". Use **Search profiles** to find one when you have a lot.
 
 ## Activity
 
@@ -107,8 +107,10 @@ You can also **Disable stream**, **Hide stream**, or **Rotate viewing link** to 
 
 ## Devices
 
-Devices lists every paired instance grouped by computer. Each one shows its status, launcher and macro versions, and what it shares. Use **Details**, **Edit** or **Revoke** to manage it. To change what an instance shares or who can view it, use **Remote Access** in the launcher.
+Devices lists every paired computer with its profiles. Each profile shows its status, launcher version and what it shares, with **Details** and **Edit** to manage it. To change what a computer shares or who can view it, use **Remote Access** in the launcher.
 
-If an instance's macro is too old, it shows "Macro update available" and some features stay off until you update, such as task details and rotating the stream link.
+**Disconnect computer** unpairs that computer and removes all of its profiles from the dashboard. Pair it again to bring them back.
+
+If a profile's macro is too old, it shows "Macro update available" and some features stay off until you update, such as task details and rotating the stream link.
 
 ![The Devices page](../.gitbook/assets/remote-devices.png)
