@@ -31,6 +31,11 @@
 * [Blender craft queue](macro-settings/blender-craft-queue.md)
 * [Standalone tools](macro-settings/standalone-tools.md)
 
+## Launcher and Remote
+
+* [Fuzzy Macro Launcher](launcher-and-remote/fuzzy-macro-launcher.md)
+* [Fuzzy Remote](launcher-and-remote/fuzzy-remote.md)
+
 ## Common Fixes
 
 * [Terminal Permissions (macOS)](common-fixes/terminal-permissions.md)
