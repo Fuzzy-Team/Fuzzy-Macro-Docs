@@ -5,6 +5,10 @@ description: Give Terminal the macOS permissions Fuzzy Macro needs. Try this fir
 # Terminal Permissions
 
 {% hint style="info" %}
+This page is for the command-line installer. If you use the [Fuzzy Macro Launcher](../launcher-and-remote/fuzzy-macro-launcher.md), manage permissions there instead (**Settings > Setup > Open Setup**).
+{% endhint %}
+
+{% hint style="info" %}
 If you don't see Terminal in the list of apps, you can add it by clicking the "+" button under the list and selecting Terminal from Applications -> Utilities.
 {% endhint %}
 
