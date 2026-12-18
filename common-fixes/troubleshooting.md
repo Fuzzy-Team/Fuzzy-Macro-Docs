@@ -57,4 +57,4 @@ Imported profiles never include webhook links, the Discord bot token, notificati
 
 ## Permission problems
 
-If the macro will not start, or clicks and keys do nothing, see [Terminal Permissions (macOS)](terminal-permissions.md).
+If the macro will not start, or clicks and keys do nothing, reopen permission setup in the [Fuzzy Macro Launcher](../launcher-and-remote/fuzzy-macro-launcher.md) (**Settings > Setup > Open Setup**). If you use the command-line installer, see [Terminal Permissions (macOS)](terminal-permissions.md).

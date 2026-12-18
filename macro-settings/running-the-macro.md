@@ -12,6 +12,12 @@ description: Start Fuzzy Macro on macOS or Windows, what to check first, and how
 * Claim a hive before starting the macro
 * Pick a macro mode on the Home tab (Normal, Alt, Field, Quest, Bug Run, Boost, Resources or Vic Hop)
 
+## Fuzzy Macro Launcher (recommended)
+
+Open the [Fuzzy Macro Launcher](../launcher-and-remote/fuzzy-macro-launcher.md), select your instance, and press **Launch**.
+
+If you installed with the command-line installer instead of the launcher, follow the steps for your operating system below.
+
 ## macOS:
 
 {% hint style="warning" %}
