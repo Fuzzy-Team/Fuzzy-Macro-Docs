@@ -46,13 +46,13 @@ You pair a whole computer, not one instance. Every instance in the launcher on t
 5. Back in the launcher, paste the code into **Pairing code** and press **Pair**.
 6. Close the dialog on the dashboard and refresh. The computer and all of its instances now show on the Devices page.
 
-Pairing again replaces the computer's previous key. If you paired single instances with an older launcher, pair the computer again with a new code. The old pairings are removed.
+Pairing again replaces the computer's previous key. After you update the launcher, restart any open Macro instance so it picks up the new connection. Your current pairing keeps working. If you paired single instances with an older launcher, pair the computer again with a new code. The old pairings are removed.
 
 ## Overview
 
 Overview totals honey earned, honey per hour, macro time and how many profiles are running across every computer you've paired. Below that is each computer with its profiles and the latest activity.
 
-![Overview with two paired computers](../.gitbook/assets/remote-overview.png)
+![Overview with one profile running](../.gitbook/assets/remote-overview.png)
 
 The button on each profile changes with its state:
 
@@ -64,7 +64,7 @@ Each computer runs one profile at a time. While one is open, the others on that 
 
 The **...** menu edits the profile. While the macro is open it also jumps to that profile's reports, stream or activity, and can close the macro.
 
-While the macro runs, each profile shows what it's doing, such as "gather · pine tree" or "travelling · hive". Use **Search profiles** to find one when you have a lot.
+While the macro runs, the profile shows its **Pause** and **Stop** buttons and what it's doing, such as "gather · pine tree" or "travelling · hive". Use **Search profiles** to find one when you have a lot.
 
 ## Activity
 
@@ -83,7 +83,7 @@ Reports are interactive versions of the hourly and session reports. Choose **Hou
 - How the time split between gathering, converting and other tasks
 - Bosses, bugs, vicious bees, quests and disconnects
 
-![An hourly report](../.gitbook/assets/remote-reports-hourly.png)
+![A live session report](../.gitbook/assets/remote-reports.png)
 
 Further down is buff uptime. Click a buff to show or hide it, and hover over a point to see every buff that was active then.
 
