@@ -39,13 +39,15 @@ Stay in your main account.
 
 1. Download the `.dmg` from the [RmacDP releases](https://github.com/Emanboiee/RmacDP/releases) and drag RmacDP into Applications.
 2. Open it. If macOS blocks it, press **Done**, go to **System Settings > Privacy & Security**, scroll to **Security** and press **Open Anyway**.
-3. Press **Grant Access** and allow RmacDP under Accessibility. If it asks you to relaunch, press **Relaunch**.
+3. Press **Grant Access** and allow RmacDP under Accessibility. On macOS 27.3, that setting is **System Settings > Privacy & Security > System & App Protection Override**. Use the **+** menu there to add RmacDP. If it asks you to relaunch, press **Relaunch**.
 {% endstep %}
 
 {% step %}
 ### Turn on Screen Sharing
 
 Press **Open Sharing** in RmacDP, or go to **System Settings > General > Sharing**. Turn on **Screen Sharing**, then press the **i** next to it and make sure the second account is allowed.
+
+Turn it on here, not with a Terminal command. Turning it on from Terminal can leave it unable to show or control the screen, and RmacDP then can't connect.
 
 ![Screen Sharing in the Sharing settings](../.gitbook/assets/second-account-screen-sharing.png)
 
@@ -76,7 +78,7 @@ On the **Connect** tab:
 
 ![RmacDP's Connect tab set to one 1920x1080 display, before Accessibility is allowed](../.gitbook/assets/second-account-rmacdp-connect.png)
 
-The second account's desktop opens in a window. If **Connect** is greyed out and you see **Shield Required**, go back and grant Accessibility.
+The second account's desktop opens in a window. If **Connect** is greyed out and you see **Shield Required**, go back and allow RmacDP's access.
 {% endstep %}
 
 {% step %}
@@ -103,7 +105,7 @@ If you want to save memory, use **Pause Video** in RmacDP. It stops drawing the 
 ## Roblox in both accounts at once
 
 {% hint style="warning" %}
-This part is experimental. RmacDP's own notes say macOS blocks Roblox from opening in both accounts. Fuzzy Macro tries to get around that by starting Roblox a different way, but nobody has confirmed that it works yet.
+This part is experimental. RmacDP's own notes say macOS blocks Roblox from opening in both accounts. Fuzzy Macro tries to get around that by starting Roblox a different way, and that worked in one short test on macOS 27.3. A long run hasn't been tested.
 {% endhint %}
 
 1. Open Roblox in your main account first.
@@ -116,6 +118,8 @@ If you also macro on your main account, use a separate copy of Fuzzy Macro there
 **Your screen goes black.** RmacDP tries to disconnect by itself if macOS turns off your built-in display. If the picture doesn't come back, hold the power button to force a restart. This has been reported when macroing on both accounts, so go back to one account if it happens to you.
 
 **Clicks and keys go to your main desktop, or do nothing.** Check that Fuzzy Macro in the second account is newer than 1.4.1d, and that it has its permissions. See [Troubleshooting](../common-fixes/troubleshooting.md).
+
+**RmacDP says "Failed to connect to server".** Turn Screen Sharing off and on again in **System Settings > General > Sharing**, then reconnect.
 
 **RmacDP says the account is already signed in.** Choose **Log Out & Reconnect** to get the 1920x1080 screen. It closes any apps open in that account.
 
