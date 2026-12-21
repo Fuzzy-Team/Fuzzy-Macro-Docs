@@ -30,6 +30,7 @@
 * [Set up and maintain planters](macro-settings/planters.md)
 * [Blender craft queue](macro-settings/blender-craft-queue.md)
 * [Standalone tools](macro-settings/standalone-tools.md)
+* [Run an alt in a second macOS account](macro-settings/second-macos-account.md)
 
 ## Launcher and Remote
 
