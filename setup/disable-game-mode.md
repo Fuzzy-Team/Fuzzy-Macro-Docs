@@ -17,7 +17,7 @@ For macOS 14.0+ (Sonoma) only
 
 _Sometimes it turns on by itself, so check regularly to make sure it's off. If you are unable to turn it off, try restarting your Mac._
 
-![](<../.gitbook/assets/image (12)>)
+![](../.gitbook/assets/setup/game-mode-menu.jpg)
 {% endstep %}
 
 {% step %}
@@ -27,7 +27,7 @@ Follow these steps to kill the gamepolicyd process in Activity Monitor:
 
 * Open Activity Monitor (Applications > Finder).
 
-![](<../.gitbook/assets/image (13)>)
+![](../.gitbook/assets/setup/open-activity-monitor.jpg)
 
 *   Press the magnifying-glass icon and search:
 
@@ -37,26 +37,26 @@ Follow these steps to kill the gamepolicyd process in Activity Monitor:
     gamepolicyd
     ```
 
-![](<../.gitbook/assets/image (14)>)
+![](../.gitbook/assets/setup/search-gamepolicyd.jpg)
 
 * Double-click the process (the only one shown) and ensure the process window appears as below:
 
-![](<../.gitbook/assets/image (15)>)
+![](../.gitbook/assets/setup/gamepolicyd-process.jpg)
 
 * Press the Quit button and choose Force Quit.
 
-![](<../.gitbook/assets/image (16)>)
+![](../.gitbook/assets/setup/gamepolicyd-force-quit.jpg)
 
 Alternatively:
 
 * Back on the search results, select gamepolicyd (click ONCE) and press the "x" in a hexagon in the upper-left to quit.
 
-![](<../.gitbook/assets/image (17)>)
+![](../.gitbook/assets/setup/gamepolicyd-stop-button.jpg)
 
 Note: gamepolicyd will start to back up after being force-quit (this is normal).
 
 * After force-quitting, you should be able to turn off Game Mode. Go to the upper-right and press the game controller icon.
 
-![](<../.gitbook/assets/image (18)>)
+![](../.gitbook/assets/setup/game-mode-off.jpg)
 {% endstep %}
 {% endstepper %}

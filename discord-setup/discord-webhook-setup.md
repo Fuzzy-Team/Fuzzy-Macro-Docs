@@ -32,7 +32,7 @@ Create or select the channel that should receive macro notifications. A private 
 
 Open the channel’s settings, select **Integrations**, then select **Webhooks**. Depending on your Discord layout, you may instead reach this from **Server Settings → Integrations**.
 
-> ![](<../.gitbook/assets/image (3).png>)
+> ![](../.gitbook/assets/discord/webhooks-list.png)
 {% endstep %}
 
 {% step %}
@@ -40,7 +40,7 @@ Open the channel’s settings, select **Integrations**, then select **Webhooks**
 
 Select **New Webhook**, give it a recognizable name, confirm its channel, and save. Choose **Copy Webhook URL**.
 
-> ![](<../.gitbook/assets/image (4).png>)
+> ![](../.gitbook/assets/discord/webhook-copy-url.png)
 {% endstep %}
 {% endstepper %}
 
@@ -53,7 +53,7 @@ Select **New Webhook**, give it a recognizable name, confirm its channel, and sa
 
 Webhook mode uses the Webhook URL as the default destination. The macro can attach screenshots, send reports, and apply the Discord ping options, but it cannot receive commands.
 
-> ![](<../.gitbook/assets/image (5).png>)
+> ![](../.gitbook/assets/discord/webhook-settings.png)
 
 ## Optional notification routing
 

@@ -10,7 +10,7 @@ There are mainly two different errors:
 
 **Error: Unidentified Developer**
 
-![](<../.gitbook/assets/image (1)>)
+![](../.gitbook/assets/troubleshooting/unidentified-developer.jpg)
 
 _The screenshot shows the old file name, `e_macro.command`. The file is now called `run_macro.command`._
 
@@ -18,7 +18,7 @@ To fix this, right-click `run_macro.command` and press Open.
 
 **Error: Could not verify it is free of malware**
 
-![](<../.gitbook/assets/image (2)>)
+![](../.gitbook/assets/troubleshooting/not-opened.png)
 
 {% stepper %}
 {% step %}

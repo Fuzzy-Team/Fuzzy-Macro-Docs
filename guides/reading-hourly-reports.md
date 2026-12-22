@@ -12,32 +12,32 @@ This walkthrough is written for Blue Hives in the mid and late game. To turn rep
 
 ## The basics
 
-![The basics: bubble bloat, overfilling and the parts of the report](../.gitbook/assets/guide-hourly-1.webp)
+![The basics: bubble bloat, overfilling and the parts of the report](../.gitbook/assets/guides/hourly-1.png)
 
 ## Honey per second
 
-![Reading honey per second charts](../.gitbook/assets/guide-hourly-2.webp)
+![Reading honey per second charts](../.gitbook/assets/guides/hourly-2.png)
 
 ## Backpack capacity
 
-![Reading capacity charts](../.gitbook/assets/guide-hourly-3.webp)
+![Reading capacity charts](../.gitbook/assets/guides/hourly-3.png)
 
 ## Overfilling and underfilling
 
-![Fixing overfilling and underfilling](../.gitbook/assets/guide-hourly-4.webp)
+![Fixing overfilling and underfilling](../.gitbook/assets/guides/hourly-4.png)
 
 ## Buff uptime
 
-![Reading buff uptime charts](../.gitbook/assets/guide-hourly-5.webp)
+![Reading buff uptime charts](../.gitbook/assets/guides/hourly-5.png)
 
 ## Fixing buff uptime
 
-![Fixing buff uptime](../.gitbook/assets/guide-hourly-6.webp)
+![Fixing buff uptime](../.gitbook/assets/guides/hourly-6.png)
 
 ## Uptime progression
 
-![Uptime progression by Polar Power](../.gitbook/assets/guide-hourly-7.webp)
+![Uptime progression by Polar Power](../.gitbook/assets/guides/hourly-7.png)
 
 ## Nectars and other buffs
 
-![Nectars and other buffs](../.gitbook/assets/guide-hourly-8.webp)
+![Nectars and other buffs](../.gitbook/assets/guides/hourly-8.png)

@@ -13,4 +13,4 @@ How to switch input sources:
 * Enable the "Show input menu in menu bar" checkbox.
 * From your menu bar, click the flag/language icon and switch to ABC.
 
-![](<../.gitbook/assets/image (19)>)
+![](../.gitbook/assets/setup/input-sources.jpg)

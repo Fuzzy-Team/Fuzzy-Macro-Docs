@@ -20,13 +20,13 @@ The `.zip` files on the same page are what the launcher uses to update itself.
 
 macOS blocks the launcher the first time you open it. This is expected. Press **Done**.
 
-![macOS says Fuzzy Macro Launcher.app was not opened](../.gitbook/assets/launcher-gatekeeper.png)
+![macOS says Fuzzy Macro Launcher.app was not opened](../.gitbook/assets/launcher/gatekeeper.png)
 
 1. Open **System Settings > Privacy & Security**.
 2. Scroll down to **Security**. Next to "Fuzzy Macro Launcher.app was blocked to protect your Mac", press **Open Anyway**.
 3. Press **Open Anyway** again in the prompt and enter your password.
 
-![Open Anyway in Privacy & Security](../.gitbook/assets/launcher-open-anyway.png)
+![Open Anyway in Privacy & Security](../.gitbook/assets/launcher/open-anyway.png)
 
 ## Set up permissions
 
@@ -41,7 +41,7 @@ On first launch the launcher walks you through the permissions Fuzzy Macro needs
 
 macOS 27.0 to 27.2 calls the first one **Device Control and Data Access**.
 
-![The Set up screen with every permission allowed](../.gitbook/assets/launcher-setup.png)
+![The Set up screen with every permission allowed](../.gitbook/assets/launcher/setup.png)
 
 ### macOS 27.3 and later
 
@@ -60,7 +60,7 @@ Fuzzy Macro 1.4.0 and older can't press keys or click on macOS 27.3 and later. U
 
 The launcher then looks for copies of Fuzzy Macro on your computer and lists them under **Instances**. If you don't have one yet, press **New Instance** to install Fuzzy Macro, or add a copy you already have from the **+** menu.
 
-![No instances yet, with the New Instance button](../.gitbook/assets/launcher-no-instances.png)
+![No instances yet, with the New Instance button](../.gitbook/assets/launcher/no-instances.png)
 
 You can reopen this screen any time from **Settings > Setup > Open Setup**.
 

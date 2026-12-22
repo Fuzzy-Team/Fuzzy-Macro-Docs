@@ -34,7 +34,7 @@ Save your work in both accounts before you connect, disconnect or restart.
 
 Open **System Settings > Users & Groups** and press **Add User...**. Pick **Standard** as the account type. The screenshots here use an account called `macro`.
 
-![The Add User button in Users & Groups](../.gitbook/assets/second-account-add-user.png)
+![The Add User button in Users & Groups](../.gitbook/assets/second-account/add-user.png)
 
 You don't need to sign in to it yet. If you do, restart your Mac before you connect with RmacDP.
 {% endstep %}
@@ -57,7 +57,7 @@ Press **Open Sharing** in RmacDP, or go to **System Settings > General > Sharing
 
 Turn it on here, not with a Terminal command. Turning it on from Terminal can leave it unable to show or control the screen, and RmacDP then can't connect.
 
-![Screen Sharing in the Sharing settings](../.gitbook/assets/second-account-screen-sharing.png)
+![Screen Sharing in the Sharing settings](../.gitbook/assets/second-account/screen-sharing.png)
 
 This also lets other devices on your network try to sign in to your Mac's screen, so use a strong password on both accounts.
 {% endstep %}
@@ -71,7 +71,7 @@ Open the **Settings** tab.
 * Keep **Forward system shortcuts in viewer** on, so F1 and F3 reach the second account.
 * Leave **Close the account's apps when I close its viewer** off. With it on, closing the window also closes the macro and Roblox.
 
-![RmacDP's Settings tab with idle sleep prevented and closing the account's apps turned off](../.gitbook/assets/second-account-rmacdp-settings.png)
+![RmacDP's Settings tab with idle sleep prevented and closing the account's apps turned off](../.gitbook/assets/second-account/rmacdp-settings.png)
 {% endstep %}
 
 {% step %}
@@ -95,7 +95,7 @@ On the **Connect** tab:
 3. Check that **Display 1** says **1920x1080**.
 4. Press **Connect**. The first time, RmacDP shows the same warnings as the top of this page.
 
-![RmacDP's Connect tab set to one 1920x1080 display, ready to connect](../.gitbook/assets/second-account-rmacdp-connect.png)
+![RmacDP's Connect tab set to one 1920x1080 display, ready to connect](../.gitbook/assets/second-account/rmacdp-connect.png)
 
 The second account's desktop opens in a window. If **Connect** is greyed out and you see **Shield Required**, go back and allow RmacDP's access.
 {% endstep %}
