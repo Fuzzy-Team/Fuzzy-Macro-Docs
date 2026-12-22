@@ -61,22 +61,12 @@ Make small adjustments (0.1-0.3 seconds) and re-test.
 
 ### Test with Different Move Speeds
 
-```python
-# Test with slower move speed
-self.setdat["movespeed"] = 12
-
-# Test with faster move speed
-self.setdat["movespeed"] = 24
-
-# If path fails, add speed adjustment: 
-moveSpeedFactor = 18 / self.setdat["movespeed"]
-self.keyboard.walk("w", 3.0 * moveSpeedFactor)
-```
+`self.keyboard.walk` already adjusts durations for your movespeed, so write times once and don't scale them yourself. Times are measured at a speed of 28. Set a different movespeed in Config to check your path.
 
 ### Use Screen Recording
 
-1. Enable screen recording/streaming in macro
-2. Record path execution
+1. Record your screen, or watch the stream
+2. Run the path
 3. Review frame-by-frame
 4. Identify exact failure point
 5. Adjust specific segment

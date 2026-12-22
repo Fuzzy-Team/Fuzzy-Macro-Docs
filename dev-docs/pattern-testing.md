@@ -236,7 +236,7 @@ Width 8 → Maximum repetitions
 Pattern errors appear in:
 
 * Terminal/console output
-* Discord webhook (if enabled): "Incompatible pattern"
+* Discord (if set up): "Gather Pattern Failed". The macro then uses `e_lol` for the rest of that gather
 
 **Common Errors**
 
@@ -272,7 +272,7 @@ Your pattern should work reasonably well in:
 
 ### Record and Review
 
-* Enable screen recording in macro settings
+* Record your screen with QuickTime or Xbox Game Bar
 * Record a full pattern cycle
 * Review footage to identify issues
 * Make adjustments based on observations

@@ -35,4 +35,6 @@ This part is experimental. RmacDP's own notes say macOS blocks Roblox from openi
 1. Open Roblox in your main account first.
 2. Start Fuzzy Macro in the second account and let it open Roblox for you. Opening Roblox by hand there won't work while your main account has it open.
 
+To have the two accounts work together, see [Running several accounts](../using-the-macro/multiple-accounts.md).
+
 If you also macro on your main account, use a separate copy of Fuzzy Macro there. Each account gets its own stream and report.

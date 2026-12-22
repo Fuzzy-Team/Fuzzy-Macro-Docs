@@ -102,6 +102,9 @@ Use this only if you want separate channels. Most people should leave every rout
 ## Troubleshooting
 
 * **`/ping` does not respond:** Make sure Delivery Mode includes Discord Bot, the token is current, the macro is running, and the bot has access to that channel.
+* **You're on an older macOS:** use `fuzz!ping` instead of `/ping`. See [Bot commands](bot-commands.md).
+* **Commands time out:** make sure no second copy of the macro is using the same bot token.
+* **No Channel ID box:** set **Delivery Mode** to **Use Discord Bot**.
 * **The slash commands are missing:** Confirm the bot was invited with both `bot` and `applications.commands`, then fully restart Discord. It may take a short time for Discord to refresh commands.
 * **Notifications do not arrive:** Confirm that Channel ID is numeric, has no extra spaces, and points to a channel the bot can view and send messages in.
 * **The macro prints “turn on Message Content Intent”:** Open the bot in the Discord Developer Portal, enable **Message Content Intent** under Privileged Gateway Intents, and restart the macro.

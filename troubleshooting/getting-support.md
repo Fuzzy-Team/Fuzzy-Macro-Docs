@@ -29,6 +29,9 @@ If the macro will not start, or clicks and keys do nothing, reopen permission se
 
 ## Other problems
 
-* [The macro won't open (macOS)](macro-wont-open.md)
+* [The macro won't open](macro-wont-open.md)
+* [Install and Python errors](install-errors.md)
+* [Walking to the wrong place](wrong-place.md)
+* [Gathering problems](gathering.md)
 * [Rejoining and join errors](rejoining.md)
 * [Importing a profile](../using-the-macro/importing-a-profile.md)

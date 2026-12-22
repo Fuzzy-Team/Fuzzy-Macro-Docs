@@ -171,34 +171,3 @@ result = run(self)
 * Travels to the spot where Vicious Bee spawns in Rose Field
 * Stops with `False` if Vicious Bee is not summoned
 * Runs the kill pattern and returns whether Vicious Bee was defeated
-
-## Example 8: Move Speed Adjusted Path
-
-**File:** `paths/cannon_to_field/mountain_top.py`
-
-```python
-# Navigate to Mountain Top (far field)
-# Adjusts for different move speed settings
-
-# Calculate move speed adjustment
-moveSpeedFactor = 18 / self.setdat["movespeed"]
-
-# Long journey with speed adjustment
-self.keyboard.walk("w", 8.0 * moveSpeedFactor)
-self.keyboard.walk("d", 3.0 * moveSpeedFactor)
-self.keyboard.walk("w", 5.0 * moveSpeedFactor)
-
-# Climb mountain
-for _ in range(5):
-    self.keyboard.walk("w", 1.5 * moveSpeedFactor)
-    sleep(0.2)
-
-# Final positioning
-self.keyboard. walk("w", 2.0 * moveSpeedFactor)
-```
-
-**How it works:**
-
-* Calculates scaling factor based on move speed
-* All walk durations scale proportionally
-* Works correctly regardless of speed settings

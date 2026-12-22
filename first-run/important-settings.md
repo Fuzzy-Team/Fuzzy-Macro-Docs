@@ -15,7 +15,7 @@ To check your movespeed, open the BSS settings panel and scroll down until you f
 {% step %}
 ### Ensure your preferred hive slot is correct (do this every time you run the macro).
 
-Go to Config -> Bee Swarm -> Hive and check Preferred Hive Slot. The macro claims that hive first, and takes the open hive closest to it if it is taken.
+Go to Config -> Bee Swarm -> Hive and check Preferred Hive Slot. The macro claims that hive first, and if it is taken, takes the open hive closest to the red cannon (the lowest number).
 {% endstep %}
 
 {% step %}

@@ -8,7 +8,7 @@ If you prefer not to use the launcher, you can still install Fuzzy Macro from a 
 
 ## macOS
 
-The installer works on macOS 10.12 and newer, on both Apple silicon and Intel Macs.
+The installer needs macOS 13 or newer on Apple silicon Macs, and macOS 10.12 or newer on Intel Macs.
 
 To install, open Terminal and paste this command.
 

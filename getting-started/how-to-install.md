@@ -6,6 +6,10 @@ description: Install Fuzzy Macro on macOS or Windows using the Fuzzy Macro Launc
 
 Coming from Existance Macro on macOS? Follow [Migrating from Existance Macro](migrating-from-existance-macro.md) instead.
 
+## Requirements
+
+macOS 13 or newer on Apple silicon, macOS 10.12 or newer on Intel, or Windows (beta).
+
 ## Fuzzy Macro Launcher (recommended)
 
 The [Fuzzy Macro Launcher](../launcher/fuzzy-macro-launcher.md) is the easiest way to install, update, and run Fuzzy Macro on macOS and Windows. It also handles permissions, schedules, repairs, backups, and multiple instances from one window.

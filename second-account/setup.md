@@ -22,7 +22,7 @@ Save your work in both accounts before you connect, disconnect or restart.
 ## What you need
 
 * An Apple silicon Mac on macOS 13.5 or later
-* Fuzzy Macro 1.4.1
+* A Fuzzy Macro build newer than 1.4.1d. No release has this yet, so enter `latest` under [Beta Testing](../using-the-macro/updates.md)
 * A second Roblox account
 * An admin password for your Mac
 
@@ -110,7 +110,7 @@ Do all of this inside the RmacDP window.
 3. Go through [Keyboard Settings](../setup/keyboard-settings.md) and [Roblox Settings](../setup/roblox-settings.md) again. Your main account's settings don't carry over.
 4. Open Roblox and sign in to your alt. If Roblox won't open, close it in your main account first.
 5. Turn off Game Mode. While Roblox is open, click the Game Mode icon in the menu bar and turn it off. With it on, the macro can land in the wrong field.
-6. Leave **Config > App Settings > Display > Use 1080p virtual display** off. RmacDP already gives you a 1920x1080 screen.
+6. Leave **Config > App Settings > Display > Use virtual display** off. RmacDP already gives you a 1920x1080 screen.
 {% endstep %}
 {% endstepper %}
 
