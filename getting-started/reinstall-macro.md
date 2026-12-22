@@ -6,7 +6,7 @@ description: Reinstall Fuzzy Macro without losing your profiles, patterns or dat
 
 ## Fuzzy Macro Launcher (recommended)
 
-If you use the [Fuzzy Macro Launcher](../launcher-and-remote/fuzzy-macro-launcher.md), select your instance and open its **...** menu:
+If you use the [Fuzzy Macro Launcher](../launcher/fuzzy-macro-launcher.md), select your instance and open its **...** menu:
 
 * **Repair** to repair the instance
 * **Change Version** or **Go Back** to switch to another release or return to the version you had before
