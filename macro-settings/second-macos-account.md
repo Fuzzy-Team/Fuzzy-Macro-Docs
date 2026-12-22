@@ -22,7 +22,7 @@ Save your work in both accounts before you connect, disconnect or restart.
 ## What you need
 
 * An Apple silicon Mac on macOS 13.5 or later
-* A Fuzzy Macro version newer than 1.4.1d
+* Fuzzy Macro 1.4.1
 * A second Roblox account
 * An admin password for your Mac
 
@@ -159,7 +159,7 @@ If you also macro on your main account, use a separate copy of Fuzzy Macro there
 
 **The pointer in the window doesn't follow the macro.** Check that RmacDP says **Agent Ready**. If it says **Set Up Agent** or **Update Agent**, save your work, restart your Mac and press it before you connect.
 
-**Clicks and keys go to your main desktop, or do nothing.** Check that Fuzzy Macro in the second account is newer than 1.4.1d, and that it has its permissions. See [Troubleshooting](../common-fixes/troubleshooting.md).
+**Clicks and keys go to your main desktop, or do nothing.** Check that Fuzzy Macro in the second account is version 1.4.1, and that it has its permissions. See [Troubleshooting](../common-fixes/troubleshooting.md).
 
 **RmacDP says "Failed to connect to server".** Turn Screen Sharing off and on again in **System Settings > General > Sharing**, then reconnect.
 
