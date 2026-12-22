@@ -6,16 +6,17 @@ description: Run Fuzzy Macro on an alt in a second macOS account, inside a windo
 
 You can macro on an alt in a second macOS account while you use your Mac normally. [RmacDP](https://github.com/LaganYT/RmacDP) shows the second account's desktop in a window, and Fuzzy Macro runs inside it.
 
-This guide uses a changed version of RmacDP. It adds **View Only**, shows the second account's mouse pointer, and works around some macOS bugs. The [original RmacDP](https://github.com/Emanboiee/RmacDP) doesn't have these changes. RmacDP is separate from Fuzzy Macro.
+This guide uses a changed version of RmacDP. It adds **View Only**, shows the second account's mouse pointer, keeps the macro running when you close the window, and works around some macOS bugs. You need version 0.4.0 or later. The [original RmacDP](https://github.com/Emanboiee/RmacDP) doesn't have these changes. RmacDP is separate from Fuzzy Macro.
 
 {% hint style="danger" %}
 **Read this before you connect.** RmacDP uses Apple's Screen Sharing, and macOS has bugs that can affect your whole Mac.
 
-* **Your screen can freeze or go black.** The known freeze happens when the second account signs out. Finish **Set Up Logout** below, because it avoids the known cause. If it still happens, RmacDP tries to unfreeze your screen within a few seconds. If it's frozen for more than a minute, hold the power button until your Mac turns off, then turn it back on.
+* **Don't sign the second account out. Restart your Mac instead.** Signing it out can freeze your screen. It can also leave a macOS audio service called `audiomxd` using most of a CPU core until you restart. One Mac crashed and restarted while this was happening. We don't know if it caused the crash.
+* **Restart your Mac before you connect again.** After you disconnect, macOS won't give the second account its own screen back. If you reconnect without restarting, the picture mixes parts of both desktops.
 * **Your screen may flicker** within about 20 seconds of disconnecting. RmacDP is fixing a bug that leaves new windows stuck at the top left. You don't need to do anything.
-* **Signing the second account out can leave your Mac busy until you restart it.** A macOS audio service called `audiomxd` keeps looking for the closed account and uses most of a CPU core. One Mac crashed and restarted while this was happening. We don't know if it caused the crash, so restart your Mac after you sign the second account out.
+* **Your screen can go black or freeze.** RmacDP tries to fix this within a few seconds. If it lasts more than a minute, hold the power button until your Mac turns off, then turn it back on.
 
-Save your work in both accounts before you connect or disconnect.
+Save your work in both accounts before you connect, disconnect or restart.
 {% endhint %}
 
 ## What you need
@@ -35,7 +36,7 @@ Open **System Settings > Users & Groups** and press **Add User...**. Pick **Stan
 
 ![The Add User button in Users & Groups](../.gitbook/assets/second-account-add-user.png)
 
-If you sign in to the new account to look around, log out of it completely afterwards. Switching users leaves it running, and RmacDP needs it logged out.
+You don't need to sign in to it yet. If you do, restart your Mac before you connect with RmacDP.
 {% endstep %}
 
 {% step %}
@@ -44,7 +45,7 @@ If you sign in to the new account to look around, log out of it completely after
 Stay in your main account.
 
 1. Download the `.dmg` from the [RmacDP releases](https://github.com/LaganYT/RmacDP/releases) and drag RmacDP into Applications.
-2. If you already use the original RmacDP, quit it before you replace it.
+2. If you already use RmacDP, save your work in both accounts, quit it and restart your Mac before you replace it. Don't sign in to the second account until you've finished the steps below.
 3. Open the new one. If macOS blocks it, press **Done**, go to **System Settings > Privacy & Security**, scroll to **Security** and press **Open Anyway**.
 4. Press **Grant Access** and allow RmacDP under Accessibility. On macOS 27.3, that setting is **System Settings > Privacy & Security > System & App Protection Override**. Use the **+** menu there to add RmacDP. If it asks you to relaunch, press **Relaunch**. After an update you may have to remove RmacDP from that list and add it again.
 {% endstep %}
@@ -68,22 +69,20 @@ Open the **Settings** tab.
 
 * Turn on **Prevent idle sleep while RmacDP is open**, so your Mac doesn't fall asleep while the macro runs.
 * Keep **Forward system shortcuts in viewer** on, so F1 and F3 reach the second account.
-* Leave **Log the account out when the viewer closes** off. Signing out is what sets off the worst of the bugs above.
+* Leave **Close the account's apps when I close its viewer** off. With it on, closing the window also closes the macro and Roblox.
 
-![RmacDP's Settings tab with idle sleep prevented and automatic logout off](../.gitbook/assets/second-account-rmacdp-settings.png)
+![RmacDP's Settings tab with idle sleep prevented and closing the account's apps turned off](../.gitbook/assets/second-account-rmacdp-settings.png)
 {% endstep %}
 
 {% step %}
-### Set Up Logout
+### Set up the agent
 
-Don't skip this. It installs a small background app in the second account that prevents the known freeze and reports where that account's mouse pointer is.
+Don't skip this. The agent is a small background app in the second account. It prevents the known freeze and reports where that account's mouse pointer is.
 
-1. On the **Connect** tab, pick the second account and press **Set Up Logout**. Enter your admin password when macOS asks.
-2. Save your work, then log out of your main account and sign in to the second account from the login screen. Don't use the RmacDP window for this.
-3. Press **Check Permission** and allow **RmacDP Logout Agent** to control System Events. If you pressed **Later**, use **Finish Setup** in the menu bar.
-4. Restart your Mac and sign in to your main account.
+1. On the **Connect** tab, pick the second account and press **Set Up Agent**. If you used an older version, the button says **Update Agent**.
+2. Confirm, then enter your admin password when macOS asks.
 
-RmacDP should now say **Logout Off**. That means setup is finished and automatic logout is off, which is what you want. If it says **Check Logout** or **Allow Logout**, do steps 2 to 4 again.
+RmacDP should now say **Agent Ready**. The agent starts the next time the second account signs in. If setup says that account is signed in, restart your Mac and try again before you connect.
 {% endstep %}
 
 {% step %}
@@ -123,18 +122,17 @@ For the first run, macro on the alt only. Watch it rejoin and do one full field 
 
 Once it's running, press **View Only** at the top of the RmacDP window. Your clicks and keys then stay out of the second account, and the macro keeps running. The pointer you see in the window is the second account's, so you can watch what the macro does. Press **Take Control** when you want to use the window again.
 
-If you want to save memory, use **Pause Video** in RmacDP. It stops drawing the window but keeps the second account running. Don't close the window to hide it.
+You can close the RmacDP window while the macro runs. The second account keeps going in the background, and your Mac does less work because the picture stops. Leave RmacDP itself open, and press **Show** to see the window again.
 
 ## Stop and disconnect
 
 1. Press **Take Control** and stop the macro with F3.
-2. Save your work in both accounts.
-3. Press **Disconnect** at the top of the RmacDP window. The second account stays signed in. Don't log out from its Apple menu while you're connected, because that can freeze your screen.
-4. When you're done for the day, restart your Mac. That signs the second account out safely.
+2. If you'll macro again later, close the window and leave RmacDP open. You can press **Show** whenever you want it back.
+3. When you're done for the day, save your work in both accounts and restart your Mac. That signs the second account out safely.
 
-Your screen may flicker for a moment in the 20 seconds after you disconnect.
+Pressing **Disconnect** or quitting RmacDP ends the connection. The second account stays signed in, but it loses its screen, so the macro may stop working. Your screen may flicker for a moment in the next 20 seconds. Restart your Mac before you connect again.
 
-To connect again without restarting, RmacDP has to sign the second account out first. It asks before it does, and it closes everything open there, including the macro.
+Don't log out from the second account's Apple menu, because that can freeze your screen.
 
 ## Roblox in both accounts at once
 
@@ -149,7 +147,7 @@ If you also macro on your main account, use a separate copy of Fuzzy Macro there
 
 ## Common problems
 
-**Your screen freezes after the second account signs out.** Wait a minute, because RmacDP tries to fix it. If it doesn't, hold the power button to restart. Turning the display off and on doesn't help. Before you connect again, check that **Set Up Logout** is finished.
+**Your screen freezes after the second account signs out.** Wait a minute, because RmacDP tries to fix it. If it doesn't, hold the power button to restart. Turning the display off and on doesn't help. Before you connect again, check that RmacDP says **Agent Ready**.
 
 **Your Mac is hot or slow after the second account signs out.** Open Activity Monitor and look for `audiomxd` or `launchd` using a lot of CPU. Restart your Mac to clear it. Restarting the audio service doesn't help.
 
@@ -159,12 +157,12 @@ If you also macro on your main account, use a separate copy of Fuzzy Macro there
 
 **Your clicks do nothing in the RmacDP window.** **View Only** is on. Press **Take Control**.
 
-**The pointer in the window doesn't follow the macro.** Finish **Set Up Logout**. If you set it up with an older RmacDP, sign the second account out, press **Repair Setup**, then allow the permission again.
+**The pointer in the window doesn't follow the macro.** Check that RmacDP says **Agent Ready**. If it says **Set Up Agent** or **Update Agent**, save your work, restart your Mac and press it before you connect.
 
 **Clicks and keys go to your main desktop, or do nothing.** Check that Fuzzy Macro in the second account is newer than 1.4.1d, and that it has its permissions. See [Troubleshooting](../common-fixes/troubleshooting.md).
 
 **RmacDP says "Failed to connect to server".** Turn Screen Sharing off and on again in **System Settings > General > Sharing**, then reconnect.
 
-**RmacDP says the account is already signed in.** Choose **Log Out & Reconnect** to get the 1920x1080 screen. It closes any apps open in that account, so stop the macro first.
+**RmacDP says the account is already signed in, or the picture shows parts of your own desktop.** The second account lost its own screen when you disconnected. Press **Cancel** if RmacDP asks, save your work in both accounts, restart your Mac and connect again.
 
-**The macro stopped when you closed the window.** Check that **Log the account out when the viewer closes** is off in RmacDP's settings. To hide the picture during a run, use **Pause Video** instead of closing the window.
+**The macro stopped when you closed the window.** Check that **Close the account's apps when I close its viewer** is off in RmacDP's settings, and that RmacDP is still open.
