@@ -22,6 +22,22 @@ The **...** menu edits the profile. While the macro is open it also jumps to tha
 
 While the macro runs, the profile shows its **Pause** and **Stop** buttons and what it's doing, such as "gather · pine tree" or "travelling · hive". Use **Search profiles** to find one when you have a lot.
 
+## Change settings
+
+These buttons show on the open instance when **Allow remote controls** is on.
+
+**Configure** changes which profile is loaded, the gather rotation, boosted field gathering, collect and booster toggles, mob toggles and balloon converting.
+
+**Macro settings** replaces it when you also allow full settings and the instance runs Fuzzy Macro 1.4.1d. It shows the macro's own pages. Webhook, bot, private server link and password settings are left out, and you can't run updates, delete or import profiles or start tools that send input.
+
+You can read settings at any time, but only change them while the macro is stopped and no tool is running.
+
+## Switch instance or update the launcher
+
+**Switch instance** closes the open instance and opens another one on the same computer.
+
+The dashboard tells you when a newer launcher is out. It can install it for you while the macro is closed. Very old launchers need one update on the computer first.
+
 ## Activity
 
 Activity is a live feed of the macro's logs, like the Discord webhook. Pick one instance or all of them, and search the feed. Searching "stream", for example, shows only stream messages.

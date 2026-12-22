@@ -1,8 +1,12 @@
 ---
-description: Launch, schedule, update, repair and back up Fuzzy Macro instances, and change launcher settings.
+description: Add, launch, schedule, update, repair and back up Fuzzy Macro instances, read their logs and change launcher settings.
 ---
 
 # Managing instances
+
+## Add an instance
+
+Press **New Instance** to install a version of Fuzzy Macro. Turn on **Include betas** to see beta releases. The **+** menu also has **Add Existing…**, for a Fuzzy Macro folder you already have, and **Restore a Backup…**.
 
 ## Run and manage an instance
 
@@ -14,7 +18,10 @@ The **...** menu has everything else:
 - **Schedule**, to run the macro at set times
 - **Copy Start Link**
 - **Change Version**, **Update from a Commit** and **Go Back** to the version you had before
-- **Repair**, **Duplicate**, **Back Up**, **Rename** and **Remove**
+- **Repair**, **Duplicate**, **Back Up** and **Rename**
+- **Remove**, which stops listing the instance and leaves its folder, or **Delete**, which moves its files to the Trash
+
+Only one instance can run at a time.
 
 ![An instance with its ... menu open](../.gitbook/assets/launcher-instance-menu.png)
 
@@ -22,16 +29,32 @@ The **...** menu has everything else:
 **Update from a Commit** installs an unreleased build from GitHub. Commits aren't releases, so they can be unfinished. Your profiles and patterns are kept.
 {% endhint %}
 
+## Schedule
+
+**Schedule** starts Fuzzy Macro at one time and closes it at another, every day. The launcher has to be open, so turn on **Open at startup** and **Stay open in the background** if you rely on it. **Update before starting** installs the newest version first. If that fails, it starts the one you have.
+
+**Copy Start Link** gives you a link that launches the instance. Open it from Shortcuts, Terminal or a Stream Deck.
+
+## Logs and problems
+
+The log under each instance can be searched or cut down to **Errors only**. You can also copy it, save it or clear it.
+
+**Health Check** looks at permissions, Roblox, the Python environment, disk space and the macro's files. Press **Copy Report** and paste it into your support message. **Export Debug…** saves a debug folder to attach as well. See [Getting support](../troubleshooting/getting-support.md).
+
+**Repair** has two choices. **Repair Install** puts the version's files back and keeps your profiles and patterns. **Repair Environment** replaces the Python environment in `fuzzy-macro-env`, which every instance and `run_macro` share.
+
 ## Settings
 
 | Setting | What it does |
 | --- | --- |
 | Check for Updates | Checks for a newer launcher. It also checks each time it opens. |
-| Show status in the menu bar | Shows whether the macro is running, and launches it without opening the window |
+| Show status in the menu bar (notification area on Windows) | Shows whether the macro is running, and launches it without opening the window |
 | Open at startup | Opens the launcher when you log in, so schedules still run after a restart |
-| Stay open in the background | Keeps Remote and schedules running when you close the window. Reopen it from the Dock. |
+| Stay open in the background | Keeps Remote and schedules running when you close the window. Reopen it from the menu bar, or the tray on Windows. |
 | Restart the macro if it crashes | Starts it again 10 seconds after it stops with an error, up to 3 times an hour |
 | Notifications | Tells you when the macro stops with an error and when updates are out |
+| Setup | Reopens permissions and the search for copies of Fuzzy Macro |
+| Launcher folder, Python environment | Opens those folders |
 
 ![Launcher settings](../.gitbook/assets/launcher-settings.png)
 
