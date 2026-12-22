@@ -26,7 +26,7 @@ Go to Applications, right‑click Roblox, and choose "Get Info".
 {% step %}
 ### Enable scaling
 
-In the Get Info window, enable "Scale to fit below built‑in camera" if the option is present.
+In the Get Info window, enable "Automatically size to fit on screen" if the option is present. Older macOS versions call it "Scale to fit below built‑in camera".
 {% endstep %}
 
 {% step %}
