@@ -26,6 +26,7 @@ You pair a whole computer, not one instance. Every instance in the launcher on t
    - **Show live stream to owner**
    - **Share interactive reports**
    - **Show recent Macro logs to owner** fills the Activity feed.
+   - **Allow full Macro settings from the dashboard** lets you change nearly any setting from the dashboard. It's off by default, needs **Allow remote controls** and needs launcher 0.7.7 or newer.
 3. Optionally, add up to five Discord user IDs as read-only viewers. They can see status, and reports too if you tick **Let viewers read shared reports**.
 4. Press **Save access**.
 
@@ -47,5 +48,13 @@ You pair a whole computer, not one instance. Every instance in the launcher on t
 6. Close the dialog on the dashboard and refresh. The computer and all of its instances now show on the Devices page.
 
 Pairing again replaces the computer's previous key. After you update the launcher, restart any open Macro instance so it picks up the new connection. Your current pairing keeps working. If you paired single instances with an older launcher, pair the computer again with a new code. The old pairings are removed.
+
+You can pair up to four computers, with 24 instances between them.
+
+## Windows
+
+Fuzzy Macro needs administrator rights on Windows. So that remote **Launch** and **Close** don't stall on a Windows prompt, press **Restart as Administrator** on the **Remote Access** tab.
+
+The computer has to be awake with the launcher open. Turn on **Stay open in the background** if you close the window.
 
 Once paired, see [Using the dashboard](using-the-dashboard.md).

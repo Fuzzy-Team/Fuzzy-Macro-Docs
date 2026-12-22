@@ -58,6 +58,7 @@
 
 * [Fuzzy Macro Launcher](launcher/fuzzy-macro-launcher.md)
 * [Managing instances](launcher/managing-instances.md)
+* [Sharing profiles between instances](launcher/syncing-profiles.md)
 
 ## Fuzzy Remote
 
