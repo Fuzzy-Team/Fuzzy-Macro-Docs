@@ -14,6 +14,14 @@ By default, a blank command-permission category lets anyone who can use the bot 
 
 The permission categories are designed around risk: observation commands include `/status` and `/screenshot`; control and configuration categories can start, stop, rejoin, or change macro settings. Public Info (`/help`, `/ping`), Observation, and Reports are the low-risk categories.
 
+{% hint style="warning" %}
+A category you leave blank is open to everyone who can use the bot.
+{% endhint %}
+
+## Slash or prefix commands
+
+Older macOS installs can't use slash commands. Type `fuzz!` instead of `/`, as in `fuzz!ping`. From 1.4.1d you can choose this with **Command Style**.
+
 ## Useful commands
 
 Type `/help` in Discord for the command list that matches the current macro version. Common commands include:
@@ -25,3 +33,5 @@ Type `/help` in Discord for the command list that matches the current macro vers
 * Reports and stream: `/hourlyreport`, `/session`, `/vicstats`, `/stream`, `/streamurl`
 
 `/macromode` can switch between normal, alt, quests, field, bug runs, boost, resources, and vic hop. `/standby` stops the macro, quits Roblox, and keeps the Mac awake, optionally for a set time such as `30m`.
+
+More commands: `/pause`, `/privateserver`, `/shiftlock`, `/swapprofile`, `/amulet`, `/ssa`, `/close`, `/enablegoo`, `/disablegoo`, `/goostatus`, `/mute` and `/unmute` (macOS), and `/interactivereport` (1.4.1d, needs cloudflared).

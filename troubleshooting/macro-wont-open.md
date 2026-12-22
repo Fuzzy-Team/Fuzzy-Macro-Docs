@@ -1,8 +1,10 @@
 ---
-description: Fix the Unidentified Developer and malware warnings when opening run_macro.command on macOS.
+description: Fix a macro that is blocked by macOS, shows no window, or ignores the start key.
 ---
 
-# The macro won't open (macOS)
+# The macro won't open
+
+## Blocked by macOS
 
 There are mainly two different errors:
 
@@ -18,8 +20,22 @@ To fix this, right-click `run_macro.command` and press Open.
 
 {% stepper %}
 {% step %}
-## Open anyway
+### Open anyway
 
 Go to System Settings -> Privacy and Security -> scroll all the way down -> click "Open Anyway" for `run_macro.command`.
 {% endstep %}
 {% endstepper %}
+
+## No window appears
+
+The first start can take a while. Keep Terminal open. The window opens in Google Chrome, another Chromium browser, or your default browser. If nothing appears, go to `http://localhost:8000`.
+
+## F1 does nothing
+
+* Press **Fn + F1** if your top row controls brightness and volume.
+* Check that Terminal has **Input Monitoring** and **Accessibility**. See [Terminal Permissions](../setup/terminal-permissions.md).
+* Look in Terminal for a crash message. If there is one, see [Getting support](getting-support.md).
+
+## Python or library errors
+
+See [Install and Python errors](install-errors.md).

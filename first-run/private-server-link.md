@@ -21,5 +21,9 @@ Go to Config -> Rejoin & Recovery -> Joining and paste the link into Private Ser
 {% endstepper %}
 
 {% hint style="info" %}
+A Hive Hub share link can put you in the main game. Open it in a browser, then copy the address you land on.
+{% endhint %}
+
+{% hint style="info" %}
 If you don't have a server, you can join one such as the official Bee Swarm Simulator server or other public servers.
 {% endhint %}

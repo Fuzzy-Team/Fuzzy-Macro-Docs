@@ -12,6 +12,8 @@ Set up the [Discord bot](discord-bot-setup.md) first. Bot mode is the recommende
 
 ## Install cloudflared
 
+From 1.4.1d the dependency installer does this for you. Do it by hand on 1.4.0, or if the macro says cloudflared is missing.
+
 ### macOS
 
 If you do not already have Homebrew, install it from [brew.sh](https://brew.sh). Then open Terminal and run:
@@ -53,4 +55,5 @@ Anyone with the stream link can view the shared screen. Keep it private, avoid s
 
 * **The macro says cloudflared is not installed:** Install it using the command for your operating system, then fully close and reopen Fuzzy Macro.
 * **No Discord link appears:** Confirm your bot or webhook delivery setup is working first, then check the macro’s Discord destination settings.
+* **`/streamurl` is empty:** wait about 15 seconds after starting the stream and try again.
 * **The link will not open:** Stop and restart the stream. Temporary links can expire after the stream stops.

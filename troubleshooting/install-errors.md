@@ -1,0 +1,37 @@
+---
+description: Fix missing Python modules, failed library installs, blocked scripts and installer errors.
+---
+
+# Install and Python errors
+
+If you use the [Fuzzy Macro Launcher](../launcher/fuzzy-macro-launcher.md), try **Repair** in the instance's **...** menu first. The steps below are for the command-line installer.
+
+## No module named ...
+
+Update to the latest version, then double-click `install_dependencies.command` in the macro folder (`install_dependencies.bat` on Windows). For `No module named easyocr`, you need 1.4.1c or later.
+
+If a module is still missing, or it happens after an update mixed old and new files, do a clean install into a new folder.
+
+## "Libraries failed" on macOS 10.12 to 10.14
+
+Run this in Terminal, then start the macro again:
+
+```bash
+~/fuzzy-macro-env/bin/python -m pip install "urllib3<2"
+```
+
+## macOS says a .command file can't be verified
+
+See [The macro won't open](macro-wont-open.md). If you still can't open the files, remove the quarantine flag from the macro folder. Type the command below, drag the folder onto the Terminal window, then press Return. Only do this for a download from the official Fuzzy Macro releases or installer.
+
+```bash
+xattr -dr com.apple.quarantine 
+```
+
+## The installer can't fetch the release
+
+`Failed to fetch non-prerelease tag` with a 403 error has been caused by Cloudflare WARP. Turn WARP off and run the installer again.
+
+## Still stuck on macOS
+
+Move the `fuzzy-macro-env` folder in your home folder to the Trash, then run the installer again. It builds a fresh one.

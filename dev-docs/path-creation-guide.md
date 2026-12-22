@@ -182,13 +182,9 @@ sleep(seconds)                    # Pause execution
 sleep(0.5)                        # Wait 0.5 seconds
 ```
 
-**Move Speed Adjustments**
+**Move speed**
 
-```python
-# Account for different move speeds
-moveSpeedFactor = 18 / self.setdat["movespeed"]
-self.keyboard.walk("w", 2.0 * moveSpeedFactor)
-```
+`self.keyboard.walk` already adjusts durations for your movespeed, so write times once and don't scale them yourself. Times are measured at a speed of 28.
 
 ### Vicious Bee Paths
 

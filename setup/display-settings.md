@@ -33,7 +33,7 @@ Your screen resolution should be one of the following options for optimal perfor
 
 ## 1080p virtual display (macOS 13 or later)
 
-If your screen is not one of the resolutions above, turn on Config -> App Settings -> Display -> Use 1080p virtual display. The macro runs Roblox with a 1920×1080 game area so detection stays consistent on Retina screens. The change applies the next time you start the macro.
+If your screen is not one of the resolutions above, turn on **Config → App Settings → Display → Use 1080p virtual display**. From 1.4.1c it is called **Use virtual display**, with a **Virtual Display Resolution** choice of 1920x1080, 1600x900 or 1366x768. The macro runs Roblox at that size so detection stays consistent on Retina screens. The change applies the next time you start the macro.
 
 ## Color settings (macOS)
 

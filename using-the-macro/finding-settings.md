@@ -14,3 +14,14 @@ The **Config** tab is split into sub-tabs:
 * **User Profiles**: create, switch, import, and export profiles
 
 Under **App Settings → Appearance** you can turn on **Top Navigation** to show the tabs in a bar across the top instead of the sidebar. The window reloads when you change it. **GUI Theme** changes the colors, and the six **Custom** color boxes (Background, Sections, Buttons and Inputs, Text, Accent, Accent Text) let you set your own as six hex digits, like `#00FF00`. Editing one switches the theme to Custom Theme.
+
+## Keybinds
+
+**F1** starts, **F2** pauses and resumes, **F3** stops and **F4** starts Hotbar Buff. Change them under **Config → Keybinds**.
+
+## Window options
+
+* **Text Size** and **Font** change how the window reads. Text Size needs 1.4.1c.
+* **Hidden Patterns** removes patterns from the Gather list.
+* **Mini Window**, **Always on Top** and **Hide on Run** need 1.4.1d.
+* From 1.4.1c, **Cmd+K** (**Ctrl+K** on Windows) searches settings.

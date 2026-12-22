@@ -31,7 +31,22 @@
 * [Set up and maintain planters](using-the-macro/planters.md)
 * [Blender craft queue](using-the-macro/blender-craft-queue.md)
 * [Finding settings and themes](using-the-macro/finding-settings.md)
-* [Importing a profile](using-the-macro/importing-a-profile.md)
+* [Profiles](using-the-macro/importing-a-profile.md)
+* [Updates and betas](using-the-macro/updates.md)
+* [Running several accounts](using-the-macro/multiple-accounts.md)
+
+## Farming
+
+* [Gathering and converting settings](using-the-macro/gathering-and-converting.md)
+* [AI Gathering](using-the-macro/ai-gathering.md)
+* [Boosts and hotbar](using-the-macro/boosts-and-hotbar.md)
+* [Collecting](using-the-macro/collect.md)
+
+## Quests and Combat
+
+* [Quests](using-the-macro/quests.md)
+* [Mobs and bosses](using-the-macro/mobs-and-bosses.md)
+* [Vic Hop](using-the-macro/vic-hop.md)
 
 ## Standalone Tools
 
@@ -55,6 +70,7 @@
 * [Bot commands and permissions](discord-setup/bot-commands.md)
 * [Discord Webhook Setup](discord-setup/discord-webhook-setup.md)
 * [Stream setup](discord-setup/stream-setup.md)
+* [Reports and pings](discord-setup/reports-and-pings.md)
 
 ## Second macOS Account
 
@@ -65,7 +81,10 @@
 ## Troubleshooting
 
 * [Getting support](troubleshooting/getting-support.md)
-* [The macro won't open (macOS)](troubleshooting/macro-wont-open.md)
+* [The macro won't open](troubleshooting/macro-wont-open.md)
+* [Install and Python errors](troubleshooting/install-errors.md)
+* [Walking to the wrong place](troubleshooting/wrong-place.md)
+* [Gathering problems](troubleshooting/gathering.md)
 * [Rejoining and join errors](troubleshooting/rejoining.md)
 
 ## Custom Patterns

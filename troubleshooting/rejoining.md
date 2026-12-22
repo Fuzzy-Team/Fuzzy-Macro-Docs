@@ -10,6 +10,23 @@ When the macro disconnects or has to rejoin, it works through your servers in or
 2. Each backup server, with the same number of tries. Set up to three under **Fallback Private Servers** (click **Manage Servers**).
 3. A public server, if every private link fails.
 
+## "Game load was not confirmed"
+
+The macro watches for Bee Swarm's loading screen to come and go, with the sprinkler in your hotbar as a backup check. If it sees neither in time, it logs `Game load was not confirmed within N seconds` and tries the next server.
+
+* **Put your sprinkler in the slot set as Sprinkler Slot**, and check **Sprinkler Type**. Without a sprinkler the macro can loop on this, most of all on 1.4.0.
+* Keep Roblox full-screen.
+* Check Screen Recording permission, then quit and reopen the macro.
+* Set your [color profile](../setup/display-settings.md) to sRGB.
+* Update. Later betas wait longer for slow joins.
+
+## Rejoin settings
+
+* **Always Rejoin** is on by default and rejoins whenever the macro starts. Turn it off to keep the Roblox session you already have open. Then set **Hive Slot** to the hive you own.
+* **Exclude Hive Slot On Private-Server Rejoin** skips the slots you pick, only on a private server.
+* **Scheduled Rejoin Mode** rejoins every X hours, or daily at a time in local time or UTC.
+* **Stop Macro After X Hours** stops the macro. 0 turns it off.
+
 All of these settings are under **Config → Rejoin & Recovery → Joining**. Raise **Rejoin Attempts Per Private Server** if your connection can stay down for a while.
 
 If Roblox shows a join error, the macro reads the error code and reacts:

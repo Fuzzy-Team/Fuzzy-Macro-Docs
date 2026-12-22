@@ -1,0 +1,48 @@
+---
+description: Every gather field, sprinkler and converting setting in Fuzzy Macro.
+---
+
+# Gathering and converting settings
+
+{% hint style="info" %}
+Some settings here are newer than the stable release, 1.4.0. Each one says which beta added it. See [Updates and betas](../using-the-macro/updates.md).
+{% endhint %}
+
+[Your first gather](../first-run/your-first-gather.md) walks through the basics.
+
+## Pattern
+
+| Setting | What it does |
+| --- | --- |
+| Shape | The movement pattern |
+| Size | Usually the area covered |
+| Width | Usually how many times each loop repeats |
+| Alignment | Studs the pattern moves to line itself back up. Only for patterns that align. 1.4.1c |
+| Repetitions | Times the pattern repeats before it aligns. Only for patterns that align. 1.4.1c |
+| Invert Left/Right, Invert Forward/Back | Mirrors the pattern |
+
+## Camera
+
+**Direction** and **Turn X times** turn the camera before gathering. From 1.4.1c, **Tilt** and **Zoom In** adjust it too.
+
+## Gather until
+
+**Mins** and **Backpack%** end the gather. 95 is better than 100 for backpack. **Infinite Gathering** ignores both. From 1.4.1c, **Full Bag Timeout (secs)** under **Config → Rejoin & Recovery** ends an infinite gather after the backpack has been full that long.
+
+## Sprinklers
+
+Set **Sprinkler Type** and **Sprinkler Slot** under **Hotbar Items**. From 1.4.1a, **Spread Out Sprinklers** places Silver, Golden and Diamond sprinklers across the field. From 1.4.1c, **Sprinkler Spacing (studs)** sets the gap, and 0 uses the whole field.
+
+## Converting
+
+These are under **Config → Bee Swarm**.
+
+| Setting | What it does |
+| --- | --- |
+| Convert Balloon | Always, Every X minutes, Every Gather, on Balloon Blessing, or Never |
+| Always Convert At Backpack % | Convert after a gather when the backpack is at least this full. 0 converts after every gather. 1.4.1c |
+| Min / Max Mins Between Converts | Timing rules below that percentage. 1.4.1c |
+| Wait X secs after converting | Gives the last pollen time to convert |
+| Max Convert Time (Mins) | How long converting may take, 5 by default |
+| Timeout Behavior | Move on, or rejoin, when that time runs out |
+| Disable Tool at Hive | Stops clicking while you convert |
