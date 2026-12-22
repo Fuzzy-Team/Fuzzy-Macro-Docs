@@ -4,8 +4,6 @@ description: How Fuzzy Macro compares to Existance Macro, feature by feature, fo
 
 # Fuzzy Macro vs Existance Macro
 
-## Fuzzy Macro vs Existance Macro
-
 | Area                    | Existance Macro                                     | Fuzzy Macro                                                              |
 | ----------------------- | --------------------------------------------------- | ------------------------------------------------------------------------ |
 | Operating systems       | macOS only                                          | macOS + Windows (beta)                                                   |
@@ -39,23 +37,5 @@ description: How Fuzzy Macro compares to Existance Macro, feature by feature, fo
 | Logging systems         | Basic                                               | Better diagnostics + quieter logging                                     |
 | Beta infrastructure     | None                                                | Dedicated beta update/testing system                                     |
 | Ongoing development     | Discontinued                                        | Active development                                                       |
-
-### Credits
-
-#### Macro Inspiration:
-
-* [Natro Macro](https://github.com/NatroTeam/NatroMacro)
-* [Stumpy Macro](https://github.com/alaninnovates/bss-macro)
-* [Existance Macro](https://github.com/existancepy/bss-macro-py)
-* Developers: [Logan](https://github.com/LaganYT)
-  * Based off code written by: [Existance](https://github.com/existancepy/bss-macro-py)
-* Pattern Makers: Existance, NatroTeam, tvojamamkajenic, sev, dully176, chillketchup, Electro
-
-### Notes
-
-* This Macro runs on macOS and Windows (Windows is in beta). Linux support is not planned, for Linux use [BeeTuxMacro](https://github.com/painvision/BeeTuxMacro).
-* Fuzzy Macro is built on top of Existance Macro, meaning you can easily transitition to Fuzzy Macro. The settings and config works the same, think of Fuzzy Macro as a continuation project of Existance Macro.
-* The macro backend is written in Python while the frontend uses HTML/CSS/JS with eel as a communication layer.
-* Version system uses the format Major.Minor.Bugfix, with an optional letter at the end for test versions. (Ex: 1.1.0 is newer than 1.1.0a - 1.1.0a is a beta version in this case)
 
 Updated as of Fuzzy Macro version 1.4.0.

@@ -2,57 +2,87 @@
 
 * [Welcome to Fuzzy Macro Docs](README.md)
 
-## Getting Started
+## Installation
 
 * [How to Install](getting-started/how-to-install.md)
-* [Video - Installation Tutorial](getting-started/video-installation-tutorial.md)
-* [Migrating from Existance Macro (macOS)](getting-started/migrating-from-existance-macro.md)
+* [Command-line installer](getting-started/command-line-installer.md)
 * [Reinstall macro](getting-started/reinstall-macro.md)
+* [Migrating from Existance Macro (macOS)](getting-started/migrating-from-existance-macro.md)
 
-## System Settings
+## Computer and Roblox Setup
 
-* [Display Settings](system-settings/display-settings.md)
-* [Keyboard Settings (macOS)](system-settings/keyboard-settings.md)
+* [Display Settings](setup/display-settings.md)
+* [Keyboard Settings (macOS)](setup/keyboard-settings.md)
+* [Terminal Permissions (macOS)](setup/terminal-permissions.md)
+* [Roblox Settings](setup/roblox-settings.md)
+* [Enable Roblox scaling (macOS)](setup/enable-roblox-scaling.md)
+* [Disable game mode (macOS)](setup/disable-game-mode.md)
 
-## Roblox Settings
+## First Run
 
-* [Enable Roblox scaling (macOS)](roblox-settings/enable-roblox-scaling.md)
-* [Disable game mode (macOS)](roblox-settings/disable-game-mode.md)
-* [Roblox Settings](roblox-settings/roblox-settings.md)
+* [Important settings](first-run/important-settings.md)
+* [Private Server Link](first-run/private-server-link.md)
+* [Your first gather](first-run/your-first-gather.md)
+* [Running the Macro](first-run/running-the-macro.md)
 
-## Macro Settings
+## Using the Macro
 
-* [Important settings](macro-settings/important-settings.md)
-* [Running the Macro](macro-settings/running-the-macro.md)
-* [Private Server Link](macro-settings/private-server-link.md)
-* [Your first gather](macro-settings/your-first-gather.md)
-* [Macro modes and task order](macro-settings/macro-modes.md)
-* [Set up and maintain planters](macro-settings/planters.md)
-* [Blender craft queue](macro-settings/blender-craft-queue.md)
-* [Standalone tools](macro-settings/standalone-tools.md)
-* [Run an alt in a second macOS account](macro-settings/second-macos-account.md)
+* [Macro modes and task order](using-the-macro/macro-modes.md)
+* [Set up and maintain planters](using-the-macro/planters.md)
+* [Blender craft queue](using-the-macro/blender-craft-queue.md)
+* [Finding settings and themes](using-the-macro/finding-settings.md)
+* [Importing a profile](using-the-macro/importing-a-profile.md)
 
-## Launcher and Remote
+## Standalone Tools
 
-* [Fuzzy Macro Launcher](launcher-and-remote/fuzzy-macro-launcher.md)
-* [Fuzzy Remote](launcher-and-remote/fuzzy-remote.md)
+* [Standalone tools](tools/standalone-tools.md)
+* [Auto Gifted Basic Bee](tools/auto-gifted-basic-bee.md)
+* [SSA Roller](tools/ssa-roller.md)
 
-## Common Fixes
+## Launcher
 
-* [Terminal Permissions (macOS)](common-fixes/terminal-permissions.md)
-* [Troubleshooting and getting support](common-fixes/troubleshooting.md)
+* [Fuzzy Macro Launcher](launcher/fuzzy-macro-launcher.md)
+* [Managing instances](launcher/managing-instances.md)
 
-## Discord Setup (optional) <a href="#discord-setup" id="discord-setup"></a>
+## Fuzzy Remote
 
-* [Discord Webhook Setup](discord-setup/discord-webhook-setup.md)
+* [Set up Fuzzy Remote](remote/fuzzy-remote.md)
+* [Using the dashboard](remote/using-the-dashboard.md)
+
+## Discord (optional)
+
 * [Discord Bot Setup](discord-setup/discord-bot-setup.md)
+* [Bot commands and permissions](discord-setup/bot-commands.md)
+* [Discord Webhook Setup](discord-setup/discord-webhook-setup.md)
 * [Stream setup](discord-setup/stream-setup.md)
 
-## Other
+## Second macOS Account
 
-* [Fuzzy Macro vs Existance Macro](other/fuzzy-vs-existance.md)
+* [Set up the account](second-account/setup.md)
+* [Run the macro](second-account/running.md)
+* [Common problems](second-account/common-problems.md)
 
-## Dev Docs
+## Troubleshooting
+
+* [Getting support](troubleshooting/getting-support.md)
+* [The macro won't open (macOS)](troubleshooting/macro-wont-open.md)
+* [Rejoining and join errors](troubleshooting/rejoining.md)
+
+## Custom Patterns
 
 * [Pattern Creation Guide](dev-docs/pattern-creation-guide.md)
+* [Pattern examples](dev-docs/pattern-examples.md)
+* [Testing and sharing patterns](dev-docs/pattern-testing.md)
+* [Converting AHK patterns](dev-docs/converting-ahk-patterns.md)
+
+## Custom Paths
+
 * [Path Creation Guide](dev-docs/path-creation-guide.md)
+* [Path examples](dev-docs/path-examples.md)
+* [Path best practices](dev-docs/path-best-practices.md)
+* [Testing and sharing paths](dev-docs/path-testing.md)
+
+## About
+
+* [Fuzzy Macro vs Existance Macro](about/fuzzy-vs-existance.md)
+* [Credits and notes](about/credits-and-notes.md)

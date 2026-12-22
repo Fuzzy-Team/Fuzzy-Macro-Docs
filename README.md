@@ -8,17 +8,17 @@ Welcome! This documentation site provides everything you need to install, config
 
 Quick links
 
-* [Getting Started](getting-started/how-to-install.md)
-* [System Settings](system-settings/display-settings.md)
-* [Macro Settings](macro-settings/important-settings.md)
-* [Common Fixes](common-fixes/terminal-permissions.md)
-* [Discord Setup](discord-setup/discord-bot-setup.md)
+* [Install Fuzzy Macro](getting-started/how-to-install.md)
+* [Set up your computer and Roblox](setup/display-settings.md)
+* [First run](first-run/important-settings.md)
+* [Troubleshooting](troubleshooting/getting-support.md)
+* [Discord setup](discord-setup/discord-bot-setup.md)
 * [**Our NEW Website**](https://fuzzymacro.com/)
 
 How to use this book
 
 * Use the left-hand navigation to browse sections.
-* Start with the Getting Started guide if you're new.
+* If you're new, follow Installation, Computer and Roblox Setup, then First Run.
 * Use the search bar at the top to find a page by keyword.
 
 Contributing

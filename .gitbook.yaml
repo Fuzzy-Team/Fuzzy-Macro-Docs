@@ -1,0 +1,27 @@
+root: ./
+
+structure:
+  readme: README.md
+  summary: SUMMARY.md
+
+redirects:
+  common-fixes/terminal-permissions: setup/terminal-permissions.md
+  common-fixes/troubleshooting: troubleshooting/getting-support.md
+  getting-started/video-installation-tutorial: getting-started/how-to-install.md
+  launcher-and-remote/fuzzy-macro-launcher: launcher/fuzzy-macro-launcher.md
+  launcher-and-remote/fuzzy-remote: remote/fuzzy-remote.md
+  macro-settings/blender-craft-queue: using-the-macro/blender-craft-queue.md
+  macro-settings/important-settings: first-run/important-settings.md
+  macro-settings/macro-modes: using-the-macro/macro-modes.md
+  macro-settings/planters: using-the-macro/planters.md
+  macro-settings/private-server-link: first-run/private-server-link.md
+  macro-settings/running-the-macro: first-run/running-the-macro.md
+  macro-settings/second-macos-account: second-account/setup.md
+  macro-settings/standalone-tools: tools/standalone-tools.md
+  macro-settings/your-first-gather: first-run/your-first-gather.md
+  other/fuzzy-vs-existance: about/fuzzy-vs-existance.md
+  roblox-settings/disable-game-mode: setup/disable-game-mode.md
+  roblox-settings/enable-roblox-scaling: setup/enable-roblox-scaling.md
+  roblox-settings/roblox-settings: setup/roblox-settings.md
+  system-settings/display-settings: setup/display-settings.md
+  system-settings/keyboard-settings: setup/keyboard-settings.md

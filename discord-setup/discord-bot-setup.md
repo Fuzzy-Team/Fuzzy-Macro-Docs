@@ -91,27 +91,7 @@ The bot uses the Channel ID as its default destination for macro notifications. 
 
 > ![](<../.gitbook/assets/image (11).png>)
 
-## Keep remote control private
-
-By default, a blank command-permission category lets anyone who can use the bot in the server run that category’s commands. For a private server with only you, that may be fine. For any shared server, restrict the categories.
-
-1. With Developer Mode still enabled, right-click your Discord user and choose **Copy User ID**.
-2. In **Config → Discord → Advanced → Bot Command Permissions**, paste your user ID into each category you want to protect. Separate multiple user IDs with commas.
-3. At minimum, restrict **Macro Control**, **Task Interrupts**, **Configuration**, **System Actions**, **Profile Access**, and **Streaming**.
-
-The permission categories are designed around risk: observation commands include `/status` and `/screenshot`; control and configuration categories can start, stop, rejoin, or change macro settings. Public Info (`/help`, `/ping`), Observation, and Reports are the low-risk categories.
-
-## Useful commands
-
-Type `/help` in Discord for the command list that matches the current macro version. Common commands include:
-
-* Monitoring: `/status`, `/screenshot`, `/logs`, `/tasklist`, `/cooldowns`, `/plantertimers`, `/nectar`, `/battery`, `/performance`
-* Control: `/start`, `/stop`, `/standby`, `/pause`, `/resume`, `/rejoin`, `/skipserver`, `/reset`, `/skip`, `/reroll`
-* Configuration: `/settings`, `/fields`, `/field`, `/swapfield`, `/quests`, `/quest`, `/collectibles`, `/collectible`, `/mobs`, `/mob`, `/hiveslot`, `/macromode`
-* Planters and items: `/plantertimers`, `/planterreset`, `/collectplanter`, `/usehotbar`, `/finditem`
-* Reports and stream: `/hourlyreport`, `/session`, `/vicstats`, `/stream`, `/streamurl`
-
-`/macromode` can switch between normal, alt, quests, field, bug runs, boost, resources, and vic hop. `/standby` stops the macro, quits Roblox, and keeps the Mac awake, optionally for a set time such as `30m`.
+Next: [restrict who can control the macro and learn the commands](bot-commands.md).
 
 ## Optional notification routing
 
