@@ -48,6 +48,14 @@
 * [Mobs and bosses](using-the-macro/mobs-and-bosses.md)
 * [Vic Hop](using-the-macro/vic-hop.md)
 
+## Community Guides
+
+* [Bee Swarm guides](guides/bee-swarm-guides.md)
+* [Reading hourly reports](guides/reading-hourly-reports.md)
+* [Planter bonuses and drops](guides/planters-and-nectar.md)
+* [Farming materials](guides/farming-materials.md)
+* [Hive and routine tips](guides/hive-tips.md)
+
 ## Standalone Tools
 
 * [Standalone tools](tools/standalone-tools.md)
