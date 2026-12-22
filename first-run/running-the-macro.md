@@ -24,7 +24,7 @@ If you installed with the command-line installer instead of the launcher, follow
 **IMPORTANT:** The `run_macro.command` The file has to stay in the macro folder. Moving it outside the folder will cause the macro to break.
 {% endhint %}
 
-![](../.gitbook/assets/image)
+![](../.gitbook/assets/first-run/macro-folder.png)
 
 #### Permission check
 
@@ -35,7 +35,7 @@ If macOS won't open `run_macro.command`, see [The macro won't open](../troublesh
 ## Windows:
 
 Double-click on the `run_macro.bat` file, and it should open up a new window; it will then ask for administration privileges (Needed so the macro can control your keyboard + mouse):\
-![](../.gitbook/assets/image.png)
+![](../.gitbook/assets/first-run/windows-admin-prompt.png)
 
 > Example image from: top-password.com
 

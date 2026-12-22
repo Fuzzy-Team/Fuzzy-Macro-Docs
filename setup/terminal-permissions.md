@@ -41,7 +41,7 @@ NOTE: On older macOS versions, some of these categories may not show up, which i
 
 <summary>Sample for older macOS versions</summary>
 
-![](<../.gitbook/assets/image (23)>)
+![](../.gitbook/assets/setup/accessibility-older-macos.jpg)
 
 </details>
 
@@ -49,6 +49,6 @@ NOTE: On older macOS versions, some of these categories may not show up, which i
 
 <summary>Sample for newer macOS versions</summary>
 
-![](<../.gitbook/assets/image (24)>)
+![](../.gitbook/assets/setup/accessibility-newer-macos.jpg)
 
 </details>

@@ -8,7 +8,7 @@ description: Start and stop the macro, watch streams, read logs and compare repo
 
 Overview totals honey earned, honey per hour, macro time and how many profiles are running across every computer you've paired. Below that is each computer with its profiles and the latest activity.
 
-![Overview with one profile running](../.gitbook/assets/remote-overview.png)
+![Overview with one profile running](../.gitbook/assets/remote/overview.png)
 
 The button on each profile changes with its state:
 
@@ -44,7 +44,7 @@ Activity is a live feed of the macro's logs, like the Discord webhook. Pick one 
 
 This needs **Show recent Macro logs to owner** turned on in the launcher.
 
-![The Activity feed](../.gitbook/assets/remote-activity.png)
+![The Activity feed](../.gitbook/assets/remote/activity.png)
 
 ## Reports
 
@@ -55,17 +55,17 @@ Reports are interactive versions of the hourly and session reports. Choose **Hou
 - How the time split between gathering, converting and other tasks
 - Bosses, bugs, vicious bees, quests and disconnects
 
-![A live session report](../.gitbook/assets/remote-reports.png)
+![A live session report](../.gitbook/assets/remote/reports.png)
 
 Further down is buff uptime. Click a buff to show or hide it, and hover over a point to see every buff that was active then.
 
-![Buff uptime with a hover readout](../.gitbook/assets/remote-reports-buffs.png)
+![Buff uptime with a hover readout](../.gitbook/assets/remote/reports-buffs.png)
 
 Drag across a graph to zoom, and use the arrow keys to move the readout. **Export CSV** and **Export JSON** download the data.
 
 **Compare** overlays up to five past sessions or hours on the same graphs, or shows them side by side. The dashboard keeps your last 10 sessions.
 
-![Comparing two sessions](../.gitbook/assets/remote-reports-compare.png)
+![Comparing two sessions](../.gitbook/assets/remote/reports-compare.png)
 
 A new session shows "No report data yet" until it has collected a few minutes of samples.
 
@@ -75,7 +75,7 @@ Streams shows a blurred preview of each instance's stream. Click it to watch liv
 
 You can also **Disable stream**, **Hide stream**, or **Rotate viewing link** to replace the stream link so the old one stops working.
 
-![Watching a live stream](../.gitbook/assets/remote-streams.jpg)
+![Watching a live stream](../.gitbook/assets/remote/streams.jpg)
 
 ## Devices
 
@@ -85,4 +85,4 @@ Devices lists every paired computer with its profiles. Each profile shows its st
 
 If a profile's macro is too old, it shows "Macro update available" and some features stay off until you update, such as task details and rotating the stream link.
 
-![The Devices page](../.gitbook/assets/remote-devices.png)
+![The Devices page](../.gitbook/assets/remote/devices.png)

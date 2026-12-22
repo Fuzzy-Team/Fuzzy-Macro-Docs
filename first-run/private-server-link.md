@@ -10,7 +10,7 @@ description: Add your Bee Swarm Simulator private server link to Fuzzy Macro so 
 
 Open Bee Swarm Simulator -> Servers -> click the three dots on your server -> Configure -> scroll down and copy the VIP server link.
 
-![VIP server link screenshot](<../.gitbook/assets/image (27)>)
+![VIP server link screenshot](../.gitbook/assets/first-run/private-server-link.png)
 {% endstep %}
 
 {% step %}

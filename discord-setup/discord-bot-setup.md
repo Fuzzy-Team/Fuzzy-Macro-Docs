@@ -24,7 +24,7 @@ Your bot token is a password. Never share it, post it in screenshots, or put it 
 
 Open the [Discord Developer Portal](https://discord.com/developers/applications), select **New Application**, give it a name, accept Discord’s terms, and create it.
 
-> ![](<../.gitbook/assets/image (6).png>)
+> ![](../.gitbook/assets/discord/new-application.png)
 {% endstep %}
 
 {% step %}
@@ -34,7 +34,7 @@ In the new application, select **Bot** in the sidebar, then choose **Add Bot** i
 
 Under **Privileged Gateway Intents**, enable **Message Content Intent** and save your changes. This is the only privileged intent Fuzzy Macro uses, so **Presence Intent** and **Server Members Intent** can stay off. Without Message Content Intent the bot cannot connect.
 
-> ![](<../.gitbook/assets/image (8).png>)
+> ![](../.gitbook/assets/discord/bot-token.png)
 {% endstep %}
 
 {% step %}
@@ -57,7 +57,7 @@ If you plan to enable **Pin Stream URL in Discord**, also grant **Manage Message
 
 Copy the generated install link, open it, select your server, and authorize the bot.
 
-> ![](<../.gitbook/assets/image (9).png>)
+> ![](../.gitbook/assets/discord/installation-settings.png)
 {% endstep %}
 
 {% step %}
@@ -67,7 +67,7 @@ Create a private channel such as `#fuzzy-macro`, or choose an existing channel. 
 
 Enable Discord **Developer Mode** (User Settings → Advanced), right-click the channel, and choose **Copy Channel ID**.
 
-> ![](<../.gitbook/assets/image (10).png>)
+> ![](../.gitbook/assets/discord/copy-channel-id.png)
 {% endstep %}
 
 {% step %}
@@ -89,7 +89,7 @@ Treat the token like your Discord password.
 
 The bot uses the Channel ID as its default destination for macro notifications. You do not need a webhook URL in bot-only mode.
 
-> ![](<../.gitbook/assets/image (11).png>)
+> ![](../.gitbook/assets/discord/bot-settings.png)
 
 Next: [restrict who can control the macro and learn the commands](bot-commands.md).
 

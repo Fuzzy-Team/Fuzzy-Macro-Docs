@@ -40,8 +40,8 @@ If your screen is not one of the resolutions above, turn on **Config → App Set
 Set your color profile to "sRGB IEC61966-2.1"\
 Alternatively, set your preset to "Internet & Web (sRGB)"
 
-![](<../.gitbook/assets/image (20)>)
+![](../.gitbook/assets/setup/display-settings.png)
 
-![](<../.gitbook/assets/image (21)>)
+![](../.gitbook/assets/setup/color-profile.jpg)
 
-![](<../.gitbook/assets/image (22)>)
+![](../.gitbook/assets/setup/color-preset.jpg)

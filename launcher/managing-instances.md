@@ -23,7 +23,7 @@ The **...** menu has everything else:
 
 Only one instance can run at a time.
 
-![An instance with its ... menu open](../.gitbook/assets/launcher-instance-menu.png)
+![An instance with its ... menu open](../.gitbook/assets/launcher/instance-menu.png)
 
 {% hint style="info" %}
 **Update from a Commit** installs an unreleased build from GitHub. Commits aren't releases, so they can be unfinished. Your profiles and patterns are kept.
@@ -56,7 +56,7 @@ The log under each instance can be searched or cut down to **Errors only**. You 
 | Setup | Reopens permissions and the search for copies of Fuzzy Macro |
 | Launcher folder, Python environment | Opens those folders |
 
-![Launcher settings](../.gitbook/assets/launcher-settings.png)
+![Launcher settings](../.gitbook/assets/launcher/settings.png)
 
 ## Remote Access
 

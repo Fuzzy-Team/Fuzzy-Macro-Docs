@@ -22,7 +22,7 @@ Activating the stack costs 25 tickets and gives every buff you've added. It last
 
 ## Bee moods
 
-![Which fields make each bee happy or unhappy](../.gitbook/assets/guide-bee-moods.webp)
+![Which fields make each bee happy or unhappy](../.gitbook/assets/guides/bee-moods.png)
 
 ## A daily routine for late game
 

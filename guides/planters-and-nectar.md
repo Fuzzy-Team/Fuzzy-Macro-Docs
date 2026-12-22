@@ -34,16 +34,16 @@ To have the macro look after planters, see [Set up and maintain planters](../usi
 
 ## Growth times and best fields
 
-![Table of planter growth times, nectar bonuses and best fields](../.gitbook/assets/guide-planter-1.png)
+![Table of planter growth times, nectar bonuses and best fields](../.gitbook/assets/guides/planter-1.png)
 
 ## Wax
 
-![Which planters and fields drop wax](../.gitbook/assets/guide-planter-2.png)
+![Which planters and fields drop wax](../.gitbook/assets/guides/planter-2.png)
 
 ## Special drops
 
-![Special drops from planters in each field](../.gitbook/assets/guide-planter-3.webp)
+![Special drops from planters in each field](../.gitbook/assets/guides/planter-3.png)
 
 ## Token amounts
 
-![Roughly how many tokens each planter drops](../.gitbook/assets/guide-planter-4.webp)
+![Roughly how many tokens each planter drops](../.gitbook/assets/guides/planter-4.png)

@@ -30,19 +30,19 @@ You pair a whole computer, not one instance. Every instance in the launcher on t
 3. Optionally, add up to five Discord user IDs as read-only viewers. They can see status, and reports too if you tick **Let viewers read shared reports**.
 4. Press **Save access**.
 
-![The Remote Access tab in the launcher](../.gitbook/assets/launcher-remote-access.png)
+![The Remote Access tab in the launcher](../.gitbook/assets/launcher/remote-access.png)
 
 ## Pair the computer
 
 1. In **Remote Access**, press **Pair Remote**.
 2. Press **Open Dashboard** and sign in.
 
-   ![The Pair this computer dialog in the launcher](../.gitbook/assets/launcher-pair-remote.png)
+   ![The Pair this computer dialog in the launcher](../.gitbook/assets/launcher/pair-remote.png)
 
 3. On the dashboard, open **Devices** and press **+ Pair computer**.
 4. Complete the Cloudflare check and copy the one-time code. It expires after five minutes.
 
-   ![Pair a computer on the dashboard](../.gitbook/assets/remote-pair-device.png)
+   ![Pair a computer on the dashboard](../.gitbook/assets/remote/pair-device.png)
 
 5. Back in the launcher, paste the code into **Pairing code** and press **Pair**.
 6. Close the dialog on the dashboard and refresh. The computer and all of its instances now show on the Devices page.

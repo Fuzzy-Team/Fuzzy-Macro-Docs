@@ -10,16 +10,16 @@ These guides are by members of the Fuzzy Macro community, collected from the gui
 
 ## Glue
 
-![Glue farming guide](../.gitbook/assets/guide-material-1.png)
+![Glue farming guide](../.gitbook/assets/guides/material-1.png)
 
 ## Glitter
 
-![Glitter farming guide](../.gitbook/assets/guide-material-2.webp)
+![Glitter farming guide](../.gitbook/assets/guides/material-2.png)
 
 ## Magic beans
 
-![Magic bean guide](../.gitbook/assets/guide-material-3.webp)
+![Magic bean guide](../.gitbook/assets/guides/material-3.png)
 
 ## Oil
 
-![Oil farming guide](../.gitbook/assets/guide-material-4.png)
+![Oil farming guide](../.gitbook/assets/guides/material-4.png)
