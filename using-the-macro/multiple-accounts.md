@@ -10,6 +10,17 @@ Some settings here are newer than the stable release, 1.4.0. Each one says which
 
 Each account runs its own copy of the macro with its own Discord bot. To run one on the same Mac, see [Set up a second macOS account](../second-account/setup.md).
 
+## Two Roblox windows in one macOS account
+
+Members have opened a second Roblox client to play two accounts side by side on macOS. It can stop working after a Roblox update.
+
+1. Open Roblox and join a game on your first account. Do this before you open the second client.
+2. In Finder, open **Applications**, right-click **Roblox** and choose **Show Package Contents**.
+3. Open **Contents → MacOS** and open **RobloxPlayer**.
+4. In your browser, sign in to the second account and join from there.
+
+This isn't a way to macro two accounts at once. Fuzzy Macro closes Roblox before it rejoins, which takes the other client with it.
+
 ## Alt Sync
 
 On the main account, go to **Boost → Alt Sync**.
