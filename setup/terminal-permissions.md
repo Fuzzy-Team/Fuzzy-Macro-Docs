@@ -30,7 +30,7 @@ If Terminal does not show up there, it should appear after running the macro.
 When you start the macro, it checks Accessibility and Screen & System Audio Recording (called Screen Recording on older macOS) and asks macOS for any that are missing. After you allow them, start the macro again.
 
 {% hint style="info" %}
-macOS 10.12 to 10.14 has no Screen Recording category. If the macro still can't see the screen there, update to the latest beta.
+macOS 10.12 to 10.14 has no Screen Recording category. If the macro still can't see the screen there, update to 1.5.0 or later.
 {% endhint %}
 
 {% hint style="warning" %}

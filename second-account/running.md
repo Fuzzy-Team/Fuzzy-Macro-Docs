@@ -19,12 +19,12 @@ You can close the RmacDP window while the macro runs. The second account keeps g
 ## Stop and disconnect
 
 1. Press **Take Control** and stop the macro with F3.
-2. If you'll macro again later, close the window and leave RmacDP open. You can press **Show** whenever you want it back.
-3. When you're done for the day, save your work in both accounts and restart your Mac. That signs the second account out safely.
+2. Press **Disconnect**, or quit RmacDP. The second account stays signed in and its apps stay open.
+3. To macro again, open RmacDP and press **Connect**. You don't need to restart.
 
-Pressing **Disconnect** or quitting RmacDP ends the connection. The second account stays signed in, but it loses its screen, so the macro may stop working. Your screen may flicker for a moment in the next 20 seconds. Restart your Mac before you connect again.
+Always stop the macro first. After RmacDP quits, the macro's clicks and keys may land on your own desktop. To hide the window while the macro runs, close it instead.
 
-Don't log out from the second account's Apple menu, because that can freeze your screen.
+To sign the second account out, save your work in both accounts and restart your Mac. Don't log out from the second account's Apple menu, because that can freeze your screen.
 
 ## Roblox in both accounts at once
 

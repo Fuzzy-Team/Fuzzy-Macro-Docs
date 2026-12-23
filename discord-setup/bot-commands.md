@@ -20,7 +20,7 @@ A category you leave blank is open to everyone who can use the bot.
 
 ## Slash or prefix commands
 
-Older macOS installs can't use slash commands. Type `fuzz!` instead of `/`, as in `fuzz!ping`. From 1.4.1d you can choose this with **Command Style**.
+Older macOS installs can't use slash commands. Type `fuzz!` instead of `/`, as in `fuzz!ping`. From 1.5.0 you can choose this with **Command Style**.
 
 ## Useful commands
 
@@ -34,4 +34,4 @@ Type `/help` in Discord for the command list that matches the current macro vers
 
 `/macromode` can switch between normal, alt, quests, field, bug runs, boost, resources, and vic hop. `/standby` stops the macro, quits Roblox, and keeps the Mac awake, optionally for a set time such as `30m`.
 
-More commands: `/pause`, `/privateserver`, `/shiftlock`, `/swapprofile`, `/amulet`, `/ssa`, `/close`, `/enablegoo`, `/disablegoo`, `/goostatus`, `/mute` and `/unmute` (macOS), and `/interactivereport` (1.4.1d, needs cloudflared).
+More commands: `/pause`, `/privateserver`, `/shiftlock`, `/swapprofile`, `/amulet`, `/ssa`, `/close`, `/enablegoo`, `/disablegoo`, `/goostatus`, `/mute` and `/unmute` (macOS), and `/interactivereport` (1.5.0, needs cloudflared).

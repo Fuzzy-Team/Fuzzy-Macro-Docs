@@ -18,9 +18,9 @@ These are under **Config → Discord**.
 
 ## Reports
 
-**Buff Uptime Options** picks the buffs to track. **Side Buff Options** picks up to 5 for the side card. **Card Report Layout** (1.4.1d) gives the first 9 buffs their own graphs. For live reports in a browser, see [Fuzzy Remote](../remote/using-the-dashboard.md).
+**Buff Uptime Options** picks the buffs to track. **Side Buff Options** picks up to 5 for the side card. **Card Report Layout** (1.5.0) gives the first 9 buffs their own graphs. For live reports in a browser, see [Fuzzy Remote](../remote/using-the-dashboard.md).
 
-## Statistics (1.4.1)
+## Statistics (1.5.0)
 
 The interactive report has a **Statistics** tab showing how your runs went over time. Open the report from the Home tab, or with `/interactivereport`. Pick **This session**, **Today**, **Last 7 days**, **Last 30 days** or **Lifetime**.
 

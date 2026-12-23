@@ -8,7 +8,7 @@ If you use the [Fuzzy Macro Launcher](../launcher/fuzzy-macro-launcher.md), try 
 
 ## No module named ...
 
-Update to the latest version, then double-click `install_dependencies.command` in the macro folder (`install_dependencies.bat` on Windows). For `No module named easyocr`, you need 1.4.1c or later.
+Update to the latest version, then double-click `install_dependencies.command` in the macro folder (`install_dependencies.bat` on Windows). For `No module named easyocr`, you need 1.5.0 or later.
 
 If a module is still missing, or it happens after an update mixed old and new files, do a clean install into a new folder.
 

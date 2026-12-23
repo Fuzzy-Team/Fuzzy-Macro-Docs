@@ -13,7 +13,7 @@ Fuzzy Remote is in beta and invite only. To get access, join the Discord and DM 
 ## What you need
 
 - The [Fuzzy Macro Launcher](../launcher/fuzzy-macro-launcher.md), version 0.7.4 or newer. Remote runs through the launcher, not Fuzzy Macro itself.
-- Fuzzy Macro 1.4.1d or newer on the instances you want to control, so they can link up
+- Fuzzy Macro 1.5.0 or newer on the instances you want to control, so they can link up
 - An invited account on the dashboard
 
 You pair a whole computer, not one instance. Every instance in the launcher on that computer shows up on the dashboard, where they're called profiles, and they all share the same access settings.

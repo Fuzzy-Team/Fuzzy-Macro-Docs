@@ -30,7 +30,7 @@ The gather repeats the pattern from wherever the last loop ended. If a loop ends
 | Rose | `supercat` |
 | Hive Hub | `hive_hub` |
 
-Up to 1.4.1d, Spider uses `cornerxe_lol` and Coconut uses `cornerxsnake`.
+Before 1.5.0, Spider uses `cornerxe_lol` and Coconut uses `cornerxsnake`. Fields you've already saved keep their settings.
 
 ## Patterns for any field
 
@@ -180,7 +180,7 @@ Overlapping squares and diamonds that turn the camera. It adds small pushes in t
 
 ## Patterns for certain fields
 
-**Shape** only lists these in the fields they work in. In any other field, the gather uses `e_lol`. After 1.4.1d, **Show Disabled Patterns in Pattern Selector** under **Config → App Settings** lets you use them anywhere.
+**Shape** only lists these in the fields they work in. In any other field, the gather uses `e_lol`. From 1.5.0, **Show Disabled Patterns in Pattern Selector** under **Config → App Settings** lets you use them anywhere.
 
 ### PineSkirt
 
@@ -208,7 +208,7 @@ Overlapping squares and diamonds that turn the camera. It adds small pushes in t
 
 ### bambe
 
-**Bamboo**, and **Spider** after 1.4.1d. Loops out to one side, then walks four lanes. Size makes it bigger, Width repeats the lanes. A loop ends about 9 flowers from its start.
+**Bamboo**, and **Spider** from 1.5.0. Loops out to one side, then walks four lanes. Size makes it bigger, Width repeats the lanes. A loop ends about 9 flowers from its start.
 
 ![Four lanes behind a longer path that loops out to the right](../.gitbook/assets/patterns/bambe.png)
 
