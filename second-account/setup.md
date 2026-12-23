@@ -6,14 +6,15 @@ description: Run Fuzzy Macro on an alt in a second macOS account, inside a windo
 
 You can macro on an alt in a second macOS account while you use your Mac normally. [macRDP](https://github.com/LaganYT/macRDP) shows the second account's desktop in a window, and Fuzzy Macro runs inside it.
 
-macRDP is a changed version of RmacDP, and had the same name before 0.6.0. It adds **View Only**, shows the second account's mouse pointer, keeps the macro running when you close the window, lets you disconnect and connect again without restarting, and works around some macOS bugs. You need version 0.6.0 or later. The [original RmacDP](https://github.com/Emanboiee/RmacDP) doesn't have these changes. macRDP is separate from Fuzzy Macro.
+macRDP is a changed version of RmacDP, and had the same name before 0.6.0. It adds **View Only**, shows the second account's mouse pointer, keeps the macro running when you close the window, lets you disconnect and connect again without restarting, and works around some macOS bugs. You need version 0.6.1 or later. The [original RmacDP](https://github.com/Emanboiee/RmacDP) doesn't have these changes. macRDP is separate from Fuzzy Macro.
 
 {% hint style="danger" %}
 **Read this before you connect.** macRDP uses Apple's Screen Sharing, and macOS has bugs that can affect your whole Mac.
 
 * **Don't sign the second account out. Restart your Mac instead.** Signing it out can freeze your screen. It can also leave a macOS audio service called `audiomxd` using most of a CPU core until you restart. One Mac crashed and restarted while this was happening. We don't know if it caused the crash.
 * **Stop the macro before you disconnect or quit macRDP.** macRDP sends the macro's clicks and keys to the second account. After you quit, they may land on your own desktop.
-* **A small helper keeps running after you disconnect or quit.** It holds on to the second account's screen so you can connect again without restarting. It never clicks, types or shows a picture. macOS says the second account is being viewed while it runs, and it ends when you restart your Mac.
+* **A small helper keeps running after you disconnect or quit.** It holds on to the second account's screen so you can connect again without restarting. It never clicks, types or shows a picture. macOS says the second account is being viewed while it runs, and it ends when you restart your Mac. If its connection drops, it connects again by itself within seconds.
+* **Leave macRDP open after you disconnect if you can.** If the helper stops, macRDP starts a new one before you lose the second account's screen. It can't do that after you quit.
 * **If macRDP warns you that the account is already signed in, restart your Mac before you connect.** That means the helper isn't running, and the picture would mix parts of both desktops. Your screen may also flicker for a moment when the helper stops.
 * **Your screen can go black or freeze.** macRDP tries to fix this within a few seconds. If it lasts more than a minute, hold the power button until your Mac turns off, then turn it back on.
 
@@ -46,7 +47,7 @@ You don't need to sign in to it yet. If you do, restart your Mac before you conn
 Stay in your main account.
 
 1. Download the `.dmg` from the [macRDP releases](https://github.com/LaganYT/macRDP/releases) and drag macRDP into Applications.
-2. If you already use macRDP or RmacDP, save your work in both accounts, quit it and restart your Mac before you replace it. Move the old RmacDP app to the Trash. Your settings and saved password carry over. Don't sign in to the second account until you've finished the steps below.
+2. If you already use macRDP 0.6.0 or later, stop the macro, press **Disconnect**, quit macRDP and replace the app. You don't need to restart unless macRDP warns you that the account is already signed in. If you use RmacDP, save your work in both accounts, quit it, restart your Mac and move the old app to the Trash. Don't sign in to the second account until you've finished the steps below. Your settings and saved password carry over either way.
 3. Open the new one. If macOS blocks it, press **Done**, go to **System Settings > Privacy & Security**, scroll to **Security** and press **Open Anyway**.
 4. Press **Grant Access** and allow macRDP under Accessibility. On macOS 27.3, that setting is **System Settings > Privacy & Security > System & App Protection Override**. Use the **+** menu there to add macRDP. If it asks you to relaunch, press **Relaunch**. After an update you may have to remove macRDP, or the old RmacDP, from that list and add it again.
 {% endstep %}

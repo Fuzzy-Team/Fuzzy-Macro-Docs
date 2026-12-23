@@ -20,7 +20,7 @@ description: Fix screen freezes, black screens, ignored clicks and connection er
 
 **macRDP says "Failed to connect to server".** Turn Screen Sharing off and on again in **System Settings > General > Sharing**, then reconnect.
 
-**macRDP says the account is already signed in, or the picture shows parts of your own desktop.** The second account lost its own screen. That happens if you signed in to it without macRDP, or if macRDP's helper stopped. Press **Cancel** if macRDP asks, save your work in both accounts, restart your Mac and connect again. Enter the password in macRDP itself, not in the window that opens, or the helper won't start.
+**macRDP says the account is already signed in, or the picture shows parts of your own desktop.** The second account lost its own screen. That happens if you signed in to it without macRDP, or if macRDP's helper stopped while macRDP was closed. Press **Cancel** if macRDP asks, save your work in both accounts, restart your Mac and connect again. Enter the password in macRDP itself, not in the window that opens, or the helper won't start.
 
 **The resolution doesn't change.** The second account keeps the size it signed in with. Restart your Mac, pick the size you want and connect.
 

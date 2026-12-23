@@ -19,8 +19,8 @@ You can close the macRDP window while the macro runs. The second account keeps g
 ## Stop and disconnect
 
 1. Press **Take Control** and stop the macro with F3.
-2. Press **Disconnect**, or quit macRDP. The second account stays signed in and its apps stay open.
-3. To macro again, open macRDP and press **Connect**. You don't need to restart.
+2. Press **Disconnect**. The second account stays signed in and its apps stay open. You can quit macRDP too, but leaving it open is safer because it can restart its helper if that stops.
+3. To macro again, press **Connect** in macRDP. You don't need to restart.
 
 Always stop the macro first. After macRDP quits, the macro's clicks and keys may land on your own desktop. To hide the window while the macro runs, close it instead.
 
