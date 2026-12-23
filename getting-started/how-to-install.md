@@ -78,16 +78,6 @@ If you don't have the Python environment Fuzzy Macro needs, the launcher downloa
 
 Have a Fuzzy Macro folder the launcher didn't find? Press **+** and choose **Add Existing…**.
 
-## Video tutorial
-
-### macOS
-
-{% embed url="https://youtu.be/hTA_DSBkfnk" %}
-
-### Windows
-
-Coming soon...
-
 ## Next steps
 
 {% hint style="success" %}
