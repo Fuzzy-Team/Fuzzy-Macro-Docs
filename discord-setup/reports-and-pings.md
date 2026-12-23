@@ -20,6 +20,19 @@ These are under **Config → Discord**.
 
 **Buff Uptime Options** picks the buffs to track. **Side Buff Options** picks up to 5 for the side card. **Card Report Layout** (1.4.1d) gives the first 9 buffs their own graphs. For live reports in a browser, see [Fuzzy Remote](../remote/using-the-dashboard.md).
 
+## Statistics (1.4.1)
+
+The interactive report has a **Statistics** tab showing how your runs went over time. Open the report from the Home tab, or with `/interactivereport`. Pick **This session**, **Today**, **Last 7 days**, **Last 30 days** or **Lifetime**.
+
+It shows time spent gathering, converting, collecting and on planters, and on bugs and bosses. You can also chart boss kills, Vicious Bee kills, bug fights won, quests done, planter harvests and disconnects.
+
+* History starts when you update. Older reports aren't imported.
+* Totals cover every profile in one copy of the macro.
+* Paused time is left out, so times can be lower than in the hourly and session reports.
+* Walking counts toward the task you're walking to.
+
+Anyone with your report link can see these totals.
+
 ## Pings
 
 Enter your **Discord User ID**, then choose events: critical errors, disconnects, deaths, emergency balloon, reports, unusual sprouts, Windy Bee, Gummyball, Guiding Star and night detected. Night detected needs Stinger Hunt. Set **Emergency Balloon Time (m)** higher than your balloon convert timing.

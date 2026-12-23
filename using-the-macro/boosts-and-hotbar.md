@@ -5,7 +5,7 @@ description: Use hotbar items, field boosters, Guiding Star taps, Auto Field Boo
 # Boosts and hotbar
 
 {% hint style="info" %}
-Some settings here are newer than the stable release, 1.4.0. Each one says which beta added it. See [Updates and betas](../using-the-macro/updates.md).
+Some settings here are newer than the stable release, 1.4.0. Each one says which version added it. See [Updates and betas](../using-the-macro/updates.md).
 {% endhint %}
 
 ## Hotbar
@@ -44,4 +44,18 @@ On **Boost → Buffs**, turn on **Blue Booster**, **Red Booster** or **Mountain 
 
 ## Sticker Stack
 
-Choose **Sticker**, **Ticket** or **Sticker/Ticket** as the **Item**. With stickers, trade away any you want to keep first. **Sticker Stack Interrupts gathering** activates it as soon as it's ready.
+Choose **Sticker**, **Ticket** or **Sticker/Ticket** as the **Item**. **Sticker Stack Interrupts gathering** activates it as soon as it's ready.
+
+### Keep stickers out of the stack (1.4.1)
+
+**Keep These Stickers** lists stickers, hive skins, cub skins and vouchers. Selected ones are never stacked. Search the list and click to select or deselect.
+
+Hive skins, cub skins, star signs, vouchers, the Cyan Decorative Border and the Sideways Spirit Bear are selected to begin with. To stack a hive skin, deselect it. This replaces the old **Use Hive Skins** switch. If you had that switch on, your hive skins start deselected.
+
+{% hint style="warning" %}
+If you deselect everything, the macro can stack any sticker, including hive skins.
+{% endhint %}
+
+When the game asks to add a sticker you're keeping, the macro answers **No** and tries the next one. If it can't read the question, it also answers **No** and tries again in 15 minutes.
+
+Before 1.4.1, the macro stacks the first sticker it finds. Trade away any you want to keep.

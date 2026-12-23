@@ -8,7 +8,7 @@ description: On Macs with a built-in camera notch, turn on Roblox's scale-to-fit
 **This step is not applicable for all Macs. If you do not see the option described below, you can skip this step. It mainly applies to Macs with built-in (embedded) cameras.**
 {% endhint %}
 
-If the macro asks you to enable Roblox scaling and you already have, press **OK** and continue. Later betas fix this.
+From 1.4.1 the macro checks this option itself and doesn't ask when it's already on. If an older version or an older macOS still asks after you've turned it on, press **OK** and continue.
 
 {% stepper %}
 {% step %}

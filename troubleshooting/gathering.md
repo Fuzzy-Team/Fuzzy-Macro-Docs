@@ -10,6 +10,18 @@ description: Fix field drift, gathers that reset early, a backpack that never em
 * Lower **Size**.
 * Check that **Sprinkler Type** and **Sprinkler Slot** are right.
 
+## The bag is "full" after a few minutes
+
+If the gather ends early and you see your character step out of the field, drift is the likely cause. With a skillet pattern, turn **Field Drift Compensation** off and try another pattern, such as `kettle`.
+
+## AI Gathering pauses between tokens
+
+Older Macs, mostly Intel ones, can take several seconds to read each frame. Use a normal pattern such as `kettle` instead.
+
+## The character stands still after converting a balloon
+
+This was reported on 1.3.5 and can end in an idle kick. Update to 1.4.0 or later.
+
 ## Gathers reset in the middle
 
 **Inactive Honey Reset (Beta)** is on by default. It resets when the macro sees no honey gain for 30 seconds, even while gathering with a full backpack. Turn it off under **Config → Rejoin & Recovery** if it resets gathers you want to keep. From 1.4.1c you can change **Inactive Honey Timeout (secs)**.

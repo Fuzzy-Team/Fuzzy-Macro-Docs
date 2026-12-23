@@ -22,7 +22,7 @@ The macro watches for Bee Swarm's loading screen to come and go, with the sprink
 
 ## Rejoin settings
 
-* **Always Rejoin** is on by default and rejoins whenever the macro starts. Turn it off to keep the Roblox session you already have open. Then set **Hive Slot** to the hive you own.
+* **Always Rejoin** is on by default and rejoins whenever the macro starts. Turn it off to keep the Roblox session you already have open. Then set **Hive Slot** (1.4.1a) to the hive you own.
 * **Exclude Hive Slot On Private-Server Rejoin** skips the slots you pick, only on a private server.
 * **Scheduled Rejoin Mode** rejoins every X hours, or daily at a time in local time or UTC.
 * **Stop Macro After X Hours** stops the macro. 0 turns it off.

@@ -5,7 +5,7 @@ description: Set up bug runs, Stinger Hunt, Stump Snail, Coconut Crab, King Beet
 # Mobs and bosses
 
 {% hint style="info" %}
-Some settings here are newer than the stable release, 1.4.0. Each one says which beta added it. See [Updates and betas](../using-the-macro/updates.md).
+Some settings here are newer than the stable release, 1.4.0. Each one says which version added it. See [Updates and betas](../using-the-macro/updates.md).
 {% endhint %}
 
 These are on the **Kill** tab.

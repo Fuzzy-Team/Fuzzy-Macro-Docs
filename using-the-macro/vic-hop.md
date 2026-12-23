@@ -14,6 +14,9 @@ Set Roblox **Camera Sensitivity** to **1** first. See [Roblox Settings](../setup
 * **Vic Hop: Minutes Per Server**: moves on after this long. A fight is never cut short.
 * **Vic Hop: Wait After A Lost Fight (secs)**.
 
-## Night Hop (1.4.1d)
+## Find a night server
 
-**Tools → Night Hop** joins public servers until it finds one that's night, then stops. It doesn't claim a hive or hunt. Sign in to Roblox and stop the macro first.
+This joins public servers until it finds one that's night, then stops. It doesn't claim a hive or hunt. Sign in to Roblox and stop the macro first.
+
+* **1.4.1 and later:** **Tools → Server Hop → Find a night server**. See [Server Hop](../tools/standalone-tools.md).
+* **1.4.1d:** **Tools → Night Hop**.

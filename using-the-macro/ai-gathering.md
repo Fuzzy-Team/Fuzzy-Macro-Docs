@@ -10,6 +10,26 @@ AI Gathering follows tokens on screen instead of walking a fixed shape.
 
 On the **Gather** tab, set **Shape** to **Fuzzy AI Gather**. **Preferred Tokens** appears. Choose the tokens to chase and drag them into priority order.
 
+## Hive colors (1.4.1)
+
+In the token list, pick **All**, **Red**, **Blue** or **White**.
+
+* Picking a color hides the other colors' tokens and stops the macro collecting them, for every field and sprout. The choice is saved in your profile.
+* Red, Blue and White each keep their own order for each field, starting from a preset. Click the selected color again to restore its preset, then **Save Tokens**.
+* **All** uses the field's normal ranking and labels tokens that only some hive colors use.
+
+Related tokens, such as the bear morphs, share one row. Hover over its icon to see what's in it.
+
+## Sprout tokens (1.4.1)
+
+Sprouts have their own list under **Collect → Sprouts**, with the same hive colors and three buttons:
+
+* **Loot Only**: the field's own drop, then other loot.
+* **Loot Then Abilities**: the same, then Token Link and ability tokens.
+* **Clear**: unticks everything.
+
+A list you've already saved doesn't change until you press one of these.
+
 ## Models
 
 Under **Config → App Settings**:

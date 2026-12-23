@@ -5,7 +5,7 @@ description: Coordinate a main account with alts using Alt Sync, account roles a
 # Running several accounts
 
 {% hint style="info" %}
-Some settings here are newer than the stable release, 1.4.0. Each one says which beta added it. See [Updates and betas](../using-the-macro/updates.md).
+Some settings here are newer than the stable release, 1.4.0. Each one says which version added it. See [Updates and betas](../using-the-macro/updates.md).
 {% endhint %}
 
 Each account runs its own copy of the macro with its own Discord bot. To run one on the same Mac, see [Set up a second macOS account](../second-account/setup.md).

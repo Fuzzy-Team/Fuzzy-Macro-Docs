@@ -95,6 +95,8 @@
 * [Install and Python errors](troubleshooting/install-errors.md)
 * [Walking to the wrong place](troubleshooting/wrong-place.md)
 * [Gathering problems](troubleshooting/gathering.md)
+* [Planter problems](troubleshooting/planters.md)
+* [Report and stream problems](troubleshooting/reports.md)
 * [Rejoining and join errors](troubleshooting/rejoining.md)
 
 ## Custom Patterns

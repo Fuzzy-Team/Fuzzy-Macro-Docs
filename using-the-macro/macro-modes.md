@@ -25,6 +25,19 @@ Use the **Macro Mode** dropdown on the Home tab. You can also use the `/macromod
 
 Your task order is under **Config → Task Priorities**. Drag tasks to change which one the macro tries first.
 
+### Change tasks from the Home tab (1.4.1)
+
+The Home tab lists your enabled tasks.
+
+* **Reorder:** drag a task, or select its grip and press the up or down arrow key. This changes your Task Priorities order.
+* **Turn off:** hover over a task and press the **X**. It's the same switch as on the task's own tab.
+
+Some rows behave a little differently:
+
+* Gather entries for the same field share one place in the order, so they move together.
+* In **Field** mode each field is one row, and its **X** turns off every gather entry for that field.
+* The **X** on Planters sets **Planter mode** to **Off**. To turn planters back on, choose **Manual** or **Auto** on the Planters tab.
+
 A task only runs when both of these are true:
 
 * It is switched on in its own tab (for example, a gather field is enabled on the Gather tab, or a mob is enabled on the Kill tab).

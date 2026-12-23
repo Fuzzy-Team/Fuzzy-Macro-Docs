@@ -5,7 +5,7 @@ description: Set up dispensers, printer, Memory Match, Wind Shrine, sprouts, Bee
 # Collecting
 
 {% hint style="info" %}
-Some settings here are newer than the stable release, 1.4.0. Each one says which beta added it. See [Updates and betas](../using-the-macro/updates.md).
+Some settings here are newer than the stable release, 1.4.0. Each one says which version added it. See [Updates and betas](../using-the-macro/updates.md).
 {% endhint %}
 
 Each item on the **Collect** tab has its own switch. [The blender](blender-craft-queue.md) has its own page.

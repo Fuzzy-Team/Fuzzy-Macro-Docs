@@ -5,7 +5,7 @@ description: Every gather field, sprinkler and converting setting in Fuzzy Macro
 # Gathering and converting settings
 
 {% hint style="info" %}
-Some settings here are newer than the stable release, 1.4.0. Each one says which beta added it. See [Updates and betas](../using-the-macro/updates.md).
+Some settings here are newer than the stable release, 1.4.0. Each one says which version added it. See [Updates and betas](../using-the-macro/updates.md).
 {% endhint %}
 
 [Your first gather](../first-run/your-first-gather.md) walks through the basics.
