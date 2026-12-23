@@ -8,6 +8,16 @@ Use this page to install Fuzzy Macro from a terminal, without the launcher. If y
 
 The installer puts Fuzzy Macro in a folder called `Fuzzy Macro` in your Downloads folder, sets up Python and adds a shortcut to your Desktop. If that folder already exists, the installer keeps your profiles, patterns and data and moves the old folder to the Trash or Recycle Bin.
 
+## Video tutorial
+
+### macOS
+
+{% embed url="https://youtu.be/hTA_DSBkfnk" %}
+
+### Windows
+
+Coming soon...
+
 ## macOS
 
 You need macOS 13 or newer on Apple silicon, or macOS 10.12 or newer on Intel.
