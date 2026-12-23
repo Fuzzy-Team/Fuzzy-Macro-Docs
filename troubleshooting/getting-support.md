@@ -25,7 +25,7 @@ If the macro crashed, also click **Open Log Folder** in the same section and sen
 
 ## Permission problems
 
-If the macro will not start, or clicks and keys do nothing, reopen permission setup in the [Fuzzy Macro Launcher](../launcher/fuzzy-macro-launcher.md) (**Settings > Setup > Open Setup**). If you use the command-line installer, see [Terminal Permissions (macOS)](../setup/terminal-permissions.md).
+If the macro will not start, or clicks and keys do nothing, reopen permission setup in the [Fuzzy Macro Launcher](../getting-started/how-to-install.md#allow-permissions-macos) (**Settings > Setup > Open Setup**). If you use the command-line installer, see [Terminal Permissions (macOS)](../setup/terminal-permissions.md).
 
 ## Other problems
 
