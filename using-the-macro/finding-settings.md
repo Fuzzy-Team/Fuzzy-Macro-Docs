@@ -21,7 +21,7 @@ Under **App Settings → Appearance** you can turn on **Top Navigation** to show
 
 ## Window options
 
-* **Text Size** and **Font** change how the window reads. Text Size needs 1.4.1c.
+* **Text Size** and **Font** change how the window reads. Text Size needs 1.5.0.
 * **Hidden Patterns** removes patterns from the Gather list.
-* **Mini Window**, **Always on Top** and **Hide on Run** need 1.4.1d.
-* From 1.4.1c, **Cmd+K** (**Ctrl+K** on Windows) searches settings.
+* **Mini Window**, **Always on Top** and **Hide on Run** need 1.5.0.
+* From 1.5.0, **Cmd+K** (**Ctrl+K** on Windows) searches settings.

@@ -4,28 +4,24 @@ description: Set up bug runs, Stinger Hunt, Stump Snail, Coconut Crab, King Beet
 
 # Mobs and bosses
 
-{% hint style="info" %}
-Some settings here are newer than the stable release, 1.4.0. Each one says which version added it. See [Updates and betas](../using-the-macro/updates.md).
-{% endhint %}
-
 These are on the **Kill** tab.
 
 ## Regular mobs
 
-Turn on Ladybugs, Rhino Beetles, Scorpions, Mantises, Spider or Werewolf. From 1.4.1c you can pick **Fields** for some bugs. **Collect Loot** and **Minimum Time Between Kills (Mins)** need 1.4.1d.
+Turn on Ladybugs, Rhino Beetles, Scorpions, Mantises, Spider or Werewolf. From 1.5.0 you can pick **Fields** for some bugs, and set **Collect Loot** and **Minimum Time Between Kills (Mins)**.
 
 Enter your respawn bonuses under **Respawn Time Modifiers**: **Gifted Vicious Bee**, **Stick Bug Amulet** and **Icicles Beequip**.
 
 ## Stinger Hunt
 
-Hunts the Vicious Bee at night in the fields you leave on. **Target Sense Fight** (1.4.1a) dodges its attacks instead of walking a fixed pattern. To hunt across servers, see [Vic Hop](vic-hop.md).
+Hunts the Vicious Bee at night in the fields you leave on. **Target Sense Fight** (1.5.0) dodges its attacks instead of walking a fixed pattern. To hunt across servers, see [Vic Hop](vic-hop.md).
 
 ## Stump Snail
 
 * **Amulet**: **Keep**, **Replace**, **Stop**, or **Wait for command** from your Discord bot.
 * **Pattern**: **Click**, or **AI Gather**, which needs the AI models.
 * **Regain Balloons Every (Minutes)** and **Convert When Backpack Is Full**.
-* **Max Fight Time (Mins)**: 0 has no limit. 1.4.1c.
+* **Max Fight Time (Mins)**: 0 has no limit. 1.5.0.
 
 ## Other bosses
 

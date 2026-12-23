@@ -23,7 +23,7 @@ Save your work in both accounts before you connect, disconnect or restart.
 ## What you need
 
 * An Apple silicon Mac on macOS 13.5 or later
-* Fuzzy Macro 1.4.1
+* Fuzzy Macro 1.5.0 or later
 * A second Roblox account
 * An admin password for your Mac
 

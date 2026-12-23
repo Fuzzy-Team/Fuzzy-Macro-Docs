@@ -28,7 +28,7 @@ These buttons show on the open instance when **Allow remote controls** is on.
 
 **Configure** changes which profile is loaded, the gather rotation, boosted field gathering, collect and booster toggles, mob toggles and balloon converting.
 
-**Macro settings** replaces it when you also allow full settings and the instance runs Fuzzy Macro 1.4.1d. It shows the macro's own pages. Webhook, bot, private server link and password settings are left out, and you can't run updates, delete or import profiles or start tools that send input.
+**Macro settings** replaces it when you also allow full settings and the instance runs Fuzzy Macro 1.5.0. It shows the macro's own pages. Webhook, bot, private server link and password settings are left out, and you can't run updates, delete or import profiles or start tools that send input.
 
 You can read settings at any time, but only change them while the macro is stopped and no tool is running.
 
