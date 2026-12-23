@@ -8,7 +8,7 @@ description: Fix screen freezes, black screens, ignored clicks and connection er
 
 **Your Mac is hot or slow after the second account signs out.** Open Activity Monitor and look for `audiomxd` or `launchd` using a lot of CPU. Restart your Mac to clear it. Restarting the audio service doesn't help.
 
-**New windows open at the top left and won't stay where you put them.** RmacDP fixes this by itself within about 20 seconds of disconnecting. If it doesn't, go to **System Settings > Displays**, pick another resolution and switch back.
+**New windows open at the top left and won't stay where you put them.** This can happen when the second account loses its screen. RmacDP fixes it by itself within about 20 seconds. If it doesn't, go to **System Settings > Displays**, pick another resolution and switch back.
 
 **Your screen goes black.** RmacDP tries to disconnect by itself if macOS turns off your built-in display. If the picture doesn't come back, hold the power button to force a restart. This has been reported when macroing on both accounts, so go back to one account if it happens to you.
 
@@ -20,6 +20,8 @@ description: Fix screen freezes, black screens, ignored clicks and connection er
 
 **RmacDP says "Failed to connect to server".** Turn Screen Sharing off and on again in **System Settings > General > Sharing**, then reconnect.
 
-**RmacDP says the account is already signed in, or the picture shows parts of your own desktop.** The second account lost its own screen when you disconnected. Press **Cancel** if RmacDP asks, save your work in both accounts, restart your Mac and connect again.
+**RmacDP says the account is already signed in, or the picture shows parts of your own desktop.** The second account lost its own screen. That happens if you signed in to it without RmacDP, or if RmacDP's helper stopped. Press **Cancel** if RmacDP asks, save your work in both accounts, restart your Mac and connect again. Enter the password in RmacDP itself, not in the window that opens, or the helper won't start.
+
+**The resolution doesn't change.** The second account keeps the size it signed in with. Restart your Mac, pick the size you want and connect.
 
 **The macro stopped when you closed the window.** Check that **Close the account's apps when I close its viewer** is off in RmacDP's settings, and that RmacDP is still open.

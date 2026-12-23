@@ -6,14 +6,15 @@ description: Run Fuzzy Macro on an alt in a second macOS account, inside a windo
 
 You can macro on an alt in a second macOS account while you use your Mac normally. [RmacDP](https://github.com/LaganYT/RmacDP) shows the second account's desktop in a window, and Fuzzy Macro runs inside it.
 
-This guide uses a changed version of RmacDP. It adds **View Only**, shows the second account's mouse pointer, keeps the macro running when you close the window, and works around some macOS bugs. You need version 0.4.0 or later. The [original RmacDP](https://github.com/Emanboiee/RmacDP) doesn't have these changes. RmacDP is separate from Fuzzy Macro.
+This guide uses a changed version of RmacDP. It adds **View Only**, shows the second account's mouse pointer, keeps the macro running when you close the window, lets you disconnect and connect again without restarting, and works around some macOS bugs. You need version 0.5.0 or later. The [original RmacDP](https://github.com/Emanboiee/RmacDP) doesn't have these changes. RmacDP is separate from Fuzzy Macro.
 
 {% hint style="danger" %}
 **Read this before you connect.** RmacDP uses Apple's Screen Sharing, and macOS has bugs that can affect your whole Mac.
 
 * **Don't sign the second account out. Restart your Mac instead.** Signing it out can freeze your screen. It can also leave a macOS audio service called `audiomxd` using most of a CPU core until you restart. One Mac crashed and restarted while this was happening. We don't know if it caused the crash.
-* **Restart your Mac before you connect again.** After you disconnect, macOS won't give the second account its own screen back. If you reconnect without restarting, the picture mixes parts of both desktops.
-* **Your screen may flicker** within about 20 seconds of disconnecting. RmacDP is fixing a bug that leaves new windows stuck at the top left. You don't need to do anything.
+* **Stop the macro before you disconnect or quit RmacDP.** RmacDP sends the macro's clicks and keys to the second account. After you quit, they may land on your own desktop.
+* **A small helper keeps running after you disconnect or quit.** It holds on to the second account's screen so you can connect again without restarting. It never clicks, types or shows a picture. macOS says the second account is being viewed while it runs, and it ends when you restart your Mac.
+* **If RmacDP warns you that the account is already signed in, restart your Mac before you connect.** That means the helper isn't running, and the picture would mix parts of both desktops. Your screen may also flicker for a moment when the helper stops.
 * **Your screen can go black or freeze.** RmacDP tries to fix this within a few seconds. If it lasts more than a minute, hold the power button until your Mac turns off, then turn it back on.
 
 Save your work in both accounts before you connect, disconnect or restart.
@@ -91,13 +92,12 @@ RmacDP should now say **Agent Ready**. The agent starts the next time the second
 On the **Connect** tab:
 
 1. Pick the second account and enter its password.
-2. Leave **Displays** on **1 virtual display**.
-3. Check that **Display 1** says **1920x1080**.
-4. Press **Connect**. The first time, RmacDP shows the same warnings as the top of this page.
+2. Check that **Resolution** says **1920x1080**. To change it after the second account has signed in, you need to restart your Mac.
+3. Press **Connect**. The first time, RmacDP shows most of the warnings from the top of this page.
 
-![RmacDP's Connect tab set to one 1920x1080 display, ready to connect](../.gitbook/assets/second-account/rmacdp-connect.png)
+![RmacDP's Connect tab with the resolution set to 1920x1080, connected to the second account](../.gitbook/assets/second-account/rmacdp-connect.png)
 
-The second account's desktop opens in a window. If **Connect** is greyed out and you see **Shield Required**, go back and allow RmacDP's access.
+The second account's desktop opens in a window. Enter the password in RmacDP itself, not in that window, or the helper won't start. If **Connect** is greyed out and you see **Shield Required**, go back and allow RmacDP's access.
 {% endstep %}
 
 {% step %}
