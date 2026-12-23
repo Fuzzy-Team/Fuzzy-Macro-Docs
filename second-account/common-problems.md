@@ -16,7 +16,7 @@ description: Fix screen freezes, black screens, ignored clicks and connection er
 
 **The pointer in the window doesn't follow the macro.** Check that RmacDP says **Agent Ready**. If it says **Set Up Agent** or **Update Agent**, save your work, restart your Mac and press it before you connect.
 
-**Clicks and keys go to your main desktop, or do nothing.** Check that Fuzzy Macro in the second account is version 1.4.1, and that it has its permissions. See [Troubleshooting](../troubleshooting/getting-support.md).
+**Clicks and keys go to your main desktop, or do nothing.** Check that Fuzzy Macro in the second account is version 1.5.0 or later, and that it has its permissions. See [Troubleshooting](../troubleshooting/getting-support.md).
 
 **RmacDP says "Failed to connect to server".** Turn Screen Sharing off and on again in **System Settings > General > Sharing**, then reconnect.
 

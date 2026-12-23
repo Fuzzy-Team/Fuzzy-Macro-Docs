@@ -15,7 +15,7 @@ Pick another preset and then yours again, or tick the fields yourself. When it w
 The planter may be on the ground even though the macro couldn't tell. It then searches your inventory for it, doesn't find it, and can repeat this.
 
 * Put your planters on the hotbar and set each one's slot under **Selected Planters**. Slot 0 searches the inventory instead.
-* Update to 1.4.1c or later, which waits longer when your Mac reads text slowly. See [Updates and betas](../using-the-macro/updates.md).
+* Update to 1.5.0 or later, which waits longer when your Mac reads text slowly. See [Updates and betas](../using-the-macro/updates.md).
 
 ## "Could not find the planter in inventory"
 

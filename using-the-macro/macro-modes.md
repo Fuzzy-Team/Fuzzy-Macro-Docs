@@ -25,7 +25,7 @@ Use the **Macro Mode** dropdown on the Home tab. You can also use the `/macromod
 
 Your task order is under **Config → Task Priorities**. Drag tasks to change which one the macro tries first.
 
-### Change tasks from the Home tab (1.4.1)
+### Change tasks from the Home tab (1.5.0)
 
 The Home tab lists your enabled tasks.
 

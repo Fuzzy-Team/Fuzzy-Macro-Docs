@@ -12,7 +12,7 @@ Set up the [Discord bot](discord-bot-setup.md) first. Bot mode is the recommende
 
 ## Install cloudflared
 
-From 1.4.1d the dependency installer does this for you. Do it by hand on 1.4.0, or if the macro says cloudflared is missing.
+From 1.5.0 the dependency installer does this for you. Do it by hand on 1.4.0, or if the macro says cloudflared is missing.
 
 ### macOS
 
