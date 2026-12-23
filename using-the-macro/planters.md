@@ -12,6 +12,8 @@ Planters are set up on the **Planters** tab. Use the **Planter mode** slider to 
 
 Planters only run in macro modes that include them (see [Macro modes and task order](macro-modes.md)).
 
+Running a blue hive? Start with one of the [recommended blue hive setups](blue-hive-planter-setups.md).
+
 ## Settings in both modes
 
 * **Harvest Every X Hours**: how often to collect planters. 2 to 3 is recommended.

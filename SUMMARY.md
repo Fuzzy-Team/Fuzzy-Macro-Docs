@@ -29,6 +29,7 @@
 
 * [Macro modes and task order](using-the-macro/macro-modes.md)
 * [Set up and maintain planters](using-the-macro/planters.md)
+* [Blue hive planter setups](using-the-macro/blue-hive-planter-setups.md)
 * [Blender craft queue](using-the-macro/blender-craft-queue.md)
 * [Finding settings and themes](using-the-macro/finding-settings.md)
 * [Profiles](using-the-macro/importing-a-profile.md)
