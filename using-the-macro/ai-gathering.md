@@ -42,4 +42,4 @@ If a model is missing, use **Download Missing Models**.
 
 ## Patterns tied to a field
 
-Some patterns only work in certain fields, such as the pine, bamboo, pepper, rose and strawberry patterns made for them.
+Some patterns only work in certain fields, such as the pine, bamboo, pepper, rose and strawberry patterns made for them. See [Gather patterns](gather-patterns.md).
