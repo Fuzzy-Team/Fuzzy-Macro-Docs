@@ -65,7 +65,7 @@ Double-click **Fuzzy Macro Shortcut** on your Desktop. If macOS won't open it, s
 
 3. A second window opens to install Python and the libraries. Wait for it to finish.
 
-The `main` at the end installs the latest code, which can be newer than the latest release. Change it to `stable` for the latest release or `beta` for the newest beta.
+This installs the latest release. To get the newest beta instead, change `stable` at the end of the command to `beta`.
 
 ### Open the macro
 
