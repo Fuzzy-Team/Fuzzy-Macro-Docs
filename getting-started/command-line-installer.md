@@ -23,7 +23,7 @@ Command:
 Open up PowerShell (as Administrator) and paste this command:
 
 ```ps1
-& ([ScriptBlock]::Create((irm "https://raw.githubusercontent.com/Fuzzy-Team/macro-auto-install/refs/heads/main/windows/install.ps1"))) main
+& ([ScriptBlock]::Create((irm "https://raw.githubusercontent.com/Fuzzy-Team/macro-auto-install/refs/heads/main/windows/install.ps1"))) stable
 ```
 
 {% hint style="success" %}
