@@ -39,6 +39,7 @@
 ## Farming
 
 * [Gathering and converting settings](using-the-macro/gathering-and-converting.md)
+* [Gather patterns](using-the-macro/gather-patterns.md)
 * [AI Gathering](using-the-macro/ai-gathering.md)
 * [Boosts and hotbar](using-the-macro/boosts-and-hotbar.md)
 * [Collecting](using-the-macro/collect.md)

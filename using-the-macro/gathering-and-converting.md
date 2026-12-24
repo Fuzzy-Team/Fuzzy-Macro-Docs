@@ -10,7 +10,7 @@ description: Every gather field, sprinkler and converting setting in Fuzzy Macro
 
 | Setting | What it does |
 | --- | --- |
-| Shape | The movement pattern |
+| Shape | The movement pattern. [Gather patterns](gather-patterns.md) shows each one |
 | Size | Usually the area covered |
 | Width | Usually how many times each loop repeats |
 | Alignment | Studs the pattern moves to line itself back up. Only for patterns that align. 1.5.0 |
