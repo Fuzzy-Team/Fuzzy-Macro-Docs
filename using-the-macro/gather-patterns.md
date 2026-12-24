@@ -28,7 +28,6 @@ The gather repeats the pattern from wherever the last loop ended. If a loop ends
 | Stump | `squares` |
 | Pine Tree | `skillet` |
 | Rose | `supercat` |
-| Hive Hub | `hive_hub` |
 
 Before 1.5.0, Spider uses `cornerxe_lol` and Coconut uses `cornerxsnake`. Fields you've already saved keep their settings.
 
@@ -217,12 +216,6 @@ Overlapping squares and diamonds that turn the camera. It adds small pushes in t
 **Bamboo.** Tall lanes to one side, then one straight line back. Size makes the lanes longer, Width repeats them. A loop ends about 5 flowers from its start.
 
 ![Six tall lanes with a short hook on the right](../.gitbook/assets/patterns/bambootiquev2.png)
-
-### hive_hub
-
-**Hive Hub.** Close lanes, then a long walk around. It ignores Size and Width.
-
-![Close lanes, then a long walk around and back](../.gitbook/assets/patterns/hive_hub.png)
 
 ## Patterns that watch the screen
 
