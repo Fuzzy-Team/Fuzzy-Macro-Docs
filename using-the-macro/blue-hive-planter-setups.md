@@ -8,7 +8,7 @@ These are recommended planter setups for blue hives. Use one of them, either **M
 
 ## Manual setup
 
-On the **Planters** tab, set **Planter mode** to **Manual**, then use these settings:
+On the **Planters** tab, set **Planter mode** to **Manual**, then use these settings. Leave any setting the tables on this page don't list at its default, as in the pictures.
 
 | Setting | Value |
 | --- | --- |

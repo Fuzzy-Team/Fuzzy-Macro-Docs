@@ -4,6 +4,8 @@ description: Start and stop the macro, watch streams, read logs and compare repo
 
 # Using the dashboard
 
+Pair a computer first. See [Fuzzy Remote](fuzzy-remote.md).
+
 ## Overview
 
 Overview totals honey earned, honey per hour, macro time and how many profiles are running across every computer you've paired. Below that is each computer with its profiles and the latest activity.

@@ -21,7 +21,7 @@ Under **Beta Testing**, enter a 7-character code from the Fuzzy Macro Discord se
 
 ## Versions
 
-A letter at the end, as in 1.5.0a, marks a beta. These docs say so when a setting needs one.
+A letter at the end, as in 1.5.0a, marks a beta. When a setting needs a newer version, these docs give the version next to it, as in (1.5.0). If that version is still in beta, you need **Beta Releases** to get it.
 
 ## Go back
 

@@ -18,7 +18,7 @@ These are under **Config → Discord**.
 
 ## Reports
 
-**Buff Uptime Options** picks the buffs to track. **Side Buff Options** picks up to 5 for the side card. **Card Report Layout** (1.5.0) gives the first 9 buffs their own graphs. For live reports in a browser, see [Fuzzy Remote](../remote/using-the-dashboard.md).
+**Buff Uptime Options** picks the buffs to track. **Side Buff Options** picks up to 5 for the side card. **Card Report Layout** (1.5.0) gives the first 9 buffs their own graphs. For live reports in a browser, see [Fuzzy Remote](../remote/using-the-dashboard.md). To work out what a report is telling you, see [Reading hourly reports](../guides/reading-hourly-reports.md).
 
 ## Statistics (1.5.0)
 

@@ -19,7 +19,7 @@ Hunts the Vicious Bee at night in the fields you leave on. **Target Sense Fight*
 ## Stump Snail
 
 * **Amulet**: **Keep**, **Replace**, **Stop**, or **Wait for command** from your Discord bot.
-* **Pattern**: **Click**, or **AI Gather**, which needs the AI models.
+* **Pattern**: **Click**, or **AI Gather**, which needs the [AI models](ai-gathering.md#models).
 * **Regain Balloons Every (Minutes)** and **Convert When Backpack Is Full**.
 * **Max Fight Time (Mins)**: 0 has no limit. 1.5.0.
 

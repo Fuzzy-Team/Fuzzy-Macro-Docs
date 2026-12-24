@@ -42,7 +42,7 @@ This installs the latest release. To get the newest beta instead, add `_ beta` t
 At the end, the installer opens System Settings four times. Each time, turn on **Terminal**, then press **Continue** in the installer's message. If Terminal isn't listed, add it with **+**.
 
 1. **Full Disk Access**
-2. **Accessibility.** On macOS 27.0 to 27.2 it's called **Device Control and Data Access**. On macOS 27.3 and later it's **System & App Protection Override**, where you also need to open Terminal's entry, add Roblox and set it to **At Any Time**.
+2. **Accessibility.** On macOS 27.0 to 27.2 it's called **Device Control and Data Access**. On macOS 27.3 and later it's **System & App Protection Override**, where you also need to open Terminal's entry, add Roblox and set it to **Always**.
 3. **Screen Recording**
 4. **Input Monitoring**
 
@@ -77,4 +77,4 @@ Fix the error the installer shows and run the command again. See [Install and Py
 
 ## Next steps
 
-Set up [your display](../setup/display-settings.md) and [Roblox](../setup/roblox-settings.md), plus [your keyboard](../setup/keyboard-settings.md) on macOS. Then follow [Running the Macro](../first-run/running-the-macro.md).
+Set up [your display](../setup/display-settings.md) and [Roblox](../setup/roblox-settings.md). On macOS, also set up [your keyboard](../setup/keyboard-settings.md) and [Roblox scaling](../setup/enable-roblox-scaling.md), and [turn off Game Mode](../setup/disable-game-mode.md). Then check your [Important settings](../first-run/important-settings.md) and follow [Running the Macro](../first-run/running-the-macro.md).

@@ -9,7 +9,7 @@ description: Set your movespeed, hive slot and sprinkler before running Fuzzy Ma
 ### Set your movespeed
 
 Go to Config -> Bee Swarm.\
-To check your movespeed, open the BSS settings panel and scroll down until you find the walkspeed stat.
+To check your movespeed, open the BSS settings panel and scroll down until you find the walkspeed stat. Read it while you have no haste, because the macro needs your speed without it.
 {% endstep %}
 
 {% step %}
@@ -27,7 +27,7 @@ Go to Config -> Bee Swarm -> Hotbar Items and confirm Sprinkler Type and Sprinkl
 {% step %}
 ### Make sure game mode is off (IMPORTANT).
 
-Fullscreen Roblox, move your mouse to the top, click the controller icon, and make sure that game mode is off.
+Fullscreen Roblox, move your mouse to the top, click the controller icon, and make sure that game mode is off. This is for macOS only. If it won't turn off, see [Disable game mode](../setup/disable-game-mode.md).
 {% endstep %}
 
 {% step %}
@@ -36,3 +36,7 @@ Fullscreen Roblox, move your mouse to the top, click the controller icon, and ma
 Close all unnecessary applications, as they may cause lag in the game.
 {% endstep %}
 {% endstepper %}
+
+For where everything else is, see [Finding settings and themes](../using-the-macro/finding-settings.md).
+
+Next: [Private Server Link](private-server-link.md).

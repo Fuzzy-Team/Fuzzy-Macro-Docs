@@ -81,5 +81,5 @@ Have a Fuzzy Macro folder the launcher didn't find? Press **+** and choose **Add
 ## Next steps
 
 {% hint style="success" %}
-After installing, go through **Computer and Roblox Setup** and **First Run**. **You can skip these if you have used Existance Macro previously.**
+After installing, go through **Computer and Roblox Setup**, starting with [Display Settings](../setup/display-settings.md), then **First Run**, starting with [Important settings](../first-run/important-settings.md). **You can skip these if you have used Existance Macro previously.**
 {% endhint %}

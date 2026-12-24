@@ -22,7 +22,7 @@ Paths are stored as Python scripts (`.py`) or macOS Automator workflows (`.workf
 paths/
 ├── boss/                # Boss and challenge routes (ant_challenge, king_beetle, tunnel_bear)
 │
-├── cannon_to_field/     # From cannon landing spot to field center
+├── cannon_to_field/     # From the red cannon to field center
 │   ├── sunflower.py
 │   ├── dandelion.py
 │   ├── mushroom.py
@@ -80,23 +80,25 @@ paths/
 
 | Path Type             | Purpose                                      | Execution Context              |
 | --------------------- | -------------------------------------------- | ------------------------------ |
-| **cannon\_to\_field** | Navigate from cannon landing to field center | After `cannon()` is called     |
+| **cannon\_to\_field** | Navigate from the red cannon to field center | After `cannon()` is called. The path presses E to fire |
 | **ramp\_to\_field**   | Navigate from the hive ramp to field center  | When Walk to Fields is on, and always for Mushroom |
-| **collect**           | Walk to dispensers/collectibles              | From spawn or after `cannon()` |
+| **collect**           | Walk to dispensers/collectibles              | Usually after `cannon()`. The Honey Dispenser and Gingerbread House start at the hive |
 | **field\_to\_hive**   | Return from field to hive                    |                                |
 | **field\_to\_hive\_fast** | Shorter return from field to hive       | When Faster Walk Home is on and a file exists for the field |
-| **field\_to\_field**  | Walk from one field's center to another      | Right after a planter is placed (starts facing north at the center of the first field) |
+| **field\_to\_field**  | Walk from one field's center to another      | Turned off in the macro for now. Starts facing north at the center of the first field |
 | **planter\_to\_center** | Walk from a planter spot to its field center | Before a field\_to\_field path |
 | **boss**              | Boss and challenge routes                    | During King Beetle, Tunnel Bear and Ant Challenge |
 | **mob\_runs**         | Move between areas during mob combat         | After killing mob in field     |
 | **planters**          | Position for planter placement               | During planter cycles          |
-| **quests**            | Navigate to quest givers                     | During quest routines          |
+| **quests**            | Navigate to quest givers                     | Usually after `cannon()`. Mother Bear starts at the hive |
 | **vic/travel**        | Walk between the Vic Hop fields              | During Vic Hop                 |
 | **vic/kill\_vic**     | Fight Vicious Bee once it is found           | During Vicious Bee combat      |
 
+`cannon()` walks from the hive to the red cannon and stops when its E prompt shows. It doesn't fire it, so a path that starts there has to press E itself.
+
 ## Path File Structure
 
-### Python Paths (. py)
+### Python Paths (.py)
 
 Paths are Python scripts with access to the macro instance:
 
@@ -195,7 +197,7 @@ self.viciousWalk('w', 24)       # Walk with the Vic Hop key timing
 self.viciousJump()
 self.viciousActivateGlider()
 self.checkIfVicSummoned()       # False when Vicious Bee is not there
-self.viciousKillPattern()       # Fight pattern, returns True when Vic is defeated
+self.viciousFight()             # Fights, returns True when Vic is defeated (1.5.0)
 ```
 
 ## More on paths

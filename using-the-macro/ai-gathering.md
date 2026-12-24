@@ -32,13 +32,14 @@ A list you've already saved doesn't change until you press one of these.
 
 ## Models
 
-Under **Config → App Settings**:
+Under **Config → Bee Swarm → AI Models**:
 
 * **BloomsAI Model**: Standard is the most accurate. Light and Mini are faster.
 * **Use Sprinkler Model For Field Drift Compensation** finds your sprinkler with AI instead of by color.
-* **Show AI detections over Roblox** draws what the model sees. 1.5.0.
 
-If a model is missing, use **Download Missing Models**.
+If a model is missing, use **Download Missing Models** in the same sub-tab.
+
+**Config → App Settings → Show AI detections over Roblox** (1.5.0) draws what the model sees.
 
 ## Patterns tied to a field
 

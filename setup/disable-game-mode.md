@@ -13,7 +13,7 @@ For macOS 14.0+ (Sonoma) only
 ### Disable Game Mode in Roblox (quick)
 
 * Launch Roblox and make it fullscreen.
-* Click the controller icon in the Apple menu and disable Game Mode.
+* Click the controller icon in the menu bar and disable Game Mode.
 
 _Sometimes it turns on by itself, so check regularly to make sure it's off. If you are unable to turn it off, try restarting your Mac._
 
@@ -25,7 +25,7 @@ _Sometimes it turns on by itself, so check regularly to make sure it's off. If y
 
 Follow these steps to kill the gamepolicyd process in Activity Monitor:
 
-* Open Activity Monitor (Applications > Finder).
+* Open Activity Monitor (Applications > Utilities).
 
 ![](../.gitbook/assets/setup/open-activity-monitor.jpg)
 
@@ -60,3 +60,5 @@ Note: gamepolicyd will start to back up after being force-quit (this is normal).
 ![](../.gitbook/assets/setup/game-mode-off.jpg)
 {% endstep %}
 {% endstepper %}
+
+Next: [Important settings](../first-run/important-settings.md).

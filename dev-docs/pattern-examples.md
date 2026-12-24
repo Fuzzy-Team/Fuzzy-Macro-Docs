@@ -4,7 +4,7 @@ description: Three example Fuzzy Macro gathering patterns, explained.
 
 # Pattern examples
 
-## Example 1: Simple E Pattern (e\_lol. py)
+## Example 1: Simple E Pattern (e\_lol.py)
 
 This pattern traces an "E" shape, ideal for rectangular fields.
 
@@ -43,7 +43,7 @@ for _ in range(width):
 
 # Downward zigzag (second half of E)
 for _ in range(width):
-    self.keyboard. walk(afcfbkey, 0.5 * size)
+    self.keyboard.walk(afcfbkey, 0.5 * size)
     self.keyboard.walk(afclrkey, 0.17)
     self.keyboard.walk(tcfbkey, 0.5 * size)
     self.keyboard.walk(afclrkey, 0.17)
@@ -52,9 +52,9 @@ for _ in range(width):
 **How it works:**
 
 1. Moves back slightly to position
-2. Walks right to form top of "E"
+2. Walks left to form top of "E"
 3. Zigzags down and back to form top section
-4. Walks right to form middle of "E"
+4. Walks left to form middle of "E"
 5. Zigzags down and back to form bottom section
 
 ## Example 2: Bambe Pattern (bambe.py)
@@ -74,7 +74,7 @@ elif sizeword.lower() == "xl":
 else:
     size = 0.75
 
-size = size / 5. 5
+size = size / 5.5
 
 # Setup walk function compatibility (for Natro pattern conversion)
 nm_walk = self.keyboard.walk
@@ -86,7 +86,7 @@ rightkey = afclrkey
 # Position at start
 nm_walk(rightkey, 13 * size)
 nm_walk(backkey, 9 * size)
-nm_walk(leftkey, 4. 5 * size)
+nm_walk(leftkey, 4.5 * size)
 nm_walk(fwdkey, 6 * size)
 
 # Main pattern loop
@@ -202,3 +202,5 @@ if digistops:
 * Digital Bee compatibility with sleep delays
 * Custom drift compensation
 * Complex multi-directional sweeps
+
+See the [Pattern Creation Guide](pattern-creation-guide.md) for the variables these use, and [Testing and sharing patterns](pattern-testing.md) to try your own.

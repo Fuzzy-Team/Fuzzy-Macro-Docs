@@ -10,9 +10,19 @@ These guides are by members of the Fuzzy Macro community, collected from the gui
 
 This walkthrough is written for Blue Hives in the mid and late game. To turn reports on, see [Reports and pings](../discord-setup/reports-and-pings.md).
 
+The pictures show the card layout, which needs 1.5.0. If your report looks different, turn on **Card Report Layout** under **Config → Discord**. The honey, buff and planter numbers in them are made up.
+
 ## The basics
 
 ![The basics: bubble bloat, overfilling and the parts of the report](../.gitbook/assets/guides/hourly-1.png)
+
+Here is the whole report:
+
+![A full hourly report in the card layout](../.gitbook/assets/guides/hourly-report.png)
+
+* The green bar marked **gathering** shows when you were in a field. The gaps are mostly converting.
+* The honey, backpack and buff graphs cover the last hour. **Session** and **Session totals** cover the whole run.
+* What the guide calls general buffs are **Nectar** and **Buffs now** on the right. Your Bubble Bloat stack is under **Buffs now**.
 
 ## Honey per second
 

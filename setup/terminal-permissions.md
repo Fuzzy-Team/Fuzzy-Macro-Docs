@@ -15,17 +15,19 @@ If you don't see Terminal in the list of apps, you can add it by clicking the "+
 {% hint style="info" %}
 If there's no "+" button, you might have to skip this for now. You can revisit this after you run the macro, as Terminal might show up.
 
-Note that Automation doesn't have the "+" button — if you don't see Terminal in that category, add it after you run the macro.
+Automation never has a "+" button. If macOS asks to let Terminal control another app, allow it.
 {% endhint %}
 
 Enable Terminal for these categories:
 
 * Full Disk Access (lets macro access other macro files)
-* Accessibility (lets macro send keypresses)
+* Accessibility (lets macro send keypresses). See below for its name on macOS 27
 * Screen Recording (lets macro read the screen)
 * Input Monitoring (lets macro detect keypresses)
 
 If Terminal does not show up there, it should appear after running the macro.
+
+On macOS 27.0 to 27.2, Accessibility is called **Device Control and Data Access**. On macOS 27.3 and later, it's **System & App Protection Override**, where you also need to open Terminal's entry, add Roblox and set it to **Always**. Fuzzy Macro 1.4.0 and older can't press keys or click on macOS 27.3 and later, so use 1.5.0 or newer.
 
 When you start the macro, it checks Accessibility and Screen & System Audio Recording (called Screen Recording on older macOS) and asks macOS for any that are missing. After you allow them, start the macro again.
 
@@ -52,3 +54,5 @@ NOTE: On older macOS versions, some of these categories may not show up, which i
 ![](../.gitbook/assets/setup/accessibility-newer-macos.jpg)
 
 </details>
+
+Next: [Roblox Settings](roblox-settings.md).

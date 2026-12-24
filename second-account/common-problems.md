@@ -4,7 +4,7 @@ description: Fix screen freezes, black screens, ignored clicks and connection er
 
 # Second account problems
 
-macRDP and this setup are experimental, so you may run into problems that aren't listed here.
+macRDP and this setup are experimental, so you may run into problems that aren't listed here. See [Set up the account](setup.md) and [Run the macro](running.md) for the normal steps.
 
 **Your screen freezes after the second account signs out.** Wait a minute, because macRDP tries to fix it. If it doesn't, hold the power button to restart. Turning the display off and on doesn't help. Before you connect again, check that macRDP says **Agent Ready**.
 

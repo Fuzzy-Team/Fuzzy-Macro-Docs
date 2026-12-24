@@ -6,7 +6,7 @@ description: Fuzzy Macro's standalone tools, including the auto clicker, what ea
 
 The **Tools** tab holds small tools that run on their own. Stop the main macro before you use one, and stop the tool before you start the macro. The macro stop keybind (F3 by default) stops them. Alarms are the exception and run with or without the macro.
 
-Keybinds for starting tools are under **Config → Keybinds → Tool Keybinds**: **Start Hotbar Buff Keybind**, **Start Auto Clicker Keybind**, and **Start Auto Gifted Basic Bee Keybind**. Click a box and press the keys you want. Backspace or Delete clears it while recording.
+Keybinds for starting tools are under **Config → App Settings → Keybinds**: **Start Hotbar Buff Keybind**, **Start Auto Clicker Keybind**, **Start Auto Gifted Basic Bee Keybind**, and **Start Mutation Rolling Keybind** (1.5.0). Click a box and press the keys you want. Backspace or Delete clears it while recording.
 
 ## Auto Clicker
 
@@ -22,6 +22,7 @@ Presses hotbar slots on a timer while you play. For each slot from 1 to 7:
 
 * **Enabled** lets the tool press that slot.
 * **Use Every** sets how often, in seconds or minutes.
+* **Only When Buffs Are Active** (1.5.0) waits until every buff you pick is on the buff bar. Roblox has to be in front.
 
 Click **Start**, or press the start keybind (F4 by default).
 

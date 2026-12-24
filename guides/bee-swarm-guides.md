@@ -16,6 +16,8 @@ These guides are by members of the Fuzzy Macro community, collected from the gui
 * [The Perfect Blue Hive Macro Setup](https://docs.google.com/document/d/1YE9tNOvQSrNYkDF6u0H9_m1_ilUUuvu-CU2halZTMPk/edit), for late endgame. It takes years to build.
 * [The Definitive Pop Gum Guide](https://docs.google.com/document/d/1U5syGURh2_MZhKK7RG8mKiz8xO13cM4eyL4JoKfs2_o/edit), for boosting honey by hand in the endgame. It isn't a macro setup.
 
+For planters, see the [blue hive planter setups](../using-the-macro/blue-hive-planter-setups.md).
+
 ## Red and White Hive
 
 * [Red Hive Guide](https://docs.google.com/document/d/12xa9dllYbmxmLOBoQ_kGCYlWLzNuCJaLSWkGsa6xxQo/edit)
@@ -24,6 +26,8 @@ These guides are by members of the Fuzzy Macro community, collected from the gui
 ## Macro field settings
 
 * [Best field settings for Fuzzy Macro](https://docs.google.com/document/d/1lYSvmpjYiUNYlQUFq5elpAnghGe3Elmkdbg9B7JWjwc/edit), a work in progress
+
+For what each setting does, see [Gathering and converting settings](../using-the-macro/gathering-and-converting.md).
 
 ## Beequips and amulets
 
@@ -34,6 +38,7 @@ These guides are by members of the Fuzzy Macro community, collected from the gui
 ## Planters and nectar
 
 * [Complete Planter and Nectar Guide](https://docs.google.com/document/d/1fnd7qpN0xHLUmzhqDdQPwzvp95SydCCkKVt_x6Fzi3o/edit)
+* [Planter bonuses and drops](planters-and-nectar.md)
 * [Nectar Guide](https://docs.google.com/document/d/1V0U8k_Ha1irNPkr7LIQismElw__GbLEnhcfwyTXEp1w/edit)
 
 ## Calculators and data

@@ -15,9 +15,11 @@ Rolls the Supreme Star Amulet generator until a roll matches what you want, then
 Three options change how it behaves:
 
 * **Wait for Discord command** shows what it sees, then waits for `/ssa go` before it clicks anything. This is on by default.
-* **Manual review** sends each match to Discord so you can approve (stop) or deny (keep rolling). You can also use `/ssa approve` and `/ssa deny`.
+* **Manual review** sends each match to Discord so you can approve (stop) or deny (keep rolling). You can also use `/ssa approve` and `/ssa deny`. These need the [Discord bot](../discord-setup/discord-bot-setup.md).
 * **Safety** stops the tool if it cannot read a full roll in time.
 
 The tool reads each roll with OCR, so watch the first few rolls.
 
 Stop the main macro first. The tool stops with the macro stop keybind (F3 by default).
+
+For the other tools, see [Standalone tools](standalone-tools.md).

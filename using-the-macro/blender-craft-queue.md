@@ -18,3 +18,5 @@ The macro crafts each slot in order, then starts over at slot 1. Empty slots and
 To change the order, drag a slot by its number, or select the number and press Up or Down.
 
 If the macro's idea of what is in the blender gets out of sync, click **Reset** next to **Reset Blender Timers**. It clears the macro's tracking data on blender items.
+
+For everything else on the **Collect** tab, see [Collecting](collect.md).

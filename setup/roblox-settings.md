@@ -22,3 +22,5 @@ Vic Hop and Stinger Hunt use mouse camera movements that require sensitivity 1. 
 {% hint style="info" %}
 NOTE: If you are using fast flags, ensure that "DFIntDebugFRMQualityLevelOverride" is set to 4 or above. (If you don't know what that is you can ignore it)
 {% endhint %}
+
+Next: [Enable Roblox scaling](enable-roblox-scaling.md) on macOS, or [Important settings](../first-run/important-settings.md) on Windows.

@@ -4,7 +4,7 @@ description: Every gather field, sprinkler and converting setting in Fuzzy Macro
 
 # Gathering and converting settings
 
-[Your first gather](../first-run/your-first-gather.md) walks through the basics.
+[Your first gather](../first-run/your-first-gather.md) walks through the basics. For settings other players use, see the community [Bee Swarm guides](../guides/bee-swarm-guides.md).
 
 ## Pattern
 
