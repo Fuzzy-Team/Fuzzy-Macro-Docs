@@ -18,11 +18,11 @@ The macro watches for Bee Swarm's loading screen to come and go, with the sprink
 * Keep Roblox full-screen.
 * Check Screen Recording permission, then quit and reopen the macro.
 * Set your [color profile](../setup/display-settings.md) to sRGB.
-* Update. Later betas wait longer for slow joins.
+* Update. 1.5.0 waits longer for slow joins.
 
 ## Rejoin settings
 
-* **Always Rejoin** is on by default and rejoins whenever the macro starts. Turn it off to keep the Roblox session you already have open. Then set **Hive Slot** to the hive you own.
+* **Always Rejoin** is on by default and rejoins whenever the macro starts. Turn it off to keep the Roblox session you already have open. Then set **Hive Slot** (1.5.0) to the hive you own.
 * **Exclude Hive Slot On Private-Server Rejoin** skips the slots you pick, only on a private server.
 * **Scheduled Rejoin Mode** rejoins every X hours, or daily at a time in local time or UTC.
 * **Stop Macro After X Hours** stops the macro. 0 turns it off.

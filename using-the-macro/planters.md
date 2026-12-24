@@ -17,9 +17,9 @@ Running a blue hive? Start with one of the [recommended blue hive setups](blue-h
 ## Settings in both modes
 
 * **Harvest Every X Hours**: how often to collect planters. 2 to 3 is recommended.
-* **Harvest When Full**: collect planters when they are fully grown. This overrides Harvest Every X Hours.
+* **Harvest When Full**: collect planters when they are fully grown. This overrides Harvest Every X Hours. From 1.5.0, manual planters use the same per-field grow times as auto mode, so they no longer harvest early.
 * **Collect Planter Loot**: collect the tokens a planter drops when harvested. Turn it off to harvest without sweeping up the loot.
-* **Fast Planter Paths** (1.4.1b and later): walk straight from one planter field to the next after placing a planter. Turn it off to reset and use the cannon to every field instead.
+* **Fast Planter Paths** (1.5.0): walk straight from one planter field to the next after placing a planter. Turn it off to reset and use the cannon to every field instead.
 * **Planter check**: after looting, check your inventory to make sure the planter was collected.
 * **Clear Planter Timers**: click **Reset** to clear the macro's tracking of your planters. Use it if the macro thinks a planter is still growing when it is not.
 * **Selected Planters**: set the hotbar slot for each planter. Slot 0 uses inventory search instead.
@@ -52,7 +52,7 @@ Auto mode decides what to plant based on your nectar targets.
 Two options plant the planter and field pairs that drop extra items when their cooldown is up. These go before the other planters and grow fully. They use the planters and fields you allowed.
 
 * **Monthly Waxes**: Caustic and Swirled Wax.
-* **Bonus Loot**: other loot such as Glue, Oil, Blue Extract and Neonberries.
+* **Bonus Loot**: other loot such as Glue, Oil, Blue Extract and Neonberries. From 1.5.0 it also gets a daily Loaded Dice, from a Heat-Treated Planter in Mushroom and a Hydroponic Planter in Blue Flower.
 
 If an option is greyed out with a hint, enable a planter that gives that drop under **Planters Allowed & Restrictions**. The **Wax from Planters** chart on the tab shows which planters drop which wax.
 

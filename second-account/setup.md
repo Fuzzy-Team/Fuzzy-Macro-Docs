@@ -1,20 +1,26 @@
 ---
-description: Run Fuzzy Macro on an alt in a second macOS account, inside a window, using RmacDP on an Apple silicon Mac.
+description: Experimental. Run Fuzzy Macro on an alt in a second macOS account, inside a window, using macRDP on an Apple silicon Mac.
 ---
 
 # Set up a second macOS account
 
-You can macro on an alt in a second macOS account while you use your Mac normally. [RmacDP](https://github.com/LaganYT/RmacDP) shows the second account's desktop in a window, and Fuzzy Macro runs inside it.
+{% hint style="warning" %}
+**This setup is experimental.** We've only tested it on one Mac, a MacBook Air with an M5 chip on macOS 27.3. Runs of several hours are untested, and one person reported a crash after a few hours. Don't leave it unattended until it has worked for you.
+{% endhint %}
 
-This guide uses a changed version of RmacDP. It adds **View Only**, shows the second account's mouse pointer, keeps the macro running when you close the window, and works around some macOS bugs. You need version 0.4.0 or later. The [original RmacDP](https://github.com/Emanboiee/RmacDP) doesn't have these changes. RmacDP is separate from Fuzzy Macro.
+You can macro on an alt in a second macOS account while you use your Mac normally. [macRDP](https://github.com/LaganYT/macRDP) shows the second account's desktop in a window, and Fuzzy Macro runs inside it.
+
+macRDP is a changed version of RmacDP, and had the same name before 0.6.0. It adds **View Only**, shows the second account's mouse pointer, keeps the macro running when you close the window, lets you disconnect and connect again without restarting, and works around some macOS bugs. You need version 0.6.1 or later. The [original RmacDP](https://github.com/Emanboiee/RmacDP) doesn't have these changes. macRDP is separate from Fuzzy Macro.
 
 {% hint style="danger" %}
-**Read this before you connect.** RmacDP uses Apple's Screen Sharing, and macOS has bugs that can affect your whole Mac.
+**Read this before you connect.** macRDP uses Apple's Screen Sharing, and macOS has bugs that can affect your whole Mac.
 
 * **Don't sign the second account out. Restart your Mac instead.** Signing it out can freeze your screen. It can also leave a macOS audio service called `audiomxd` using most of a CPU core until you restart. One Mac crashed and restarted while this was happening. We don't know if it caused the crash.
-* **Restart your Mac before you connect again.** After you disconnect, macOS won't give the second account its own screen back. If you reconnect without restarting, the picture mixes parts of both desktops.
-* **Your screen may flicker** within about 20 seconds of disconnecting. RmacDP is fixing a bug that leaves new windows stuck at the top left. You don't need to do anything.
-* **Your screen can go black or freeze.** RmacDP tries to fix this within a few seconds. If it lasts more than a minute, hold the power button until your Mac turns off, then turn it back on.
+* **Stop the macro before you disconnect or quit macRDP.** macRDP sends the macro's clicks and keys to the second account. After you quit, they may land on your own desktop.
+* **A small helper keeps running after you disconnect or quit.** It holds on to the second account's screen so you can connect again without restarting. It never clicks, types or shows a picture. macOS says the second account is being viewed while it runs, and it ends when you restart your Mac. If its connection drops, it connects again by itself within seconds.
+* **Leave macRDP open after you disconnect if you can.** If the helper stops, macRDP starts a new one before you lose the second account's screen. It can't do that after you quit.
+* **If macRDP warns you that the account is already signed in, restart your Mac before you connect.** That means the helper isn't running, and the picture would mix parts of both desktops. Your screen may also flicker for a moment when the helper stops.
+* **Your screen can go black or freeze.** macRDP tries to fix this within a few seconds. If it lasts more than a minute, hold the power button until your Mac turns off, then turn it back on.
 
 Save your work in both accounts before you connect, disconnect or restart.
 {% endhint %}
@@ -22,7 +28,7 @@ Save your work in both accounts before you connect, disconnect or restart.
 ## What you need
 
 * An Apple silicon Mac on macOS 13.5 or later
-* Fuzzy Macro 1.4.1
+* Fuzzy Macro 1.5.0 or later
 * A second Roblox account
 * An admin password for your Mac
 
@@ -36,26 +42,26 @@ Open **System Settings > Users & Groups** and press **Add User...**. Pick **Stan
 
 ![The Add User button in Users & Groups](../.gitbook/assets/second-account/add-user.png)
 
-You don't need to sign in to it yet. If you do, restart your Mac before you connect with RmacDP.
+You don't need to sign in to it yet. If you do, restart your Mac before you connect with macRDP.
 {% endstep %}
 
 {% step %}
-### Install RmacDP
+### Install macRDP
 
 Stay in your main account.
 
-1. Download the `.dmg` from the [RmacDP releases](https://github.com/LaganYT/RmacDP/releases) and drag RmacDP into Applications.
-2. If you already use RmacDP, save your work in both accounts, quit it and restart your Mac before you replace it. Don't sign in to the second account until you've finished the steps below.
+1. Download the `.dmg` from the [macRDP releases](https://github.com/LaganYT/macRDP/releases) and drag macRDP into Applications.
+2. If you already use macRDP 0.6.0 or later, stop the macro, press **Disconnect**, quit macRDP and replace the app. You don't need to restart unless macRDP warns you that the account is already signed in. If you use RmacDP, save your work in both accounts, quit it, restart your Mac and move the old app to the Trash. Don't sign in to the second account until you've finished the steps below. Your settings and saved password carry over either way.
 3. Open the new one. If macOS blocks it, press **Done**, go to **System Settings > Privacy & Security**, scroll to **Security** and press **Open Anyway**.
-4. Press **Grant Access** and allow RmacDP under Accessibility. On macOS 27.3, that setting is **System Settings > Privacy & Security > System & App Protection Override**. Use the **+** menu there to add RmacDP. If it asks you to relaunch, press **Relaunch**. After an update you may have to remove RmacDP from that list and add it again.
+4. Press **Grant Access** and allow macRDP under Accessibility. On macOS 27.3, that setting is **System Settings > Privacy & Security > System & App Protection Override**. Use the **+** menu there to add macRDP. If it asks you to relaunch, press **Relaunch**. After an update you may have to remove macRDP, or the old RmacDP, from that list and add it again.
 {% endstep %}
 
 {% step %}
 ### Turn on Screen Sharing
 
-Press **Open Sharing** in RmacDP, or go to **System Settings > General > Sharing**. Turn on **Screen Sharing**, then press the **i** next to it and make sure the second account is allowed.
+Press **Open Sharing** in macRDP, or go to **System Settings > General > Sharing**. Turn on **Screen Sharing**, then press the **i** next to it and make sure the second account is allowed.
 
-Turn it on here, not with a Terminal command. Turning it on from Terminal can leave it unable to show or control the screen, and RmacDP then can't connect.
+Turn it on here, not with a Terminal command. Turning it on from Terminal can leave it unable to show or control the screen, and macRDP then can't connect.
 
 ![Screen Sharing in the Sharing settings](../.gitbook/assets/second-account/screen-sharing.png)
 
@@ -63,15 +69,15 @@ This also lets other devices on your network try to sign in to your Mac's screen
 {% endstep %}
 
 {% step %}
-### Check RmacDP's settings
+### Check macRDP's settings
 
 Open the **Settings** tab.
 
-* Turn on **Prevent idle sleep while RmacDP is open**, so your Mac doesn't fall asleep while the macro runs.
+* Turn on **Prevent idle sleep while macRDP is open**, so your Mac doesn't fall asleep while the macro runs.
 * Keep **Forward system shortcuts in viewer** on, so F1 and F3 reach the second account.
 * Leave **Close the account's apps when I close its viewer** off. With it on, closing the window also closes the macro and Roblox.
 
-![RmacDP's Settings tab with idle sleep prevented and closing the account's apps turned off](../.gitbook/assets/second-account/rmacdp-settings.png)
+![macRDP's Settings tab with idle sleep prevented and closing the account's apps turned off](../.gitbook/assets/second-account/macrdp-settings.png)
 {% endstep %}
 
 {% step %}
@@ -82,7 +88,7 @@ Don't skip this. The agent is a small background app in the second account. It p
 1. On the **Connect** tab, pick the second account and press **Set Up Agent**. If you used an older version, the button says **Update Agent**.
 2. Confirm, then enter your admin password when macOS asks.
 
-RmacDP should now say **Agent Ready**. The agent starts the next time the second account signs in. If setup says that account is signed in, restart your Mac and try again before you connect.
+macRDP should now say **Agent Ready**. The agent starts the next time the second account signs in. If setup says that account is signed in, restart your Mac and try again before you connect.
 {% endstep %}
 
 {% step %}
@@ -91,26 +97,25 @@ RmacDP should now say **Agent Ready**. The agent starts the next time the second
 On the **Connect** tab:
 
 1. Pick the second account and enter its password.
-2. Leave **Displays** on **1 virtual display**.
-3. Check that **Display 1** says **1920x1080**.
-4. Press **Connect**. The first time, RmacDP shows the same warnings as the top of this page.
+2. Check that **Resolution** says **1920x1080**. To change it after the second account has signed in, you need to restart your Mac.
+3. Press **Connect**. The first time, macRDP shows most of the warnings from the top of this page.
 
-![RmacDP's Connect tab set to one 1920x1080 display, ready to connect](../.gitbook/assets/second-account/rmacdp-connect.png)
+![macRDP's Connect tab with the resolution set to 1920x1080, connected to the second account](../.gitbook/assets/second-account/macrdp-connect.png)
 
-The second account's desktop opens in a window. If **Connect** is greyed out and you see **Shield Required**, go back and allow RmacDP's access.
+The second account's desktop opens in a window. Enter the password in macRDP itself, not in that window, or the helper won't start. If **Connect** is greyed out and you see **Shield Required**, go back and allow macRDP's access.
 {% endstep %}
 
 {% step %}
 ### Set up Fuzzy Macro in the second account
 
-Do all of this inside the RmacDP window.
+Do all of this inside the macRDP window.
 
 1. [Install Fuzzy Macro](../getting-started/how-to-install.md) again. Don't share one macro folder between the two accounts.
 2. Allow the permissions it asks for. macOS may want your admin password.
 3. Go through [Keyboard Settings](../setup/keyboard-settings.md) and [Roblox Settings](../setup/roblox-settings.md) again. Your main account's settings don't carry over.
 4. Open Roblox and sign in to your alt. If Roblox won't open, close it in your main account first.
 5. Turn off Game Mode. While Roblox is open, click the Game Mode icon in the menu bar and turn it off. With it on, the macro can land in the wrong field.
-6. Leave **Config > App Settings > Display > Use virtual display** off. RmacDP already gives you a 1920x1080 screen.
+6. Leave **Config > App Settings > Display > Use virtual display** off. macRDP already gives you a 1920x1080 screen.
 {% endstep %}
 {% endstepper %}
 

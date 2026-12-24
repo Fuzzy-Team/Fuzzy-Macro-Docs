@@ -1,35 +1,35 @@
 ---
-description: Start, watch and safely stop Fuzzy Macro in a second macOS account with RmacDP.
+description: Start, watch and safely stop Fuzzy Macro in a second macOS account with macRDP.
 ---
 
 # Run the macro in the second account
 
-[Set up the second account](setup.md) first, and read the warnings there.
+Running the macro this way is experimental. [Set up the second account](setup.md) first, and read the warnings there.
 
 ## Start the macro
 
-Click inside the RmacDP window, then start Fuzzy Macro as usual. If your top row controls brightness and volume, hold **Fn** when you press F1 or F3.
+Click inside the macRDP window, then start Fuzzy Macro as usual. If your top row controls brightness and volume, hold **Fn** when you press F1 or F3.
 
 For the first run, macro on the alt only. Watch it rejoin and do one full field trip before you leave it alone.
 
-Once it's running, press **View Only** at the top of the RmacDP window. Your clicks and keys then stay out of the second account, and the macro keeps running. The pointer you see in the window is the second account's, so you can watch what the macro does. Press **Take Control** when you want to use the window again.
+Once it's running, press **View Only** at the top of the macRDP window. Your clicks and keys then stay out of the second account, and the macro keeps running. The pointer you see in the window is the second account's, so you can watch what the macro does. Press **Take Control** when you want to use the window again.
 
-You can close the RmacDP window while the macro runs. The second account keeps going in the background, and your Mac does less work because the picture stops. Leave RmacDP itself open, and press **Show** to see the window again.
+You can close the macRDP window while the macro runs. The second account keeps going in the background, and your Mac does less work because the picture stops. Leave macRDP itself open, and press **Show** to see the window again.
 
 ## Stop and disconnect
 
 1. Press **Take Control** and stop the macro with F3.
-2. If you'll macro again later, close the window and leave RmacDP open. You can press **Show** whenever you want it back.
-3. When you're done for the day, save your work in both accounts and restart your Mac. That signs the second account out safely.
+2. Press **Disconnect**. The second account stays signed in and its apps stay open. You can quit macRDP too, but leaving it open is safer because it can restart its helper if that stops.
+3. To macro again, press **Connect** in macRDP. You don't need to restart.
 
-Pressing **Disconnect** or quitting RmacDP ends the connection. The second account stays signed in, but it loses its screen, so the macro may stop working. Your screen may flicker for a moment in the next 20 seconds. Restart your Mac before you connect again.
+Always stop the macro first. After macRDP quits, the macro's clicks and keys may land on your own desktop. To hide the window while the macro runs, close it instead.
 
-Don't log out from the second account's Apple menu, because that can freeze your screen.
+To sign the second account out, save your work in both accounts and restart your Mac. Don't log out from the second account's Apple menu, because that can freeze your screen.
 
 ## Roblox in both accounts at once
 
 {% hint style="warning" %}
-This part is experimental. RmacDP's own notes say macOS blocks Roblox from opening in both accounts. Fuzzy Macro tries to get around that by starting Roblox a different way, and that worked in one short test on macOS 27.3. A long run hasn't been tested.
+This part is even less tested than the rest. macRDP's own notes say macOS blocks Roblox from opening in both accounts. Fuzzy Macro tries to get around that by starting Roblox a different way, and that worked in one short test on macOS 27.3. A long run hasn't been tested.
 {% endhint %}
 
 1. Open Roblox in your main account first.

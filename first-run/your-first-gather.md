@@ -16,7 +16,7 @@ Choose the field in **Field**, then tick **Enable Task**. A field that is not en
 {% step %}
 ### Pick a pattern
 
-Under **Pattern**, choose a **Shape**, then adjust **Size** and **Width**. Size changes how much area the pattern covers. Width usually changes how many times each loop repeats. If you have your own patterns, use **Import Patterns** (see the [Pattern Creation Guide](../dev-docs/pattern-creation-guide.md)).
+Under **Pattern**, choose a **Shape**, then adjust **Size** and **Width**. Size changes how much area the pattern covers. Width usually changes how many times each loop repeats. [Gather patterns](../using-the-macro/gather-patterns.md) shows the path of each one. If you have your own patterns, use **Import Patterns** (see the [Pattern Creation Guide](../dev-docs/pattern-creation-guide.md)).
 {% endstep %}
 
 {% step %}

@@ -39,6 +39,7 @@
 ## Farming
 
 * [Gathering and converting settings](using-the-macro/gathering-and-converting.md)
+* [Gather patterns](using-the-macro/gather-patterns.md)
 * [AI Gathering](using-the-macro/ai-gathering.md)
 * [Boosts and hotbar](using-the-macro/boosts-and-hotbar.md)
 * [Collecting](using-the-macro/collect.md)
@@ -95,6 +96,8 @@
 * [Install and Python errors](troubleshooting/install-errors.md)
 * [Walking to the wrong place](troubleshooting/wrong-place.md)
 * [Gathering problems](troubleshooting/gathering.md)
+* [Planter problems](troubleshooting/planters.md)
+* [Report and stream problems](troubleshooting/reports.md)
 * [Rejoining and join errors](troubleshooting/rejoining.md)
 
 ## Custom Patterns

@@ -86,8 +86,8 @@ sc_space    # "space" - space key
 
 ```python
 size        # Float:  preset from sizeword (XS=0.25, S=0.5, M=1, L=1.5, XL=2). Many patterns set their own
-alignment   # Integer: Alignment from GUI (1.4.1c)
-repetitions # Integer: Repetitions from GUI (1.4.1c)
+alignment   # Integer: Alignment from GUI (1.5.0)
+repetitions # Integer: Repetitions from GUI (1.5.0)
 facingcorner # 0 by default
 sizeword    # String: "XS", "S", "M", "L", or "XL" from GUI
 width       # Integer: 1-8, number of pattern repetitions from GUI

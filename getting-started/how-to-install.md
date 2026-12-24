@@ -60,7 +60,7 @@ Here the first permission is **System & App Protection Override**, and you add i
 The launcher can't tell whether it's set to **Always**. If macOS keeps asking you to **Allow Until Tomorrow**, change it in System Settings.
 
 {% hint style="warning" %}
-Fuzzy Macro 1.4.0 and older can't press keys or click on macOS 27.3 and later. Use 1.4.1 or newer.
+Fuzzy Macro 1.4.0 and older can't press keys or click on macOS 27.3 and later. Use 1.5.0 or newer.
 {% endhint %}
 
 ## Set up Fuzzy Macro

@@ -33,5 +33,7 @@ If the macro will not start, or clicks and keys do nothing, reopen permission se
 * [Install and Python errors](install-errors.md)
 * [Walking to the wrong place](wrong-place.md)
 * [Gathering problems](gathering.md)
+* [Planter problems](planters.md)
+* [Report and stream problems](reports.md)
 * [Rejoining and join errors](rejoining.md)
 * [Importing a profile](../using-the-macro/importing-a-profile.md)

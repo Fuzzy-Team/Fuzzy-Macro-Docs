@@ -30,7 +30,7 @@ Go to System Settings -> Privacy and Security -> scroll all the way down -> clic
 
 ## No window appears
 
-The first start can take a while. Keep Terminal open. The window opens in Google Chrome, another Chromium browser, or your default browser. If nothing appears, go to `http://localhost:8000`.
+The first start can take a while. Keep Terminal open. The window opens in Google Chrome, another Chromium browser, or your default browser. If nothing appears, go to `http://localhost:8000`. If something else is using that port, the macro takes the next free one, so try `8001`.
 
 ## F1 does nothing
 
