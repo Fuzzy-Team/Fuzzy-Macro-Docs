@@ -6,10 +6,11 @@ description: Where each setting lives in the Config tab, and how to change the l
 
 The **Config** tab is split into sub-tabs:
 
-* **Bee Swarm**: hive, movespeed, hotbar items, how the macro travels, converting
+* **Bee Swarm**: hive, movespeed, hotbar items, how the macro travels, converting, AI models
 * **Task Priorities**: the order tasks run in (see [Macro modes and task order](macro-modes.md))
-* **Rejoin & Recovery**: private server links, rejoin attempts, scheduled rejoin
-* **App Settings**: display, keybinds, updates, and appearance
+* **Task Rules** (1.5.0): when a task may run and how often (see [Task rules](macro-modes.md#task-rules))
+* **Rejoin & Recovery**: private server links, rejoin attempts, scheduled rejoin, failsafes
+* **App Settings**: display, keybinds, updates, appearance, [performance diagnostics and debug export](../troubleshooting/getting-support.md)
 * **Discord**: webhook, bot, and stream
 * **User Profiles**: create, switch, import, and export profiles
 
@@ -17,7 +18,7 @@ Under **App Settings → Appearance** you can turn on **Top Navigation** to show
 
 ## Keybinds
 
-**F1** starts, **F2** pauses and resumes, **F3** stops and **F4** starts Hotbar Buff. Change them under **Config → Keybinds**.
+**F1** starts, **F2** pauses and resumes, **F3** stops and **F4** starts Hotbar Buff. Change them under **Config → App Settings → Keybinds**.
 
 ## Window options
 

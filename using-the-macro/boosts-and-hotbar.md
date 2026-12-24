@@ -16,6 +16,27 @@ On **Boost → Hotbar**, pick a slot from 1 to 7 and set **Use When** and **Use 
 | Boost Start | Once, when a booster or Auto Field Boost starts while you gather in that field |
 | Main: Gummyball, Main: Field Boost | On an alt, when the main account has that buff |
 
+Four more settings need 1.5.0:
+
+* **Item** is what's in the slot. Picking one fills in **Use Every** with its usual interval. **Sprinkler Builder** and **Other** don't fill it in.
+* **Timers by Activity** gives the slot a different **Use Every** for **Gathering**, **Converting**, **Travelling**, **Returning to Hive**, **Full Bag** and **Fighting Mondo**. A blank box keeps the normal **Use Every**. **Use When** still decides whether the slot can be used.
+* **From Inventory** is for an item that isn't on your hotbar. See below.
+* **Only When Buffs Are Active** waits until every buff you pick is on the buff bar. You can pick **Scorching Star**, **Gummy Star** and **Pop Star**. Roblox has to be in front.
+
+**Travelling** is the trip to a field for a gather or tap visit. **Full Bag** is a full backpack in the field or on the way back.
+
+### Use an item from your inventory (1.5.0)
+
+Choose the **Item**, then turn on **From Inventory**. The option is hidden when **Item** is **None**, **Other** or **Sprinkler Builder**.
+
+* The macro looks for the item while gathering or converting, at most once a minute. If it can't find it, it waits 10 minutes before looking again.
+* **Tap** and **Attacking** don't trigger it.
+* Only the **Gathering** and **Converting** activity timers apply.
+
+### Alts and manual play
+
+For the Main options, see [Running several accounts](multiple-accounts.md). To press hotbar slots while you play by hand, use the [Hotbar Buff](../tools/standalone-tools.md#hotbar-buff) tool.
+
 ## Field boosters
 
 On **Boost → Buffs**, turn on **Blue Booster**, **Red Booster** or **Mountain Booster**.
@@ -40,7 +61,7 @@ On **Boost → Buffs**, turn on **Blue Booster**, **Red Booster** or **Mountain 
 
 ## Sticker Stack
 
-Choose **Sticker**, **Ticket** or **Sticker/Ticket** as the **Item**. **Sticker Stack Interrupts gathering** activates it as soon as it's ready.
+Choose **Sticker**, **Ticket** or **Sticker/Ticket** as the **Item**. **Sticker Stack Interrupts gathering** activates it as soon as it's ready. [Hive and routine tips](../guides/hive-tips.md#sticker-stack) explains how the stack works.
 
 ### Keep stickers out of the stack (1.5.0)
 

@@ -11,7 +11,7 @@ The macro includes an automatic AHK-to-Python converter for Natro Macro patterns
 Place `.ahk` pattern files in `settings/patterns/`. On macro startup:
 
 ```python
-# Macro automatically converts . ahk files to .py
+# Macro automatically converts .ahk files to .py
 ahkPatterns = [x for x in os.listdir(patterns_dir) if ".ahk" in x]
 for pattern in ahkPatterns: 
     python = ahkPatternToPython(ahk)
@@ -68,7 +68,7 @@ for i in range(width):
 
 ```ahk
 nm_Walk(2, FwdKey)
-nm_Walk(1. 5, LeftKey)
+nm_Walk(1.5, LeftKey)
 ```
 
 **Python:**
@@ -138,3 +138,5 @@ for i in range(width):
     self.keyboard.walk(afcfbkey, 0.5 * size)
     self.keyboard.walk(tclrkey, 0.2 * size)
 ```
+
+See the [Pattern Creation Guide](pattern-creation-guide.md) for every variable, and [Testing and sharing patterns](pattern-testing.md) to check the result.

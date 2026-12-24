@@ -28,7 +28,7 @@ Jelly Beans, Magic Beans, Field Dice, Cloud Vials, Red and Blue Extracts, Wind S
 
 ## Petal quests
 
-They use BloomsAI. **Ignore Petal Quests** skips them.
+They use BloomsAI. See [AI Gathering](ai-gathering.md). **Ignore Petal Quests** skips them.
 
 ## When quests stall
 

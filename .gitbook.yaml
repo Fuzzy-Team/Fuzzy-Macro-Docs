@@ -7,7 +7,10 @@ structure:
 redirects:
   common-fixes/terminal-permissions: setup/terminal-permissions.md
   common-fixes/troubleshooting: troubleshooting/getting-support.md
-  getting-started/video-installation-tutorial: getting-started/how-to-install.md
+  discord-setup/private-server-link: first-run/private-server-link.md
+  getting-started/fuzzy-macro-vs-existance-macro: about/fuzzy-vs-existance.md
+  getting-started/migrating-from-existance-macro-1: getting-started/migrating-from-existance-macro.md
+  getting-started/video-installation-tutorial: getting-started/command-line-installer.md
   launcher-and-remote/fuzzy-macro-launcher: launcher/fuzzy-macro-launcher.md
   launcher-and-remote/fuzzy-remote: remote/fuzzy-remote.md
   macro-settings/blender-craft-queue: using-the-macro/blender-craft-queue.md
@@ -19,9 +22,16 @@ redirects:
   macro-settings/second-macos-account: second-account/setup.md
   macro-settings/standalone-tools: tools/standalone-tools.md
   macro-settings/your-first-gather: first-run/your-first-gather.md
+  other/fuzzy-macro-vs-existance-macro: about/fuzzy-vs-existance.md
   other/fuzzy-vs-existance: about/fuzzy-vs-existance.md
   roblox-settings/disable-game-mode: setup/disable-game-mode.md
+  roblox-settings/disable-roblox-scaling: setup/enable-roblox-scaling.md
+  roblox-settings/discord-webhook-setup: discord-setup/discord-webhook-setup.md
   roblox-settings/enable-roblox-scaling: setup/enable-roblox-scaling.md
   roblox-settings/roblox-settings: setup/roblox-settings.md
+  running-the-macro: first-run/running-the-macro.md
+  system-settings/display-color: setup/display-settings.md
   system-settings/display-settings: setup/display-settings.md
   system-settings/keyboard-settings: setup/keyboard-settings.md
+  system-settings/keyboard: setup/keyboard-settings.md
+  system-settings/terminal-permissions: setup/terminal-permissions.md

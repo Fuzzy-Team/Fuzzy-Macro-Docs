@@ -23,3 +23,5 @@ These guides are by members of the Fuzzy Macro community, collected from the gui
 ## Oil
 
 ![Oil farming guide](../.gitbook/assets/guides/material-4.png)
+
+To have the macro help, see [Collecting](../using-the-macro/collect.md) for the glue dispenser and [Planter bonuses and drops](planters-and-nectar.md) for materials from planters.

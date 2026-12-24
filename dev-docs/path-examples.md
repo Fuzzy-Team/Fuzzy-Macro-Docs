@@ -4,13 +4,20 @@ description: Example Fuzzy Macro paths for fields, dispensers, mob runs, quest g
 
 # Path examples
 
+{% hint style="info" %}
+These are simplified to show how a path is put together. The macro's own files with these names are different, and the distances here won't work in the game.
+{% endhint %}
+
 ## Example 1: Simple Cannon-to-Field Path
 
 **File:** `paths/cannon_to_field/sunflower.py`
 
 ```python
-# Path from cannon landing to Sunflower Field center
-# Sunflower is close to spawn, simple path
+# Path from the red cannon to Sunflower Field center
+
+# Fire the cannon and wait to land
+self.keyboard.slowPress("e")
+sleep(3)
 
 self.keyboard.walk("w", 1.5)
 self.keyboard.walk("a", 0.8)
@@ -19,7 +26,7 @@ self.keyboard.walk("w", 3.2)
 
 **How it works:**
 
-1. Land from cannon
+1. Fire the cannon and land
 2. Walk forward toward field
 3. Walk left to align
 4. Walk forward into field center
@@ -29,8 +36,12 @@ self.keyboard.walk("w", 3.2)
 **File:** `paths/collect/wealth_clock.py`
 
 ```python
-# Navigate to Wealth Clock dispenser from spawn
+# Navigate to Wealth Clock dispenser from the red cannon
 # Includes camera rotation to face dispenser
+
+# Fire the cannon and wait to land
+self.keyboard.slowPress("e")
+sleep(3)
 
 # Walk to clock area
 self.keyboard.walk("w", 4.0)
@@ -47,7 +58,7 @@ self.keyboard.walk("w", 0.3)
 
 **How it works:**
 
-1. Walk from spawn toward clock
+1. Fire the cannon, land and walk toward clock
 2. Turn right to approach
 3. Walk forward to clock
 4. Rotate camera to face dispenser
@@ -60,6 +71,10 @@ self.keyboard.walk("w", 0.3)
 ```python
 # Navigate to Blender (requires climbing ramps)
 # Complex path with elevation changes
+
+# Fire the cannon and wait to land
+self.keyboard.slowPress("e")
+sleep(3)
 
 # Initial approach
 self.keyboard.walk("w", 3.0)
@@ -86,7 +101,7 @@ self.keyboard.walk("w", 1.2)
 
 **How it works:**
 
-1. Walk from spawn to base of ramps
+1. Fire the cannon, land and walk to base of ramps
 2. Climb first ramp with controlled movements
 3. Navigate across platform
 4. Climb second ramp
@@ -117,13 +132,17 @@ self.keyboard.walk("a", 1.5)
 
 ## Example 5: Quest Giver Path
 
-**File:** `paths/quests/polar_bear.py`
+**File:** `paths/quests/polar bear.py`
 
 ```python
 # Navigate to Polar Bear (in far corner of map)
 # Long path requiring multiple stages
 
-# Exit spawn area
+# Fire the cannon and wait to land
+self.keyboard.slowPress("e")
+sleep(3)
+
+# Leave the landing spot
 self.keyboard.walk("w", 5.0)
 
 # Navigate to far side of map
@@ -140,7 +159,7 @@ self.keyboard.walk("a", 0.5)
 
 **How it works:**
 
-1. Leave spawn heading forward
+1. Fire the cannon, land and walk forward
 2. Walk left toward far corner
 3. Walk forward to Polar Bear area
 4. Approach and position near NPC
@@ -161,7 +180,7 @@ def run(self):
     if not self.checkIfVicSummoned():
         return False
     self.viciousWalk('s', 8)
-    return self.viciousKillPattern()
+    return self.viciousFight()
 
 result = run(self)
 ```
@@ -170,4 +189,6 @@ result = run(self)
 
 * Travels to the spot where Vicious Bee spawns in Rose Field
 * Stops with `False` if Vicious Bee is not summoned
-* Runs the kill pattern and returns whether Vicious Bee was defeated
+* Fights Vicious Bee and returns whether Vicious Bee was defeated
+
+See the [Path Creation Guide](path-creation-guide.md) for the methods these use, and [Testing and sharing paths](path-testing.md) to try your own.

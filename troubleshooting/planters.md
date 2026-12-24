@@ -10,14 +10,14 @@ Nothing is ticked under **Allowed Fields** on the **Planters** tab. The macro do
 
 Pick another preset and then yours again, or tick the fields yourself. When it works, the log says `Auto-planter chose <planter> in <field> for <nectar>`.
 
-## "Couldn't confirm the planter was placed"
+## "Couldn't confirm … was placed"
 
 The planter may be on the ground even though the macro couldn't tell. It then searches your inventory for it, doesn't find it, and can repeat this.
 
 * Put your planters on the hotbar and set each one's slot under **Selected Planters**. Slot 0 searches the inventory instead.
 * Update to 1.5.0 or later, which waits longer when your Mac reads text slowly. See [Updates and betas](../using-the-macro/updates.md).
 
-## "Could not find the planter in inventory"
+## "Could not find … planter in inventory"
 
 * Check that the planter isn't already placed. If it is, pick it up and press **Reset** next to **Clear Planter Timers**.
 * Set a hotbar slot for it under **Selected Planters**.

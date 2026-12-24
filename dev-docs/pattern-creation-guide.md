@@ -27,7 +27,7 @@ elif sizeword.lower() == "s":
     size = 1
 elif sizeword.lower() == "l":
     size = 2
-elif sizeword. lower() == "xl":
+elif sizeword.lower() == "xl":
     size = 2.5
 else:
     size = 1.5  # Default:  M

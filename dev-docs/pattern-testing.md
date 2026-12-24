@@ -11,13 +11,13 @@ description: Best practices for Fuzzy Macro patterns, and how to test, debug and
 Every pattern must convert the size setting:
 
 ```python
-if sizeword. lower() == "xs":
+if sizeword.lower() == "xs":
     size = 0.5
 elif sizeword.lower() == "s":
     size = 1
 elif sizeword.lower() == "l":
     size = 2
-elif sizeword. lower() == "xl":
+elif sizeword.lower() == "xl":
     size = 2.5
 else:
     size = 1.5  # Medium (default)
@@ -29,7 +29,7 @@ You can customize the multipliers for your pattern's needs:
 # Tighter pattern
 if sizeword.lower() == "xs":
     size = 0.25
-elif sizeword. lower() == "s":
+elif sizeword.lower() == "s":
     size = 0.5
 # ... 
 
@@ -280,9 +280,9 @@ Your pattern should work reasonably well in:
 ## Additional Resources
 
 * **Pattern Inspiration**: Check existing patterns in `settings/patterns/`
-* **Natro Macro Patterns**: Many patterns are compatible with conversion
-* **Discord Community**: Share patterns and get help at [https://discord.gg/c4XM7XJjrP](https://discord.gg/c4XM7XJjrP)
-* **Documentation**: [https://fuzzy-team.gitbook.io/fuzzy-macro](https://fuzzy-team.gitbook.io/fuzzy-macro)
+* **Natro Macro Patterns**: Many patterns are compatible with [conversion](converting-ahk-patterns.md)
+* **Discord Community**: Share patterns and get help at [https://discord.gg/rGRVG8Rpsb](https://discord.gg/rGRVG8Rpsb)
+* **Pattern Creation Guide**: Variables and methods in the [Pattern Creation Guide](pattern-creation-guide.md)
 
 ## Contributing Patterns
 
@@ -311,7 +311,7 @@ Date: [Creation Date]
 # Size conversion
 if sizeword.lower() == "xs":
     size = 0.5
-elif sizeword. lower() == "s":
+elif sizeword.lower() == "s":
     size = 1
 elif sizeword.lower() == "l":
     size = 2

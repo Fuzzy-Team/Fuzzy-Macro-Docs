@@ -10,17 +10,18 @@ description: Best practices and advanced techniques for writing Fuzzy Macro path
 
 **Cannon-to-Field Paths:**
 
-* Always start from cannon landing position
-* Macro calls `cannon()` before these paths
+* Always start beside the red cannon, with its E prompt showing
+* Macro calls `cannon()` before these paths, which doesn't fire the cannon. Press E in your path
 
 **Collect Paths:**
 
-* Usually start from spawn (after `cannon()`)
-* Sometimes start from specific field (check macro code)
+* Usually start beside the red cannon (after `cannon()`)
+* The Honey Dispenser and Gingerbread House start at the hive
+* A path can travel to a field first with `self.goToField()`, as the Blue Booster path does
 
 **Quest Paths:**
 
-* Start from spawn after `cannon()`
+* Start beside the red cannon after `cannon()`, except Mother Bear, which starts at the hive
 
 ### 2. Keep Paths Simple
 
@@ -119,10 +120,6 @@ self.keyboard.walk("w", 4.0)  # Test - just right!
 self.keyboard.walk("w", 4.2)  # Perfect
 ```
 
-* Create only if needed
-* Test without path first
-* Add only if it improves efficiency
-
 ### 9. Handle Field-Specific Cases
 
 ```python
@@ -133,7 +130,7 @@ self.keyboard.walk("w", 4.2)  # Perfect
 field = self.location
 
 if field == "bamboo":
-    self.keyboard. walk("w", 3.0)
+    self.keyboard.walk("w", 3.0)
 elif field == "pine tree":
     self.keyboard.walk("w", 2.5)
 else:
@@ -197,3 +194,5 @@ self.keyboard.walk("w", 3.0)
 self.keyboard.press(".")  # Turn 45° right
 self.keyboard.walk("w", 2.0)
 ```
+
+See the [Path Creation Guide](path-creation-guide.md) for every method, and [Testing and sharing paths](path-testing.md) to try your path.

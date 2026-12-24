@@ -38,3 +38,5 @@ This part is even less tested than the rest. macRDP's own notes say macOS blocks
 To have the two accounts work together, see [Running several accounts](../using-the-macro/multiple-accounts.md).
 
 If you also macro on your main account, use a separate copy of Fuzzy Macro there. Each account gets its own stream and report.
+
+If something goes wrong, see [Second account problems](common-problems.md).

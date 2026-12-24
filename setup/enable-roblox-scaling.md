@@ -41,3 +41,5 @@ If you can't find this option, you can ignore this step and proceed—it's optio
 Re-open Roblox. If you take a screenshot of the whole screen while in Roblox, there should not be any black bars around the screenshot image.
 {% endstep %}
 {% endstepper %}
+
+Next: [Disable game mode](disable-game-mode.md).

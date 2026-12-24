@@ -4,6 +4,8 @@ description: Fuzzy Macro Discord slash commands, and how to restrict who can use
 
 # Bot commands and permissions
 
+Set up the [Discord bot](discord-bot-setup.md) first.
+
 ## Keep remote control private
 
 By default, a blank command-permission category lets anyone who can use the bot in the server run that category’s commands. For a private server with only you, that may be fine. For any shared server, restrict the categories.
@@ -29,9 +31,9 @@ Type `/help` in Discord for the command list that matches the current macro vers
 * Monitoring: `/status`, `/screenshot`, `/logs`, `/tasklist`, `/cooldowns`, `/plantertimers`, `/nectar`, `/battery`, `/performance`
 * Control: `/start`, `/stop`, `/standby`, `/pause`, `/resume`, `/rejoin`, `/skipserver`, `/reset`, `/skip`, `/reroll`
 * Configuration: `/settings`, `/fields`, `/field`, `/swapfield`, `/quests`, `/quest`, `/collectibles`, `/collectible`, `/mobs`, `/mob`, `/hiveslot`, `/macromode`
-* Planters and items: `/plantertimers`, `/planterreset`, `/collectplanter`, `/usehotbar`, `/finditem`
-* Reports and stream: `/hourlyreport`, `/session`, `/vicstats`, `/stream`, `/streamurl`
+* Planters and items: `/planterreset`, `/collectplanter`, `/usehotbar`, `/finditem`
+* Reports and stream: `/hourlyreport`, `/session`, `/vicstats`, `/stream`, `/streamurl` (see [Stream setup](stream-setup.md))
 
-`/macromode` can switch between normal, alt, quests, field, bug runs, boost, resources, and vic hop. `/standby` stops the macro, quits Roblox, and keeps the Mac awake, optionally for a set time such as `30m`.
+`/macromode` can switch between normal, alt, quests, field, bug runs, boost, resources, and vic hop. See [Macro modes](../using-the-macro/macro-modes.md). `/standby` stops the macro, quits Roblox, and keeps the Mac awake, optionally for a set time such as `30m`.
 
-More commands: `/pause`, `/privateserver`, `/shiftlock`, `/swapprofile`, `/amulet`, `/ssa`, `/close`, `/enablegoo`, `/disablegoo`, `/goostatus`, `/mute` and `/unmute` (macOS), and `/interactivereport` (1.5.0, needs cloudflared).
+More commands: `/privateserver`, `/shiftlock`, `/swapprofile`, `/amulet`, `/ssa`, `/close`, `/enablegoo`, `/disablegoo`, `/goostatus`, `/mute` and `/unmute` (macOS), and `/interactivereport` (1.5.0, needs cloudflared).

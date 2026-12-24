@@ -37,6 +37,8 @@ If your screen is not one of the resolutions above, turn on **Config → App Set
 
 ## Color settings (macOS)
 
+From launcher 0.8.0, the [Fuzzy Macro Launcher](../launcher/fuzzy-macro-launcher.md) sets your main display to sRGB each time you launch the macro. It stays that way after the macro closes. If you use an older launcher or the command-line installer, set it yourself.
+
 Set your color profile to "sRGB IEC61966-2.1"\
 Alternatively, set your preset to "Internet & Web (sRGB)"
 
@@ -45,3 +47,5 @@ Alternatively, set your preset to "Internet & Web (sRGB)"
 ![](../.gitbook/assets/setup/color-profile.jpg)
 
 ![](../.gitbook/assets/setup/color-preset.jpg)
+
+Next: [Keyboard Settings](keyboard-settings.md) on macOS, or [Roblox Settings](roblox-settings.md) on Windows.

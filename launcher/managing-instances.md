@@ -6,7 +6,7 @@ description: Add, launch, schedule, update, repair and back up Fuzzy Macro insta
 
 ## Add an instance
 
-Press **New Instance** to install a version of Fuzzy Macro. Turn on **Include betas** to see beta releases. The **+** menu also has **Add Existing…**, for a Fuzzy Macro folder you already have, and **Restore a Backup…**.
+Press **New Instance** to install a version of Fuzzy Macro. Turn on **Include betas** to see beta releases. The **+** menu also has **Add Existing…**, for a Fuzzy Macro folder you already have, and **Restore a Backup…**. On macOS it also has **Migrate Existance Macro…**. See [Migrating from Existance Macro](../getting-started/migrating-from-existance-macro.md).
 
 ## Run and manage an instance
 

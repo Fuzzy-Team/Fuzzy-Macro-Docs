@@ -12,14 +12,13 @@ Planters are set up on the **Planters** tab. Use the **Planter mode** slider to 
 
 Planters only run in macro modes that include them (see [Macro modes and task order](macro-modes.md)).
 
-Running a blue hive? Start with one of the [recommended blue hive setups](blue-hive-planter-setups.md).
+Running a blue hive? Start with one of the [recommended blue hive setups](blue-hive-planter-setups.md). For growth times and what each planter drops, see [Planter bonuses and drops](../guides/planters-and-nectar.md).
 
 ## Settings in both modes
 
 * **Harvest Every X Hours**: how often to collect planters. 2 to 3 is recommended.
 * **Harvest When Full**: collect planters when they are fully grown. This overrides Harvest Every X Hours. From 1.5.0, manual planters use the same per-field grow times as auto mode, so they no longer harvest early.
 * **Collect Planter Loot**: collect the tokens a planter drops when harvested. Turn it off to harvest without sweeping up the loot.
-* **Fast Planter Paths** (1.5.0): walk straight from one planter field to the next after placing a planter. Turn it off to reset and use the cannon to every field instead.
 * **Planter check**: after looting, check your inventory to make sure the planter was collected.
 * **Clear Planter Timers**: click **Reset** to clear the macro's tracking of your planters. Use it if the macro thinks a planter is still growing when it is not.
 * **Selected Planters**: set the hotbar slot for each planter. Slot 0 uses inventory search instead.
@@ -33,6 +32,8 @@ The macro places and collects up to 3 planters each cycle. Under **Planter Cycle
 * In Auto mode, check **Allowed Fields**. If every field is off, nothing happens and there's no warning. Pick another preset and then yours again, or tick the fields.
 * If the macro keeps placing planters that are already out, pick them all up and press **Reset** next to **Clear Planter Timers**.
 * Collect your planters before you reinstall.
+
+See [Planter problems](../troubleshooting/planters.md) for more.
 
 ## Auto planters
 

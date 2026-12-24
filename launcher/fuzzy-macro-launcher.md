@@ -6,7 +6,7 @@ description: What the Fuzzy Macro Launcher does and where to find each part of i
 
 The launcher installs, updates and runs Fuzzy Macro. Think of it as a Minecraft launcher for Fuzzy Macro. Each copy of the macro on your computer shows up as an instance, and you can launch, schedule, update, repair or back up each one from the same window.
 
-These pages describe launcher 0.7.8.
+These pages describe launcher 0.8.1.
 
 To get it, follow [How to Install](../getting-started/how-to-install.md).
 

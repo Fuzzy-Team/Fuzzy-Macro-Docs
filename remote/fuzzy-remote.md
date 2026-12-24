@@ -7,7 +7,7 @@ description: Pair Fuzzy Macro with Fuzzy Remote to start, stop and watch the mac
 Fuzzy Remote is a web dashboard at [dashboard.fuzzymacro.com](https://dashboard.fuzzymacro.com). Once you pair a computer, you can start and stop the macro, watch its stream, read its logs and see live reports without touching your computer or using Discord commands. It works the same on your phone.
 
 {% hint style="warning" %}
-Fuzzy Remote is in beta and invite only. To get access, join the Discord and DM Logan. Slots are limited.
+Fuzzy Remote is in beta and invite only. To get access, join the [Discord](https://discord.gg/rGRVG8Rpsb) and DM Logan. Slots are limited.
 {% endhint %}
 
 ## What you need
@@ -49,7 +49,7 @@ You pair a whole computer, not one instance. Every instance in the launcher on t
 
 Pairing again replaces the computer's previous key. After you update the launcher, restart any open Macro instance so it picks up the new connection. Your current pairing keeps working. If you paired single instances with an older launcher, pair the computer again with a new code. The old pairings are removed.
 
-You can pair up to four computers, with 24 instances between them.
+You can pair up to four computers, with 24 instances between them. From launcher 0.8.1, pairing the same computer again doesn't use another slot.
 
 ## Windows
 

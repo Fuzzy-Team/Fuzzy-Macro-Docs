@@ -19,7 +19,7 @@ macro.cannon()
 macro.runPath("cannon_to_field/sunflower")
 
 # Test collect path
-macro. cannon()
+macro.cannon()
 macro.runPath("collect/wealth_clock")
 ```
 
@@ -109,7 +109,7 @@ print("Path complete")
 
 ```python
 # File must match field/collectible name exactly
-sunflower. py        # ✅ Correct
+sunflower.py        # ✅ Correct
 Sunflower.py        # ❌ Wrong case
 sun_flower.py       # ❌ Wrong format
 ```
@@ -201,7 +201,7 @@ Date: [Creation Date]
 ## Additional Resources
 
 * **Existing Paths**: Browse `paths/` directory for examples
-* **Discord Community**: Share patterns and get help at [https://discord.gg/c4XM7XJjrP](https://discord.gg/c4XM7XJjrP)
-* **Documentation**: [https://fuzzy-team.gitbook.io/fuzzy-macro](https://fuzzy-team.gitbook.io/fuzzy-macro)
+* **Discord Community**: Share paths and get help at [https://discord.gg/rGRVG8Rpsb](https://discord.gg/rGRVG8Rpsb)
+* **Path Creation Guide**: Methods and folders in the [Path Creation Guide](path-creation-guide.md)
 
 See [Credits and notes](../about/credits-and-notes.md).

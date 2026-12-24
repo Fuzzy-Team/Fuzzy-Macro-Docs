@@ -236,7 +236,7 @@ The first three walk to targets they see. With none in view, they circle and loo
 
 These also choose their own path, so there is no picture.
 
-* **AI Gathering** walks to the tokens you prefer, then goes back to the sprinkler.
+* **Fuzzy AI Gather** walks to the tokens you prefer, then goes back to the sprinkler.
 * **BloomsAI** finds blooms, waits for them to pop, then walks around them to collect the petals.
 
 For both, Width lets them go further from the sprinkler. See [AI Gathering](ai-gathering.md).

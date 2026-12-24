@@ -22,12 +22,19 @@ The macro watches for Bee Swarm's loading screen to come and go, with the sprink
 
 ## Rejoin settings
 
-* **Always Rejoin** is on by default and rejoins whenever the macro starts. Turn it off to keep the Roblox session you already have open. Then set **Hive Slot** (1.5.0) to the hive you own.
-* **Exclude Hive Slot On Private-Server Rejoin** skips the slots you pick, only on a private server.
+Under **Config → Rejoin & Recovery**:
+
+* **Always Rejoin** is on by default and rejoins whenever the macro starts. Turn it off to keep the Roblox session you already have open. Then set **Hive Slot** to the hive you own.
+* **Private Server Link**, **Fallback Private Servers** and **Rejoin Attempts Per Private Server** decide which servers it tries. Raise the attempts if your connection can stay down for a while.
 * **Scheduled Rejoin Mode** rejoins every X hours, or daily at a time in local time or UTC.
 * **Stop Macro After X Hours** stops the macro. 0 turns it off.
 
-All of these settings are under **Config → Rejoin & Recovery → Joining**. Raise **Rejoin Attempts Per Private Server** if your connection can stay down for a while.
+Under **Config → Bee Swarm → Hive**:
+
+* **Hive Slot** (1.5.0) is the hive you own. The macro uses it when Always Rejoin is off.
+* **Exclude Hive Slot On Private-Server Rejoin** skips the slots you pick, only on a private server.
+
+## Join error codes
 
 If Roblox shows a join error, the macro reads the error code and reacts:
 

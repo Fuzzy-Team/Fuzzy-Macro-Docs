@@ -18,10 +18,24 @@ The zip holds:
 * your exported profile
 * the recent log lines
 * system info: macOS version, chip (Apple silicon or Intel), Python version, and macro version
+* your last performance diagnostics result (1.5.0), if you recorded one
 
 Webhook links, Discord bot token, and private server links are blanked in the exported profile, so the zip is safe to share.
 
 If the macro crashed, also click **Open Log Folder** in the same section and send `errors.log`. It records the crash with its stack trace.
+
+## Record performance diagnostics (1.5.0)
+
+If Fuzzy Macro is slow or uses a lot of memory, record how much CPU and memory it uses. The result stays on your computer and holds no screenshots or personal details.
+
+1. Start the macro, so the recording measures it running.
+2. Go to **Config → App Settings → Performance Diagnostics**.
+3. Pick a **Session Length** of 2, 5 or 10 minutes.
+4. To include how long screen captures take and how many fail, turn on **Time Screen Captures**.
+5. Press **Start Recording**. It ends early if the macro stops or you close Fuzzy Macro.
+6. Press **Copy** or **Save to File**, then send the result in the support channel.
+
+A new recording replaces the last one. **Clear Result** deletes it.
 
 ## Permission problems
 

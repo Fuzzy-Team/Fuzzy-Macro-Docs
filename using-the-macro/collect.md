@@ -4,7 +4,7 @@ description: Set up dispensers, printer, Memory Match, Wind Shrine, sprouts, Bee
 
 # Collecting
 
-Each item on the **Collect** tab has its own switch. [The blender](blender-craft-queue.md) has its own page.
+Each item on the **Collect** tab has its own switch. [The blender](blender-craft-queue.md) has its own page. For where glue, glitter, magic beans and oil come from, see [Farming materials](../guides/farming-materials.md).
 
 ## Dispensers
 
@@ -24,7 +24,7 @@ Wealth Clock, Honey, Blueberry, Strawberry, Coconut, (Free) Royal Jelly, (Free) 
 
 ## Sprouts
 
-Plants Magic Beans in a **Field** and collects the drops with AI token targeting.
+Plants Magic Beans in a **Field** and collects the drops with AI token targeting. [AI Gathering](ai-gathering.md) covers the sprout token list.
 
 * **Magic Bean Slot** is the hotbar slot with your beans.
 * **Max Per Session** and **Max Per Gather** limit how many it uses.
@@ -35,7 +35,7 @@ Plants Magic Beans in a **Field** and collects the drops with AI token targeting
 
 ## Beesmas
 
-Stockings, Feast, Gingerbread House, Samovar, Snow Machine, Lid art, Candles, Honey Wreath and Gummy Beacon. The macro checks online whether Beesmas is on. **Force Beesmas On** under **Config → App Settings** overrides it.
+These are on the **Seasonal** sub-tab: Stockings, Feast, Gingerbread House, Samovar, Snow Machine, Lid art, Candles, Honey Wreath and Gummy Beacon. The macro checks online whether Beesmas is on. **Force Beesmas On** under **Config → App Settings** overrides it.
 
 ## Badges
 
