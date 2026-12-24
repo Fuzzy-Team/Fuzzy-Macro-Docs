@@ -4,7 +4,7 @@ description: Coordinate a main account with alts using Alt Sync, account roles a
 
 # Running several accounts
 
-Each account runs its own copy of the macro with its own Discord bot. To run one on the same Mac, see [Set up a second macOS account](../second-account/setup.md).
+Each account runs its own copy of the macro with its own Discord bot. To run one on the same Mac, see [Set up a second macOS account](../second-account/setup.md). That setup is experimental.
 
 ## Two Roblox windows in one macOS account
 

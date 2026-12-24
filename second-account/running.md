@@ -4,7 +4,7 @@ description: Start, watch and safely stop Fuzzy Macro in a second macOS account 
 
 # Run the macro in the second account
 
-[Set up the second account](setup.md) first, and read the warnings there.
+Running the macro this way is experimental. [Set up the second account](setup.md) first, and read the warnings there.
 
 ## Start the macro
 
@@ -29,7 +29,7 @@ To sign the second account out, save your work in both accounts and restart your
 ## Roblox in both accounts at once
 
 {% hint style="warning" %}
-This part is experimental. macRDP's own notes say macOS blocks Roblox from opening in both accounts. Fuzzy Macro tries to get around that by starting Roblox a different way, and that worked in one short test on macOS 27.3. A long run hasn't been tested.
+This part is even less tested than the rest. macRDP's own notes say macOS blocks Roblox from opening in both accounts. Fuzzy Macro tries to get around that by starting Roblox a different way, and that worked in one short test on macOS 27.3. A long run hasn't been tested.
 {% endhint %}
 
 1. Open Roblox in your main account first.

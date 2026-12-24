@@ -4,6 +4,8 @@ description: Fix screen freezes, black screens, ignored clicks and connection er
 
 # Second account problems
 
+macRDP and this setup are experimental, so you may run into problems that aren't listed here.
+
 **Your screen freezes after the second account signs out.** Wait a minute, because macRDP tries to fix it. If it doesn't, hold the power button to restart. Turning the display off and on doesn't help. Before you connect again, check that macRDP says **Agent Ready**.
 
 **Your Mac is hot or slow after the second account signs out.** Open Activity Monitor and look for `audiomxd` or `launchd` using a lot of CPU. Restart your Mac to clear it. Restarting the audio service doesn't help.

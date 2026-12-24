@@ -1,8 +1,12 @@
 ---
-description: Run Fuzzy Macro on an alt in a second macOS account, inside a window, using macRDP on an Apple silicon Mac.
+description: Experimental. Run Fuzzy Macro on an alt in a second macOS account, inside a window, using macRDP on an Apple silicon Mac.
 ---
 
 # Set up a second macOS account
+
+{% hint style="warning" %}
+**This setup is experimental.** We've only tested it on one Mac, a MacBook Air with an M5 chip on macOS 27.3. Runs of several hours are untested, and one person reported a crash after a few hours. Don't leave it unattended until it has worked for you.
+{% endhint %}
 
 You can macro on an alt in a second macOS account while you use your Mac normally. [macRDP](https://github.com/LaganYT/macRDP) shows the second account's desktop in a window, and Fuzzy Macro runs inside it.
 
