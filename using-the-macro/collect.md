@@ -39,7 +39,7 @@ These are on the **Seasonal** sub-tab: Stockings, Feast, Gingerbread House, Samo
 
 ## Badges
 
-Turn on **Field Badges** or **Special Badges**. The macro gathers until the badge tier is done, then claims it. Badges run from **Config → Task Priorities**.
+Turn on **Field Badges** or **Special Badges**. The macro gathers until the badge tier is done, then claims it. Badges run in their order in the **Tasks** list on the **Home** tab.
 
 * **Gather Until**: **Time**, **Backpack** or **Badge Level**.
 * **Use AI Gathering** means you don't need a pattern for each field.
