@@ -52,7 +52,7 @@ See [Terminal Permissions](../setup/terminal-permissions.md) if you need to chec
 
 Double-click **Fuzzy Macro Shortcut** on your Desktop. If macOS won't open it, see [The macro won't open](../troubleshooting/macro-wont-open.md).
 
-## Windows (beta)
+## Windows
 
 ### Run the installer
 

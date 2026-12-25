@@ -10,7 +10,7 @@ You install the Fuzzy Macro Launcher first, then use it to install Fuzzy Macro. 
 
 ## Requirements
 
-macOS 13 or newer on Apple silicon, macOS 10.12 or newer on Intel, or Windows (beta).
+macOS 13 or newer on Apple silicon, macOS 10.12 or newer on Intel, or Windows 10 or newer.
 
 ## Install the launcher
 
