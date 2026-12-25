@@ -33,13 +33,9 @@ To set up the tasks themselves, see:
 
 ## Task order
 
-Your task order is under **Config → Task Priorities**. Drag tasks to change which one the macro tries first.
+The **Tasks** list on the **Home** tab shows your enabled tasks in your task order, the order the macro tries them in.
 
-### Change tasks from the Home tab (1.5.0)
-
-The Home tab lists your enabled tasks.
-
-* **Reorder:** drag a task, or select its grip and press the up or down arrow key. This changes your Task Priorities order.
+* **Reorder:** drag a task, or select its grip and press the up or down arrow key.
 * **Turn off:** hover over a task and press the **X**. It's the same switch as on the task's own tab.
 
 Some rows behave a little differently:
@@ -56,7 +52,7 @@ A task only runs when both of these are true:
 If a task you enabled never runs, check the mode first. For example, a planter or a quest will not run in Field, Bug Run, Boost, or Resources mode, and a gather field will not run in Bug Run or Resources mode. From 1.5.0, a [task rule](#task-rules) can also hold a task back.
 
 {% hint style="info" %}
-In Bug Run mode only the tasks that appear in your task order run. A mob that is enabled but missing from Task Priorities is skipped.
+In Bug Run mode only the tasks that appear in your task order run. A mob that is enabled but missing from your task order is skipped.
 {% endhint %}
 
 ## Task rules

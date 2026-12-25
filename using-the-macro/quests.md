@@ -16,7 +16,7 @@ Quests only run in **Normal** and **Quest** modes. See [Macro modes and task ord
 
 **Scheduling Mode**, under **Quests → Settings**, decides which quest field the macro gathers in next.
 
-* **Quest Giver Priority** (the default) works through your quest givers in order. It gathers for the first one, then moves on to the next. Change the order under **Config → Task Priorities**.
+* **Quest Giver Priority** (the default) works through your quest givers in order. It gathers for the first one, then moves on to the next. Change the order in the **Tasks** list on the **Home** tab.
 * **Optimize Quest Completion** goes to the field that helps the most quests at once, whichever quest giver asked for it. It also finishes what it can in the field it's already in before moving. Your order only breaks ties.
 
 For example, Polar Bear is first in your order and wants Rose, then Clover. Black Bear and Brown Bear both want Clover too. **Quest Giver Priority** starts in Rose. **Optimize Quest Completion** starts in Clover, because it counts for all three.
