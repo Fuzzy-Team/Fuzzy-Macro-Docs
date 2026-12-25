@@ -17,7 +17,7 @@ description: Who makes Fuzzy Macro, what it is built on, supported systems and h
 
 ## Notes
 
-* This Macro runs on macOS and Windows (Windows is in beta). Linux support is not planned, for Linux use [BeeTuxMacro](https://github.com/painvision/BeeTuxMacro).
+* This Macro runs on macOS and Windows. Linux support is not planned, for Linux use [BeeTuxMacro](https://github.com/painvision/BeeTuxMacro).
 * Fuzzy Macro is built on top of Existance Macro, meaning you can easily transition to Fuzzy Macro. The settings and config works the same, think of Fuzzy Macro as a continuation project of Existance Macro. See [how they compare](fuzzy-vs-existance.md) and [how to migrate](../getting-started/migrating-from-existance-macro.md).
 * The macro backend is written in Python while the frontend uses HTML/CSS/JS with eel as a communication layer.
 * Version system uses the format Major.Minor.Bugfix, with an optional letter at the end for test versions. (Ex: 1.1.0 is newer than 1.1.0a - 1.1.0a is a beta version in this case)
