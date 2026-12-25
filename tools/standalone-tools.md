@@ -6,7 +6,7 @@ description: Fuzzy Macro's standalone tools, including the auto clicker, what ea
 
 The **Tools** tab holds small tools that run on their own. Stop the main macro before you use one, and stop the tool before you start the macro. The macro stop keybind (F3 by default) stops them. Alarms are the exception and run with or without the macro.
 
-Keybinds for starting tools are under **Config → App Settings → Keybinds**: **Start Hotbar Buff Keybind**, **Start Auto Clicker Keybind**, **Start Auto Gifted Basic Bee Keybind**, and **Start Mutation Rolling Keybind** (1.5.0). Click a box and press the keys you want. Backspace or Delete clears it while recording.
+Keybinds for starting tools are under **Config → App Settings → Keybinds**: **Start Hotbar Buff Keybind**, **Start Auto Clicker Keybind**, and **Start Auto Gifted Basic Bee Keybind**. Click a box and press the keys you want. Backspace or Delete clears it while recording.
 
 ## Auto Clicker
 
@@ -49,4 +49,3 @@ These only calculate. They do not control the game, so you can use them any time
 
 * [Auto Gifted Basic Bee](auto-gifted-basic-bee.md)
 * [SSA Roller](ssa-roller.md)
-* Mutation Rolling (BETA, 1.5.0): uses Royal Jelly on a bee until it gets a mutation you ticked, or hits **Royal Jelly Roll Limit**. Press **Start**, then hover over the bee during the 3 second countdown. With nothing ticked, any mutation counts.
