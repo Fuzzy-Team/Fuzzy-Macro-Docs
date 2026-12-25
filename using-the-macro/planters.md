@@ -20,12 +20,33 @@ Running a blue hive? Start with one of the [recommended blue hive setups](blue-h
 * **Harvest When Full**: collect planters when they are fully grown. This overrides Harvest Every X Hours. From 1.5.0, manual planters use the same per-field grow times as auto mode, so they no longer harvest early.
 * **Collect Planter Loot**: collect the tokens a planter drops when harvested. Turn it off to harvest without sweeping up the loot.
 * **Planter check**: after looting, check your inventory to make sure the planter was collected.
+* **Hold Planter Timers** (1.5.0): stop the timers while the macro is paused, stopped or closed. Off by default. Real planters only stop growing while you are out of the game, so turn this on only if you leave Bee Swarm whenever the macro isn't running and don't use an Offline Voucher.
 * **Clear Planter Timers**: click **Reset** to clear the macro's tracking of your planters. Use it if the macro thinks a planter is still growing when it is not.
 * **Selected Planters**: set the hotbar slot for each planter. Slot 0 uses inventory search instead.
 
 ## Manual planters
 
 The macro places and collects up to 3 planters each cycle. Under **Planter Cycles**, pick a planter and field for each slot. Set a slot's field or planter to `none` to skip it.
+
+## Rules and schedule (1.5.0)
+
+In Manual and Auto mode, **Rules and Schedule** sets when each of the 3 planter slots is used and harvested. If you leave it alone, planters work as before.
+
+**Place and harvest** picks when a slot is used:
+
+* **Always**: the default.
+* **Protect nectar only**: waits until the field's nectar is under **Protect Nectar Below (%)**, which is 70 by default.
+* **Spare time only**: waits until no other task is ready.
+
+**Harvest schedule** picks when a slot is harvested:
+
+* **Harvest settings**: the default. Uses the harvest settings above.
+* **Every X hours**: turn off **Restart Timers on Harvest** if a late harvest should keep the original rhythm.
+* **At set times**: times of day, separated by commas. Use 24-hour (20:30) or AM/PM (8:30pm). The note under the box shows which times the macro read.
+
+A schedule sets the harvest time when the planter is placed, so changes apply from the next planter. Bonus Loot planters ignore schedules and always grow fully.
+
+**Nectar Forecast** shows each nectar now and after the coming harvests. It appears once the macro has read your nectars while running planters.
 
 ## Planters not being placed
 
@@ -56,6 +77,8 @@ Two options plant the planter and field pairs that drop extra items when their c
 * **Bonus Loot**: other loot such as Glue, Oil, Blue Extract and Neonberries. From 1.5.0 it also gets a daily Loaded Dice, from a Heat-Treated Planter in Mushroom and a Hydroponic Planter in Blue Flower.
 
 If an option is greyed out with a hint, enable a planter that gives that drop under **Planters Allowed & Restrictions**. The **Wax from Planters** chart on the tab shows which planters drop which wax.
+
+**Bonus Drop Ranking** (1.5.0): add the drops you want and put the most important first. Both options then plant only for the drops on the list. Leave it empty to plant for every drop they cover.
 
 ## Share your settings
 
