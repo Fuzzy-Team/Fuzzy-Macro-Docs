@@ -28,11 +28,21 @@ Older macOS installs can't use slash commands. Type `fuzz!` instead of `/`, as i
 
 Type `/help` in Discord for the command list that matches the current macro version. Common commands include:
 
-* Monitoring: `/status`, `/screenshot`, `/logs`, `/tasklist`, `/cooldowns`, `/plantertimers`, `/nectar`, `/battery`, `/performance`
+* Monitoring: `/status`, `/screenshot`, `/players`, `/logs`, `/tasklist`, `/cooldowns`, `/plantertimers`, `/nectar`, `/battery`, `/performance`
 * Control: `/start`, `/stop`, `/standby`, `/pause`, `/resume`, `/rejoin`, `/skipserver`, `/reset`, `/skip`, `/reroll`
 * Configuration: `/settings`, `/fields`, `/field`, `/swapfield`, `/quests`, `/quest`, `/collectibles`, `/collectible`, `/mobs`, `/mob`, `/hiveslot`, `/macromode`
 * Planters and items: `/planterreset`, `/collectplanter`, `/usehotbar`, `/finditem`
 * Reports and stream: `/hourlyreport`, `/session`, `/vicstats`, `/stream`, `/streamurl` (see [Stream setup](stream-setup.md))
+
+### See who is in your server
+
+`/players` (`fuzz!players` with prefix commands) sends a picture of the Roblox player list, so you can see who is in your server while you're away. It needs the Observation permission, and Roblox has to be open.
+
+The macro shows or hides the list with Tab, takes the picture and puts the list back. If it can't tell which picture shows the list, it sends both.
+
+* **While the macro is running:** the picture arrives between tasks or gather patterns, which can take a few minutes. If the macro is stopped or paused first, the bot tells you, and you can use the command again.
+* **While it is stopped or paused:** the picture arrives right away, and Roblox is brought to the front.
+* **With the virtual display on:** the command only works while the macro is running.
 
 `/macromode` can switch between normal, alt, quests, field, bug runs, boost, resources, and vic hop. See [Macro modes](../using-the-macro/macro-modes.md). `/standby` stops the macro, quits Roblox, and keeps the Mac awake, optionally for a set time such as `30m`.
 
