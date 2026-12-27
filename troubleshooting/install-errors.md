@@ -6,6 +6,10 @@ description: Fix missing Python modules, failed library installs, blocked script
 
 If you use the [Fuzzy Macro Launcher](../launcher/fuzzy-macro-launcher.md), try **Repair** in the instance's **...** menu first. The steps below are for the command-line installer.
 
+## Windows Defender flags the launcher as a trojan
+
+Defender may remove `Fuzzy Macro Launcher.exe` when you download or open it. We believe this is a false alarm. Leave it blocked, keep Defender on, and install with the [Windows install command](../getting-started/how-to-install.md#windows) instead. It doesn't use the launcher.
+
 ## No module named ...
 
 Update to the latest version, then double-click `install_dependencies.command` in the macro folder (`install_dependencies.bat` on Windows). For `No module named easyocr`, you need 1.5.0 or later.
