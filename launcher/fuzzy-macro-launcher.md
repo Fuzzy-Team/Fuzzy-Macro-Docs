@@ -8,7 +8,7 @@ The launcher installs, updates and runs Fuzzy Macro. Think of it as a Minecraft 
 
 These pages describe launcher 0.9.2.
 
-To get it, follow [How to Install](../getting-started/how-to-install.md#install-the-launcher) on macOS. On Windows, we recommend the [install command](../getting-started/how-to-install.md#windows) for new installs, because Windows Defender may flag the launcher. You can still [install the launcher on Windows](../getting-started/how-to-install.md#launcher-on-windows-optional).
+To get it, follow [How to Install](../getting-started/how-to-install.md).
 
 ## What's in the window
 

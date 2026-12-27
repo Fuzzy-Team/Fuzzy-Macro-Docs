@@ -14,7 +14,7 @@ Defender may remove `Fuzzy Macro Launcher.exe` when you download or open it. Mic
 2. Under **Virus & threat protection updates**, press **Protection updates**, then **Check for updates**.
 3. Download the launcher again from the [releases page](https://github.com/Fuzzy-Team/Fuzzy-Macro-Launcher/releases/latest) and install it.
 
-If Defender still flags it, leave it blocked and keep Defender on. Install with the [Windows install command](../getting-started/how-to-install.md#windows) instead, which doesn't use the launcher.
+If Defender still flags it, leave it blocked and keep Defender on. Install with the Windows command on the [command-line installer](../getting-started/command-line-installer.md) page instead, which doesn't use the launcher.
 
 ## No module named ...
 

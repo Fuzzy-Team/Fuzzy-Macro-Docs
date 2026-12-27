@@ -4,7 +4,7 @@ description: Reinstall Fuzzy Macro without losing your profiles, patterns or dat
 
 # Reinstall macro
 
-## Fuzzy Macro Launcher
+## Fuzzy Macro Launcher (recommended)
 
 If you use the [Fuzzy Macro Launcher](../launcher/fuzzy-macro-launcher.md), select your instance and open its **...** menu:
 
@@ -12,7 +12,7 @@ If you use the [Fuzzy Macro Launcher](../launcher/fuzzy-macro-launcher.md), sele
 * **Change Version** or **Go Back** to switch to another release or return to the version you had before
 * **Update from a Commit** to install a specific commit from GitHub (keeps your profiles and patterns)
 
-## Command-line installer
+## Command-line installer (alternative)
 
 ### macOS
 
