@@ -30,7 +30,7 @@ Fuzzy Macro goes in a folder called `Fuzzy Macro` in your Downloads folder. If s
 ### Launcher on Windows (optional)
 
 {% hint style="warning" %}
-Windows Defender may flag the launcher as a trojan and remove it. We believe this is a false alarm. If it happens, leave the launcher blocked and use the install command above.
+Windows Defender may flag the launcher as a trojan and remove it. Microsoft checked version 0.9.2 and confirmed it was a false alarm. If it happens, [update Defender and download the launcher again](../troubleshooting/install-errors.md#windows-defender-flags-the-launcher-as-a-trojan). If it's still flagged, leave it blocked and use the install command above.
 {% endhint %}
 
 You need the launcher for [Fuzzy Remote](../remote/fuzzy-remote.md), schedules and managing several copies of the macro in one place. To get it, download `Fuzzy-Macro-Launcher-<version>-Windows-Setup.exe` from the [launcher releases](https://github.com/Fuzzy-Team/Fuzzy-Macro-Launcher/releases) and run it. It installs for your user account. Then [set up Fuzzy Macro](#set-up-fuzzy-macro) in it.

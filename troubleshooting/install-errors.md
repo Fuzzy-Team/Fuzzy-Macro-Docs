@@ -8,7 +8,13 @@ If you use the [Fuzzy Macro Launcher](../launcher/fuzzy-macro-launcher.md), try 
 
 ## Windows Defender flags the launcher as a trojan
 
-Defender may remove `Fuzzy Macro Launcher.exe` when you download or open it. We believe this is a false alarm. Leave it blocked, keep Defender on, and install with the [Windows install command](../getting-started/how-to-install.md#windows) instead. It doesn't use the launcher.
+Defender may remove `Fuzzy Macro Launcher.exe` when you download or open it. Microsoft checked version 0.9.2 and confirmed it was a false alarm, but Defender needs an update to stop flagging it.
+
+1. Open **Windows Security > Virus & threat protection**.
+2. Under **Virus & threat protection updates**, press **Protection updates**, then **Check for updates**.
+3. Download the launcher again from the [releases page](https://github.com/Fuzzy-Team/Fuzzy-Macro-Launcher/releases/latest) and install it.
+
+If Defender still flags it, leave it blocked and keep Defender on. Install with the [Windows install command](../getting-started/how-to-install.md#windows) instead, which doesn't use the launcher.
 
 ## No module named ...
 
