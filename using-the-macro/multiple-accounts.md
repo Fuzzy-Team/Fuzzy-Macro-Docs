@@ -28,6 +28,14 @@ On the main account, go to **Boost → Alt Sync**.
 
 When the main collects a booster, the alts move to that field, then return after **Boost Duration** (900 seconds). **Follow Buff Bar Boosts** also follows boosts you got another way, though not Spider or Pineapple. **Send To Field** moves an alt right away.
 
+### Request materials during a boost (1.5.1)
+
+1. On the main account, record **Request Alt Materials** under **Config → App Settings → Keybinds**. It starts unassigned.
+2. On each alt, go to **Boost → Alt Sync → Material Webhook ID**. Enter only the digits immediately after `/webhooks/` in the webhook URL the main uses for that alt. For a field alt, use the Field Alt Webhook ID. Leaving this blank disables requests.
+3. On each alt, open **Boost → Hotbar** and set **Use When** to **Main: Materials** for the slots you want it to use.
+
+Press the keybind on the main to give running alts 30 seconds to use those slots. Each alt follows its own timers and buff conditions. For example, one alt can use Jelly Beans while another uses Gumdrops every two seconds. A request won’t start a stopped alt or reset a cooldown.
+
 ## Account roles (1.5.0)
 
 On **Boost → Account Role**, set **Solo**, **Main** or **Field Alt 1** to **3**. Field alts gather their own field and join the main's boosted field for 15 minutes after each message. The main needs a **Field Alt Webhook**.
