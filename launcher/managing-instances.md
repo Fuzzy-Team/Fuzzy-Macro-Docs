@@ -63,7 +63,7 @@ The log under each instance can be searched or cut down to **Errors only**. You 
 
 Fuzzy Macro normally opens in Google Chrome or another browser on your computer. To give it a window of its own, turn on **Settings > Open Fuzzy Macro in a launcher window**, then launch your instance again. It's off by default.
 
-You need a launcher newer than 0.8.1. On a Mac, you also need macOS 13 or later.
+You need launcher 0.9.0 or newer. On a Mac, you also need macOS 13 or later.
 
 The first launch downloads Chromium, which takes up about 250 MB on a Mac. Later launches reuse it. If the download fails, Fuzzy Macro opens in your usual browser and the instance's log says why.
 
