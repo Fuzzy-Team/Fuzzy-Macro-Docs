@@ -35,7 +35,7 @@ Plants Magic Beans in a **Field** and collects the drops with AI token targeting
 
 ## Beesmas
 
-These are on the **Seasonal** sub-tab: Stockings, Feast, Gingerbread House, Samovar, Snow Machine, Lid art, Candles, Honey Wreath and Gummy Beacon. The macro checks online whether Beesmas is on. **Force Beesmas On** under **Config → App Settings** overrides it.
+These are on the **Seasonal** sub-tab: Stockings, Feast, Gingerbread House, Samovar, Snow Machine, Lid art, Candles, Honey Wreath and Gummy Beacon. Each release of the macro knows whether Beesmas is on. If Beesmas starts before you update, turn on **Force Beesmas On** under **Config → App Settings**.
 
 ## Badges
 
