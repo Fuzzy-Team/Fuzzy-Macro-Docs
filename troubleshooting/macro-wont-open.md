@@ -32,6 +32,8 @@ Go to System Settings -> Privacy and Security -> scroll all the way down -> clic
 
 The first start can take a while. Keep Terminal open. The window opens in Google Chrome, another Chromium browser, or your default browser. If nothing appears, go to `http://localhost:8000`. If something else is using that port, the macro takes the next free one, so try `8001`.
 
+If you turned on the [launcher window](../launcher/managing-instances.md#launcher-window), Fuzzy Macro opens there instead. The first launch takes longer because it downloads Chromium.
+
 ## F1 does nothing
 
 * Press **Fn + F1** if your top row controls brightness and volume.
