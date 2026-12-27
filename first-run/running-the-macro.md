@@ -12,9 +12,9 @@ description: Start Fuzzy Macro on macOS or Windows, and what to check first.
 * With **Always Rejoin** on (the default), the macro rejoins and claims a hive for you. With it off, claim a hive first and set **Hive Slot** (1.5.0)
 * Pick a macro mode on the Home tab (Normal, Alt, Field, Quest, Bug Run, Boost, Resources or Vic Hop). See [Macro modes and task order](../using-the-macro/macro-modes.md)
 
-## Fuzzy Macro Launcher
+## Fuzzy Macro Launcher (recommended)
 
-If you installed with the launcher, open the [Fuzzy Macro Launcher](../launcher/fuzzy-macro-launcher.md), select your instance, and press **Launch**.
+Open the [Fuzzy Macro Launcher](../launcher/fuzzy-macro-launcher.md), select your instance, and press **Launch**.
 
 If you installed with the command-line installer instead of the launcher, follow the steps for your operating system below.
 

@@ -1,49 +1,27 @@
 ---
-description: Install Fuzzy Macro with one command on Windows, or with the Fuzzy Macro Launcher on macOS.
+description: Install the Fuzzy Macro Launcher on macOS or Windows, then use it to set up Fuzzy Macro.
 ---
 
 # How to Install
 
 Coming from Existance Macro on macOS? Follow [Migrating from Existance Macro](migrating-from-existance-macro.md) instead.
 
-* **Windows:** use the [install command](#windows).
-* **macOS:** use the [Fuzzy Macro Launcher](#install-the-launcher). If you'd rather use a terminal, see the [command-line installer](command-line-installer.md#macos).
+You install the Fuzzy Macro Launcher first, then use it to install Fuzzy Macro. If you'd rather use a terminal, see the [command-line installer](command-line-installer.md).
 
 ## Requirements
 
 macOS 13 or newer on Apple silicon, macOS 10.12 or newer on Intel, or Windows 10 or newer.
 
-## Windows
-
-1. Right-click the Start button and open **Terminal (Admin)** or **Windows PowerShell (Admin)**.
-2. Paste this command and press Enter:
-
-```ps1
-& ([ScriptBlock]::Create((irm "https://raw.githubusercontent.com/Fuzzy-Team/macro-auto-install/refs/heads/main/windows/install.ps1"))) stable
-```
-
-3. A second window opens to install Python and the libraries. Wait for it to finish.
-4. Double-click **Fuzzy Macro** on your Desktop and allow the administrator prompt. The macro needs it to control your keyboard and mouse.
-
-Fuzzy Macro goes in a folder called `Fuzzy Macro` in your Downloads folder. If something fails, see [Install and Python errors](../troubleshooting/install-errors.md). When it opens, go to [Next steps](#next-steps).
-
-### Launcher on Windows (optional)
-
-{% hint style="warning" %}
-Windows Defender may flag the launcher as a trojan and remove it. Microsoft checked version 0.9.2 and confirmed it was a false alarm. If it happens, [update Defender and download the launcher again](../troubleshooting/install-errors.md#windows-defender-flags-the-launcher-as-a-trojan). If it's still flagged, leave it blocked and use the install command above.
-{% endhint %}
-
-You need the launcher for [Fuzzy Remote](../remote/fuzzy-remote.md), schedules and managing several copies of the macro in one place. To get it, download `Fuzzy-Macro-Launcher-<version>-Windows-Setup.exe` from the [launcher releases](https://github.com/Fuzzy-Team/Fuzzy-Macro-Launcher/releases) and run it. It installs for your user account. Then [set up Fuzzy Macro](#set-up-fuzzy-macro) in it.
-
-If SmartScreen says it doesn't recognize the app, press **More info**, then **Run anyway**. That is a different message from a Defender trojan alert.
-
 ## Install the launcher
 
-These steps are for macOS.
-
 1. Open the [Fuzzy Macro Launcher releases](https://github.com/Fuzzy-Team/Fuzzy-Macro-Launcher/releases).
-2. Download `Fuzzy-Macro-Launcher-<version>-macOS.dmg`, open it and drag Fuzzy Macro Launcher onto Applications.
-3. Open Fuzzy Macro Launcher.
+2. **macOS:** download `Fuzzy-Macro-Launcher-<version>-macOS.dmg`, open it and drag Fuzzy Macro Launcher onto Applications.
+3. **Windows:** download `Fuzzy-Macro-Launcher-<version>-Windows-Setup.exe` and run it. It installs for your user account. If SmartScreen warns you, press **More info**, then **Run anyway**.
+4. Open Fuzzy Macro Launcher.
+
+{% hint style="info" %}
+Windows Defender may flag the launcher as a trojan and remove it. Microsoft checked version 0.9.2 and confirmed it was a false alarm. If it happens, [update Defender and download the launcher again](../troubleshooting/install-errors.md#windows-defender-flags-the-launcher-as-a-trojan). This is a different message from the SmartScreen warning.
+{% endhint %}
 
 You don't need the `.zip` files on that page. The launcher uses them to update itself.
 
@@ -90,8 +68,6 @@ Fuzzy Macro 1.4.0 and older can't press keys or click on macOS 27.3 and later. U
 {% endhint %}
 
 ## Set up Fuzzy Macro
-
-These steps are for the launcher. If you used the Windows install command, skip to [Next steps](#next-steps).
 
 The launcher keeps each copy of Fuzzy Macro as an instance. It looks for copies already on your computer and lists them under **Instances**. If yours is there, select it and press **Launch**. Otherwise, make a new one.
 
