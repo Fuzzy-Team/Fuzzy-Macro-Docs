@@ -15,6 +15,7 @@ On **Boost → Hotbar**, pick a slot from 1 to 7 and set **Use When** and **Use 
 | In Field | While gathering in the field you choose. 1.5.0 |
 | Boost Start | Once, when a booster or Auto Field Boost starts while you gather in that field |
 | Main: Gummyball, Main: Field Boost | On an alt, when the main account has that buff |
+| Main: Materials | On an alt, for 30 seconds after a request from the main account |
 
 Four more settings need 1.5.0:
 

@@ -21,10 +21,15 @@ Left-clicks over and over.
 Presses hotbar slots on a timer while you play. For each slot from 1 to 7:
 
 * **Enabled** lets the tool press that slot.
+* **Item preset** shows the item you picked. Click **Apply** to set its usual timer and one press per use. You can edit both afterward. Picking a different item leaves your settings alone until you click **Apply**.
+* **Start Delay** sets how many seconds to wait after starting the tool.
+* **Presses per Use** sets how many times to press the key, from 1 to 10. **Between Presses** sets the gap from 50 to 5000 milliseconds. The defaults are two presses 400 milliseconds apart.
 * **Use Every** sets how often, in seconds or minutes.
 * **Only When Buffs Are Active** (1.5.0) waits until every buff you pick is on the buff bar. Roblox has to be in front.
 
-Click **Start**, or press the start keybind (F4 by default).
+Click **Start** or press F4. Each enabled slot shows its countdown or whether it’s waiting for buffs. The count tracks key presses this session. Roblox may ignore a press while an item is on cooldown.
+
+The tool holds presses while another app is in front. If you open chat with `/`, press Enter or Escape in Roblox to resume. Pause manually with F2 before clicking into chat. F2 freezes the timers, while switching apps or opening chat lets them count down. You can change these keybinds in **Config**.
 
 ## Alarms (1.5.0)
 
