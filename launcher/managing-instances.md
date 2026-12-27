@@ -51,12 +51,25 @@ The log under each instance can be searched or cut down to **Errors only**. You 
 | Show status in the menu bar (notification area on Windows) | Shows whether the macro is running, and launches it without opening the window |
 | Open at startup | Opens the launcher when you log in, so schedules still run after a restart |
 | Stay open in the background | Keeps Remote and schedules running when you close the window. Reopen it from the menu bar, or the tray on Windows. |
+| Open Fuzzy Macro in a launcher window | Opens Fuzzy Macro in its own window instead of your browser. See [Launcher window](#launcher-window). |
 | Restart the macro if it crashes | Starts it again 10 seconds after it stops with an error, up to 3 times an hour |
 | Notifications | Tells you when the macro stops with an error and when updates are out |
 | Setup | Reopens permissions and the search for copies of Fuzzy Macro |
 | Launcher folder, Python environment | Opens those folders |
 
 ![Launcher settings](../.gitbook/assets/launcher/settings.png)
+
+## Launcher window
+
+Fuzzy Macro normally opens in Google Chrome or another browser on your computer. To give it a window of its own, turn on **Settings > Open Fuzzy Macro in a launcher window**, then launch your instance again. It's off by default.
+
+You need launcher 0.9.0 or newer. On a Mac, you also need macOS 13 or later.
+
+The first launch downloads Chromium, which takes up about 250 MB on a Mac. Later launches reuse it. If the download fails, Fuzzy Macro opens in your usual browser and the instance's log says why.
+
+**macOS:** while the Fuzzy Macro window is open, it has the only Dock icon and the launcher moves to the menu bar. To get back to the launcher, click its status in the menu bar and choose **Show Launcher**. It returns to the Dock when you close the Fuzzy Macro window. The mini window doesn't use the launcher window on a Mac.
+
+**Windows:** the mini window uses the launcher window too. Restart the launcher after you change this setting so both share one taskbar button. If you pinned the launcher to the taskbar, it may show as a second button next to the pin.
 
 ## Remote Access
 
