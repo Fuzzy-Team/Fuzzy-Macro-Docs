@@ -34,6 +34,10 @@ Type `/help` in Discord for the command list that matches the current macro vers
 * Planters and items: `/planterreset`, `/collectplanter`, `/usehotbar`, `/finditem`
 * Reports and stream: `/hourlyreport`, `/session`, `/vicstats`, `/stream`, `/streamurl` (see [Stream setup](stream-setup.md))
 
+`/macromode` can switch between normal, alt, quests, field, bug runs, boost, resources, and vic hop. See [Macro modes](../using-the-macro/macro-modes.md). `/standby` stops the macro, quits Roblox, and keeps the Mac awake, optionally for a set time such as `30m`.
+
+More commands: `/privateserver`, `/shiftlock`, `/swapprofile`, `/amulet`, `/ssa`, `/close`, `/enablegoo`, `/disablegoo`, `/goostatus`, `/mute` and `/unmute` (macOS), and `/interactivereport` (1.5.0, needs cloudflared).
+
 ### See who is in your server
 
 `/players` (`fuzz!players` with prefix commands) sends a picture of the Roblox player list, so you can see who is in your server while you're away. It needs the Observation permission, and Roblox has to be open.
@@ -43,7 +47,3 @@ The macro shows or hides the list with Tab, takes the picture and puts the list 
 * **While the macro is running:** the picture arrives between tasks or gather patterns, which can take a few minutes. If the macro is stopped or paused first, the bot tells you, and you can use the command again.
 * **While it is stopped or paused:** the picture arrives right away, and Roblox is brought to the front.
 * **With the virtual display on:** the command only works while the macro is running.
-
-`/macromode` can switch between normal, alt, quests, field, bug runs, boost, resources, and vic hop. See [Macro modes](../using-the-macro/macro-modes.md). `/standby` stops the macro, quits Roblox, and keeps the Mac awake, optionally for a set time such as `30m`.
-
-More commands: `/privateserver`, `/shiftlock`, `/swapprofile`, `/amulet`, `/ssa`, `/close`, `/enablegoo`, `/disablegoo`, `/goostatus`, `/mute` and `/unmute` (macOS), and `/interactivereport` (1.5.0, needs cloudflared).
