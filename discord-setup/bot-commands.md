@@ -40,9 +40,9 @@ More commands: `/privateserver`, `/shiftlock`, `/swapprofile`, `/amulet`, `/ssa`
 
 ### See who is in your server
 
-`/players` (`fuzz!players` with prefix commands) sends a picture of the Roblox player list, so you can see who is in your server while you're away. It needs the Observation permission, and Roblox has to be open.
+`/players` (`fuzz!players` with prefix commands) sends a picture of the People page in Roblox's menu, so you can see who is in your server while you're away. It needs the Observation permission, and Roblox has to be open.
 
-The macro shows or hides the list with Tab, takes the picture and puts the list back. If it can't tell which picture shows the list, it sends both.
+The macro opens the menu with Esc, takes the picture and closes the menu again. If the menu is already open on another page, it sends no picture.
 
 * **While the macro is running:** the picture arrives between tasks or gather patterns, which can take a few minutes. If the macro is stopped or paused first, the bot tells you, and you can use the command again.
 * **While it is stopped or paused:** the picture arrives right away, and Roblox is brought to the front.
