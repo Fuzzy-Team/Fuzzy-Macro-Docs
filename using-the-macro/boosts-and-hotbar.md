@@ -19,7 +19,7 @@ On **Boost → Hotbar**, pick a slot from 1 to 7 and set **Use When** and **Use 
 
 Four more settings need 1.5.0:
 
-* **Item** is what's in the slot. Picking one fills in **Use Every** with its usual interval. **Sprinkler Builder** and **Other** don't fill it in.
+* **Item** is what's in the slot. Picking one fills in **Use Every** with its usual interval. **Sprinkler Builder** and **Other** don't fill it in. From 1.5.1, whenever the macro needs that item, such as a Whirligig to get home, it presses the slot instead of searching the inventory. That works with **Use When** on **Never** too.
 * **Timers by Activity** gives the slot a different **Use Every** for **Gathering**, **Converting**, **Travelling**, **Returning to Hive**, **Full Bag** and **Fighting Mondo**. A blank box keeps the normal **Use Every**. **Use When** still decides whether the slot can be used.
 * **From Inventory** is for an item that isn't on your hotbar. See below.
 * **Only When Buffs Are Active** waits until every buff you pick is on the buff bar. You can pick **Scorching Star**, **Gummy Star** and **Pop Star**. Roblox has to be in front.
@@ -54,7 +54,7 @@ On **Boost → Buffs**, turn on **Blue Booster**, **Red Booster** or **Mountain 
 
 **AFB** keeps a field boosted with dice and Glitter. Turn off other tasks while you use it.
 
-* **Field**, **Field Dice** and **Dice Slot**. Slot 0 searches the inventory.
+* **Field**, **Field Dice** and **Dice Slot**. Slot 0 searches the inventory. From 1.5.1 it first uses the hotbar slot you set that item in.
 * **Dice Attempts** is the most rolls it makes.
 * **Re-Buff** is the minutes between rebuffs. Don't set it to 0.
 * **Enable Time Limit** stops AFB after the hours in **Time Limit Length**.
