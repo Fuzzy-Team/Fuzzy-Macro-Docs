@@ -26,6 +26,16 @@ Four more settings need 1.5.0:
 
 **Travelling** is the trip to a field for a gather or tap visit. **Full Bag** is a full backpack in the field or on the way back.
 
+### Daily Limit (1.5.1)
+
+Set **Daily Limit** on a slot to save a limited item. It is the most times the slot is used in a day, and **0** means no limit.
+
+* Each key press is one use. A timed press presses twice, so it counts as two. With one use left, it presses once.
+* Uses by timers, quests, boosts, `/usehotbar` and the Hotbar Buff tool all count. Sprinklers don't.
+* Uses are only counted while a limit is set.
+* The count resets at midnight on your computer.
+* At the limit, the macro leaves the slot alone. A planter set to that slot is placed from the inventory instead.
+
 ### Use an item from your inventory (1.5.0)
 
 Choose the **Item**, then turn on **From Inventory**. The option is hidden when **Item** is **None**, **Other** or **Sprinkler Builder**.

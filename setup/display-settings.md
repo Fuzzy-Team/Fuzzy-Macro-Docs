@@ -31,6 +31,10 @@ Your screen resolution should be one of the following options for optimal perfor
 1280x800
 ```
 
+## Display scale (Windows)
+
+Set **Windows Settings → System → Display → Scale** to **100%**, then restart Roblox. From 1.5.1 the macro warns about any other scale when you press **Start**.
+
 ## 1080p virtual display (macOS 13 or later)
 
 If your screen is not one of the resolutions above, turn on **Config → App Settings → Display → Use 1080p virtual display**. From 1.5.0 it is called **Use virtual display**, with a **Virtual Display Resolution** choice of 1920x1080, 1600x900 or 1366x768. The macro runs Roblox at that size so detection stays consistent on Retina screens. The change applies the next time you start the macro.
