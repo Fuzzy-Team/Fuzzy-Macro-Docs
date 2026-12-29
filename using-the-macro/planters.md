@@ -84,6 +84,8 @@ If an option is greyed out with a hint, enable a planter that gives that drop on
 
 **Drop Cooldowns** (1.5.1): if you already collected some of these drops yourself, press **Set** and enter how many days are left on each one. The macro waits that long before it plants for it. Enter 0 if a drop is ready.
 
+**Drop Cooldowns** (1.5.1): if you already collected some of these drops yourself, press **Set** and enter how many days are left on each one. The macro waits that long before it plants for it. Enter 0 if a drop is ready.
+
 ## Share your settings
 
 **Export**, under the list of pages, copies your planter setup to the clipboard. **Import** opens a box where you paste it to load it.
