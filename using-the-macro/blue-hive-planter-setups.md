@@ -12,13 +12,13 @@ On the **Planters** tab, set **Planter mode** to **Manual**, then use these sett
 
 | Setting | Value |
 | --- | --- |
-| Harvest Every X Hours | 2 |
+| Harvest Every | 2 |
 | Harvest When Full | Off |
-| Planter check | Off |
+| Planter Check | Off |
 
 ![Manual planter settings](../.gitbook/assets/planters/blue-manual-settings.png)
 
-Under **Planter Cycles**, fill in all four cycles:
+Under **Cycles**, fill in the first four cycles:
 
 | Cycle | Hydroponic | Pesticide | Petal |
 | --- | --- | --- | --- |
@@ -33,24 +33,22 @@ Leave **Gather in Planter Field** and **Glitter** off.
 If you don't have the Hydroponic planter, use Blue Clay in its place. If you don't have the Petal planter, use Tacky.
 {% endhint %}
 
-![Cycles 1 and 2](../.gitbook/assets/planters/blue-manual-cycles-1-2.png)
-
-![Cycles 3 and 4](../.gitbook/assets/planters/blue-manual-cycles-3-4.png)
+![The four cycles](../.gitbook/assets/planters/blue-manual-cycles.png)
 
 ## Auto setup
 
-Set **Planter mode** to **Auto** and pick **Blue** under **Presets**. Then check that your settings match the ones below.
+Set **Planter mode** to **Auto** and pick **Blue** under **Presets** on the **Nectars** page. It sets the nectars and fields shown below. The preset changed in 1.5.1, so if it reads **Blue, edited**, click **Reset to Blue**. Then set the rest to match.
 
 | Setting | Value |
 | --- | --- |
-| Harvest Every X Hours | 2 |
+| Harvest Every | 2 |
 | Harvest When Full | Off |
-| Planter check | Off |
+| Planter Check | Off |
 | Auto Harvest | On |
 | Max Planters | 3 |
 | Gather in Planter Fields | Off |
 
-Auto Harvest overrides Harvest Every X Hours.
+Auto Harvest overrides **Harvest Every**, so set that before you turn Auto Harvest on. From 1.5.1 it is hidden while Auto Harvest is on.
 
 ![Auto planter settings](../.gitbook/assets/planters/blue-auto-settings.png)
 
@@ -58,27 +56,25 @@ Auto Harvest overrides Harvest Every X Hours.
 
 | Priority | Nectar | Minimum % |
 | --- | --- | --- |
-| 1 | Comforting | 80 |
-| 2 | Motivating | 90 |
-| 3 | Satisfying | 60 |
-| 4 | Refreshing | 30 |
-| 5 | Invigorating | 10 |
+| 1 | Motivating | 80 |
+| 2 | Comforting | 80 |
+| 3 | Satisfying | 80 |
+| 4 | Refreshing | 80 |
+| 5 | Invigorating | 40 |
 
 ![Nectar priority](../.gitbook/assets/planters/blue-auto-nectar-priority.png)
 
 ### Planters
 
-Under **Planters Allowed & Restrictions**, turn on Plastic, Candy, Red Clay, Blue Clay, Tacky and Pesticide. If you have more planters, turn those on too.
+On the **Planters** page, turn on Plastic, Candy, Red Clay, Blue Clay, Tacky and Pesticide. If you have more planters, turn those on too.
 
 ![Allowed planters](../.gitbook/assets/planters/blue-auto-planters.png)
 
 ### Fields
 
-Under **Allowed Fields**, set the fields like this:
+The preset sets the fields on the **Fields** page like this:
 
-* **On**: Sunflower, Dandelion, Mushroom, Blue Flower, Strawberry, Spider, Bamboo, Pineapple, Pumpkin, Pine Tree and Rose.
-* **Off**: Clover, Stump, Cactus, Mountain Top, Pepper and Coconut.
+* **On**: Sunflower, Dandelion, Mushroom, Blue Flower, Clover, Strawberry, Spider, Pineapple, Cactus, Pine Tree, Rose and Pepper.
+* **Off**: Bamboo, Stump, Pumpkin, Mountain Top and Coconut.
 
-![Allowed fields, Sunflower to Stump](../.gitbook/assets/planters/blue-auto-fields-1.png)
-
-![Allowed fields, Cactus to Coconut](../.gitbook/assets/planters/blue-auto-fields-2.png)
+![Allowed fields](../.gitbook/assets/planters/blue-auto-fields.png)

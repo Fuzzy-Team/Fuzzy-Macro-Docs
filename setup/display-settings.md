@@ -37,7 +37,7 @@ Set **Windows Settings → System → Display → Scale** to **100%**, then rest
 
 ## 1080p virtual display (macOS 13 or later)
 
-If your screen is not one of the resolutions above, turn on **Config → App Settings → Display → Use 1080p virtual display**. From 1.5.0 it is called **Use virtual display**, with a **Virtual Display Resolution** choice of 1920x1080, 1600x900 or 1366x768. The macro runs Roblox at that size so detection stays consistent on Retina screens. The change applies the next time you start the macro.
+If your screen is not one of the resolutions above, turn on **Config → Display & AI → Use Virtual Display** and pick a **Resolution** of 1920x1080, 1600x900 or 1366x768. Before 1.5.1 it is under **Config → App Settings → Display**, and before 1.5.0 it only does 1080p. The macro runs Roblox at that size so detection stays consistent on Retina screens. The change applies the next time you start the macro.
 
 ## Color settings (macOS)
 

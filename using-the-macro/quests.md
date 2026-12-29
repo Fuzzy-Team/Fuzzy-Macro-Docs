@@ -6,39 +6,45 @@ description: Set up quest givers, quest order, objective gather settings and whi
 
 ## Pick quest givers
 
-Turn them on under **Quests**: Polar, Brown, Black, Honey Bee, Bucko Bee, Riley Bee, Panda, Science, Mother Bear, Onett and Spirit Bear.
+Turn them on under **Quests → Quest Givers**: Polar, Brown, Black, Honey Bee, Bucko Bee, Riley Bee, Panda, Science, Mother Bear, Onett and Spirit Bear.
 
-Some need a hive size, read from **Bees** in Config: Panda 5, Science 10, Onett 30, Spirit 35.
+Some need a hive size, read from **Bees** under **Config → Hive & Travel**: Panda 5, Science 10, Onett 30, Spirit 35.
 
 Quests only run in **Normal** and **Quest** modes. See [Macro modes and task order](macro-modes.md).
 
 ## Scheduling
 
-**Scheduling Mode**, under **Quests → Settings**, decides which quest field the macro gathers in next.
+**Scheduling Mode**, under **Quests → Scheduling**, decides which quest field the macro gathers in next.
 
 * **Quest Giver Priority** (the default) works through your quest givers in order. It gathers for the first one, then moves on to the next. Change the order in the **Tasks** list on the **Home** tab.
-* **Optimize Quest Completion** goes to the field that helps the most quests at once, whichever quest giver asked for it. It also finishes what it can in the field it's already in before moving. Your order only breaks ties.
+* **Optimize Completion** goes to the field that helps the most quests at once, whichever quest giver asked for it. It also finishes what it can in the field it's already in before moving. Your order only breaks ties.
 
-For example, Polar Bear is first in your order and wants Rose, then Clover. Black Bear and Brown Bear both want Clover too. **Quest Giver Priority** starts in Rose. **Optimize Quest Completion** starts in Clover, because it counts for all three.
+For example, Polar Bear is first in your order and wants Rose, then Clover. Black Bear and Brown Bear both want Clover too. **Quest Giver Priority** starts in Rose. **Optimize Completion** starts in Clover, because it counts for all three.
 
-Pick **Quest Giver Priority** if you want one quest giver done first. Pick **Optimize Quest Completion** if you have several on and want fewer trips. With only one quest giver on, you won't notice much difference.
+Pick **Quest Giver Priority** if you want one quest giver done first. Pick **Optimize Completion** if you have several on and want fewer trips. With only one quest giver on, you won't notice much difference.
 
 Other settings here:
 
 * **Cooldown Field** is where to gather while you wait.
-* **Keep Quest Menu Open** ends a gather once the objective is done.
+* **Only Beesmas Quests** (1.5.1) leaves normal quests alone during Beesmas. Polar Bear's normal quests are still done.
+
+**Keep Quest Menu Open**, under **Quests → Live Progress**, ends a gather once the objective is done.
 
 ## Objective gather settings
 
-Pick an **Objective Type** and **Objective** to set its field, pattern and gather settings. A field named by the quest always wins.
+Under **Quests → Objectives**, click an objective to set its field, pattern and gather settings. A field named by the quest always wins.
 
 ## Items quests may use
 
-Jelly Beans, Magic Beans, Field Dice, Cloud Vials, Red and Blue Extracts, Wind Shrine Donations, Memory Match, Vicious Bees and Blender Crafts are under **Quest Items**. They're off until you turn them on, and you get a ping for anything left to you. Wind Shrine Donations can spend eggs, Royal Jelly and thousands of Treats.
+Jelly Beans, Magic Beans, Field Dice, Cloud Vials, Red and Blue Extracts, Wind Shrine Donations, Memory Match and Blender Crafts are under **Quest Items**. They're off until you turn them on, and you get a ping for anything left to you. Wind Shrine Donations can spend eggs, Royal Jelly and thousands of Treats.
+
+**Vicious Bees** is in the same section and is on by default (1.5.1). When a quest asks for vicious bee kills, the macro hunts at night in the fields you leave on under Stinger Hunt, even if Stinger Hunt itself is off. It works in Normal and Quest modes. See [Stinger Hunt](mobs-and-bosses.md#stinger-hunt).
+
+**Goo** and **Feed Bees** (1.5.1) are on by default. Turn them off to stop quests from using Gumdrops for goo, or treats and berries for feeding.
 
 ## Petal quests
 
-They use BloomsAI. See [AI Gathering](ai-gathering.md). **Ignore Petal Quests** skips them.
+They use BloomsAI. See [AI Gathering](ai-gathering.md). **Ignore Petal Quests**, on the **Petal Quests** page, skips them.
 
 ## When quests stall
 

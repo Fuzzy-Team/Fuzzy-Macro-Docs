@@ -4,7 +4,7 @@ description: Choose what Fuzzy Macro sends to Discord, what goes in reports, and
 
 # Reports and pings
 
-These are under **Config → Discord**.
+The settings below are on the **Setup & Messages**, **Reports** and **Pings & Sounds** pages of the **Config** tab. Before 1.5.1 they are under **Config → Discord**.
 
 ## What gets sent
 
@@ -13,7 +13,7 @@ These are under **Config → Discord**.
 | Delivery Mode | **Use Both**, **Use Webhook** or **Use Discord Bot** |
 | Send Screenshots | Attaches game screenshots |
 | Only Send Reports | Sends only hourly and session reports |
-| Enable Live Gather Report | Updates one message every 10 seconds while you gather |
+| Live Gather Report | Updates one message every 10 seconds while you gather |
 | Item Monitor | Sends a separate report of loot popups |
 
 ## Reports
@@ -35,4 +35,8 @@ Anyone with your report link can see these totals.
 
 ## Pings
 
-Enter your **Discord User ID**, then choose events: critical errors, disconnects, deaths, emergency balloon, reports, unusual sprouts, Windy Bee, Gummyball, Guiding Star and night detected. Night detected needs Stinger Hunt. Set **Emergency Balloon Time (m)** higher than your balloon convert timing.
+Enter your **Discord User ID**, then choose events: critical errors, disconnects, deaths, emergency balloon, reports, unusual sprouts, Windy Bee, Gummyball, Guiding Star and night detected. Night detected needs Stinger Hunt. Under **Emergency Balloon**, set **Ping After** higher than your balloon convert timing.
+
+## Sounds (1.5.1)
+
+**Config → Pings & Sounds → Buff Sounds** plays a sound on the computer running the macro when Gummyball reaches 8x or 9x. Play it once, or repeat it every 10 seconds until the buff is gone. You can also pick the sound and its volume. It's off by default and works without Discord.

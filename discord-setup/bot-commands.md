@@ -11,7 +11,7 @@ Set up the [Discord bot](discord-bot-setup.md) first.
 By default, a blank command-permission category lets anyone who can use the bot in the server run that category’s commands. For a private server with only you, that may be fine. For any shared server, restrict the categories.
 
 1. With Developer Mode still enabled, right-click your Discord user and choose **Copy User ID**.
-2. In **Config → Discord → Advanced → Bot Command Permissions**, paste your user ID into each category you want to protect. Separate multiple user IDs with commas.
+2. In **Config → Routes & Permissions → Bot Command Permissions**, paste your user ID into each category you want to protect. Separate multiple user IDs with commas.
 3. At minimum, restrict **Macro Control**, **Task Interrupts**, **Configuration**, **System Actions**, **Profile Access**, and **Streaming**.
 
 The permission categories are designed around risk: observation commands include `/status` and `/screenshot`; control and configuration categories can start, stop, rejoin, or change macro settings. Public Info (`/help`, `/ping`), Observation, and Reports are the low-risk categories.
@@ -28,12 +28,28 @@ Older macOS installs can't use slash commands. Type `fuzz!` instead of `/`, as i
 
 Type `/help` in Discord for the command list that matches the current macro version. Common commands include:
 
-* Monitoring: `/status`, `/screenshot`, `/logs`, `/tasklist`, `/cooldowns`, `/plantertimers`, `/nectar`, `/battery`, `/performance`
+* Monitoring: `/status`, `/screenshot`, `/players`, `/logs`, `/tasklist`, `/cooldowns`, `/plantertimers`, `/nectar`, `/battery`, `/performance`
 * Control: `/start`, `/stop`, `/standby`, `/pause`, `/resume`, `/rejoin`, `/skipserver`, `/reset`, `/skip`, `/reroll`
 * Configuration: `/settings`, `/fields`, `/field`, `/swapfield`, `/quests`, `/quest`, `/collectibles`, `/collectible`, `/mobs`, `/mob`, `/hiveslot`, `/macromode`
 * Planters and items: `/planterreset`, `/collectplanter`, `/usehotbar`, `/finditem`
-* Reports and stream: `/hourlyreport`, `/session`, `/vicstats`, `/stream`, `/streamurl` (see [Stream setup](stream-setup.md))
+* Reports and stream: `/hourlyreport`, `/session`, `/stream`, `/streamurl` (see [Stream setup](stream-setup.md))
 
-`/macromode` can switch between normal, alt, quests, field, bug runs, boost, resources, and vic hop. See [Macro modes](../using-the-macro/macro-modes.md). `/standby` stops the macro, quits Roblox, and keeps the Mac awake, optionally for a set time such as `30m`.
+`/macromode` can switch between normal, alt, quests, field, bug runs, boost, and resources. See [Macro modes](../using-the-macro/macro-modes.md). `/standby` stops the macro, quits Roblox, and keeps the Mac awake, optionally for a set time such as `30m`.
+
+`/movetask` (1.5.1) moves a task to another place in the task list. Pick the task and its new number, as shown in `/tasklist`.
+
+`/backupserver` (1.5.1) shows, sets or clears your three backup private servers. Only you see its replies. It's in the **Profile Access** permission category.
 
 More commands: `/privateserver`, `/shiftlock`, `/swapprofile`, `/amulet`, `/ssa`, `/close`, `/enablegoo`, `/disablegoo`, `/goostatus`, `/mute` and `/unmute` (macOS), and `/interactivereport` (1.5.0, needs cloudflared).
+
+From 1.5.1, the alerts that say the macro has stopped have two buttons if you use slash commands. **Start again** does the same as `/start`, and **Dismiss** removes the buttons. They also go away after an hour.
+
+### See who is in your server
+
+`/players` (`fuzz!players` with prefix commands) sends a picture of the People page in Roblox's menu, so you can see who is in your server while you're away. It needs the Observation permission, and Roblox has to be open.
+
+The macro opens the menu with Esc, takes the picture and closes the menu again. If the menu is already open on another page, it sends no picture.
+
+* **While the macro is running:** the picture arrives between tasks or gather patterns, which can take a few minutes. If the macro is stopped or paused first, the bot tells you, and you can use the command again.
+* **While it is stopped or paused:** the picture arrives right away, and Roblox is brought to the front.
+* **With the virtual display on:** the command only works while the macro is running.

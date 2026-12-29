@@ -12,13 +12,13 @@ Wealth Clock, Honey, Blueberry, Strawberry, Coconut, (Free) Royal Jelly, (Free) 
 
 * **Buy Ant Pass** spends tickets.
 * **Collect Storm Tokens** gathers the storm's Honey Tokens in Clover with AI Gathering.
-* **Use Gumdrop Slot** uses your gumdrop hotbar slot for the glue dispenser instead of searching the inventory.
+* **Use Gumdrops From Hotbar** uses your gumdrop hotbar slot for the glue dispenser instead of searching the inventory.
 * Coconut Crab can spawn at the Coconut Dispenser. Only turn it on if that's safe for you.
 
 ## Activities
 
 * **Sticker Printer**: pick the **Egg** to donate, from Basic to Mythic.
-* **Memory Match**: normal, Mega, Extreme and Winter. From 1.5.0, **High-Priority Rewards** are claimed first and **Disabled Rewards** are never claimed.
+* **Memory Match**: normal, Mega, Extreme and Winter. From 1.5.0, **High-Priority Rewards** are claimed first and **Disabled Rewards** are never claimed. From 1.5.1, press **Choose** to set them.
 * **Wind Shrine**: choose the **Offering** and **Quantity**.
 * **Ant Challenge**: keeps the ant amulet.
 
@@ -35,7 +35,7 @@ Plants Magic Beans in a **Field** and collects the drops with AI token targeting
 
 ## Beesmas
 
-These are on the **Seasonal** sub-tab: Stockings, Feast, Gingerbread House, Samovar, Snow Machine, Lid art, Candles, Honey Wreath and Gummy Beacon. Each release of the macro knows whether Beesmas is on. If Beesmas starts before you update, turn on **Force Beesmas On** under **Config → App Settings**.
+These are on the **Seasonal** page: Stockings, Feast, Gingerbread House, Samovar, Snow Machine, Lid Art, Candles, Honey Wreath and Gummy Beacon. Each release of the macro knows whether Beesmas is on. If Beesmas starts before you update, turn on **Force Beesmas On** under **Config → Task Rules & Beesmas** (before 1.5.1, **Config → App Settings**).
 
 ## Badges
 

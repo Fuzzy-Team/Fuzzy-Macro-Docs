@@ -22,7 +22,7 @@ Related tokens, such as the bear morphs, share one row. Hover over its icon to s
 
 ## Sprout tokens (1.5.0)
 
-Sprouts have their own list under **Collect → Sprouts**, with the same hive colors and three buttons:
+Sprouts have their own list under **Collect → Sprouts**, with the same hive colors. Press **Customize Tokens** to open it. It has three buttons:
 
 * **Loot Only**: the field's own drop, then other loot.
 * **Loot Then Abilities**: the same, then Token Link and ability tokens.
@@ -32,17 +32,17 @@ A list you've already saved doesn't change until you press one of these.
 
 ## Models
 
-Under **Config → Bee Swarm → AI Models**:
+Under **Config → Display & AI → AI Models**:
 
 * **BloomsAI Model**: Standard is the most accurate. Light and Mini are faster.
-* **Use Sprinkler Model For Field Drift Compensation** finds your sprinkler with AI instead of by color.
+* **Find Sprinklers With AI** finds your sprinkler with AI instead of by color.
 
-If a model is missing, use **Download Missing Models** in the same sub-tab.
+If a model is missing, open **Model Downloads** on the same page and press **Download Missing Models**.
 
-**Config → App Settings → Show AI detections over Roblox** (1.5.0) draws what the model sees.
+**Config → Display & AI → Show AI Detections Over Roblox** (1.5.0) draws what the model sees.
 
 ## Patterns tied to a field
 
-Some patterns only work in certain fields, such as the pine, bamboo, pepper, rose and strawberry patterns made for them. [Gather patterns](gather-patterns.md) lists them. From 1.5.0, bambe also works on Spider, and **Config → App Settings → Show Disabled Patterns in Pattern Selector** lets you run any pattern in any field. It's off by default, and a pattern may drift off a field it wasn't made for.
+Some patterns only work in certain fields, such as the pine, bamboo, pepper, rose and strawberry patterns made for them. [Gather patterns](gather-patterns.md) lists them. From 1.5.0, bambe also works on Spider, and **Config → Appearance → Show Disabled Patterns** lets you run any pattern in any field. It's off by default, and a pattern may drift off a field it wasn't made for.
 
 Spider and Coconut use the lines pattern by default from 1.5.0. Fields you've already saved keep their settings.

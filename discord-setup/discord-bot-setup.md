@@ -81,7 +81,7 @@ Treat the token like your Discord password.
 
 ## Connect it to Fuzzy Macro
 
-1. Open Fuzzy Macro and go to **Config → Discord**.
+1. Open Fuzzy Macro and go to **Config → Setup & Messages**.
 2. Set **Delivery Mode** to **Use Discord Bot**.
 3. Paste the token into **Discord Bot Token**.
 4. Paste the channel ID into **Channel ID**.
@@ -95,7 +95,7 @@ Next: [restrict who can control the macro and learn the commands](bot-commands.m
 
 ## Optional notification routing
 
-The **Notification Routes** section (under **Config → Discord → Advanced**) can send categories such as Macro, Reports, Gathering, Combat, Activities, Badges, and System to different places. In bot mode, enter a Discord **channel ID** in any route you want to override; leave it empty to use the default Channel ID.
+The **Notification Routes** section (under **Config → Routes & Permissions**) can send categories such as Macro, Reports, Gathering, Combat, Activities, Badges, and System to different places. In bot mode, enter a Discord **channel ID** in any route you want to override; leave it empty to use the default Channel ID.
 
 Use this only if you want separate channels. Most people should leave every route blank.
 

@@ -6,22 +6,22 @@ description: Fuzzy Macro's standalone tools, including the auto clicker, what ea
 
 The **Tools** tab holds small tools that run on their own. Stop the main macro before you use one, and stop the tool before you start the macro. The macro stop keybind (F3 by default) stops them. Alarms are the exception and run with or without the macro.
 
-Keybinds for starting tools are under **Config → App Settings → Keybinds**: **Start Hotbar Buff Keybind**, **Start Auto Clicker Keybind**, and **Start Auto Gifted Basic Bee Keybind**. Click a box and press the keys you want. Backspace or Delete clears it while recording.
+Keybinds for starting tools are under **Config → Keybinds & Mini Window**: **Start Hotbar Buff**, **Start Auto Clicker** and **Start Gifted Basic Bee**. Click a box and press the keys you want. Backspace or Delete clears it while recording.
 
 ## Auto Clicker
 
 Left-clicks over and over.
 
-* **Click Interval (ms)**: time between clicks. Lower is faster.
-* **Start Delay (seconds)**: wait before clicking begins. Default is 3.
-* Use **Start Auto Clicker** and **Stop Auto Clicker**, or the keybinds.
+* **Click Interval**: milliseconds between clicks. Lower is faster.
+* **Start Delay**: seconds to wait before clicking begins. Default is 3.
+* Use **Start** and **Stop**, or the keybinds.
 
 ## Hotbar Buff
 
 Presses hotbar slots on a timer while you play. For each slot from 1 to 7:
 
-* **Enabled** lets the tool press that slot.
-* **Item preset** (1.5.1) shows the item you picked. Click **Apply** to set its usual timer and one press per use. You can edit both afterward. Picking a different item leaves your settings alone until you click **Apply**.
+* **Use Slot** lets the tool press that slot.
+* **Item Preset** (1.5.1) shows the item you picked. Click **Apply** to set its usual timer and one press per use. You can edit both afterward. Picking a different item leaves your settings alone until you click **Apply**.
 * **Start Delay** sets how many seconds to wait after starting the tool.
 * **Presses per Use** (1.5.1) sets how many times to press the key, from 1 to 10. **Between Presses** sets the gap from 50 to 5000 milliseconds. The defaults are two presses 400 milliseconds apart.
 * **Use Every** sets how often, in seconds or minutes.
@@ -29,7 +29,7 @@ Presses hotbar slots on a timer while you play. For each slot from 1 to 7:
 
 Click **Start** or press F4. In 1.5.1, each enabled slot shows its countdown or whether it’s waiting for buffs. The count tracks key presses this session. Roblox may ignore a press while an item is on cooldown.
 
-In 1.5.1, the tool holds presses while another app is in front. It stops when the macro starts. If you open chat with `/`, press Enter or Escape in Roblox to resume. Pause manually with F2 before clicking into chat. F2 freezes the timers, while switching apps or opening chat lets them count down. You can change these keybinds in **Config**.
+In 1.5.1, the tool holds presses while another app is in front. It stops when the macro starts. If you open chat with `/`, press Enter or Escape in Roblox to resume. Pause manually with F2 before clicking into chat. F2 freezes the timers, while switching apps or opening chat lets them count down. You can change these keybinds under **Config → Keybinds & Mini Window**.
 
 ## Alarms (1.5.0)
 
@@ -39,16 +39,16 @@ Countdown timers that play a sound or say their name when they finish. Press **+
 
 Moves Roblox to another public Bee Swarm server. Sign in to Roblox and stop the macro first. It doesn't claim a hive.
 
-* **Hop to emptiest** and **Hop to fullest** join one server. Full servers are skipped, and so are ones you couldn't join in the last 30 minutes or visited in the last 10.
-* **Find a night server** keeps joining servers until one is night. It ignores the two options below.
-* **Keep hopping** waits 15 seconds in each server, then moves on until you press **Stop** or reach the **Hop limit** (10 by default, up to 100).
-* **Stop at night** stays in the first night server it reaches.
+* **Hop to Emptiest** and **Hop to Fullest** join one server. Full servers are skipped, and so are ones you couldn't join in the last 30 minutes or visited in the last 10.
+* **Find a Night Server** keeps joining servers until one is night. It ignores the two options below.
+* **Keep Hopping** waits 15 seconds in each server, then moves on until you press **Stop** or reach the **Hop Limit** (10 by default, up to 100).
+* **Stop at Night** stays in the first night server it reaches.
 
-**Public servers** lists player counts and ping. Sort it emptiest or fullest first, and press **Refresh** or **Load more**. Roblox only allows a few list requests a minute, so you may have to wait before it loads again.
+**Public Servers** lists player counts and ping. Sort it emptiest or fullest first, and press **Refresh** or **Load More**. Roblox only allows a few list requests a minute, so you may have to wait before it loads again.
 
 ## Bond Calculator and Ticket Price Calculator
 
-These only calculate. They do not control the game, so you can use them any time.
+These are **Bonds** and **Ticket Prices** in the list. They only calculate. They do not control the game, so you can use them any time.
 
 ## Rolling tools
 

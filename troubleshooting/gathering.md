@@ -24,11 +24,11 @@ This was reported on 1.3.5 and can end in an idle kick. Update to 1.4.0 or later
 
 ## Gathers reset in the middle
 
-**Inactive Honey Reset (Beta)** is on by default. It resets when the macro sees no honey gain for 30 seconds, even while gathering with a full backpack. Turn it off under **Config → Rejoin & Recovery** if it resets gathers you want to keep. From 1.5.0 you can change **Inactive Honey Timeout (secs)**.
+**Inactive Honey Reset (Beta)** is on by default. It resets when the macro sees no honey gain for 30 seconds, even while gathering with a full backpack. Turn it off under **Config → Rejoin & Failsafes** if it resets gathers you want to keep. From 1.5.0 you can change how long it waits, with **Timeout** under that setting.
 
 ## The backpack doesn't empty
 
-Raise **Max Convert Time (Mins)**. **Timeout Behavior** decides what happens when that time runs out. See [Gathering and converting settings](../using-the-macro/gathering-and-converting.md).
+Raise **Max Convert Time**. **When Time Runs Out** decides what happens when that time runs out. See [Gathering and converting settings](../using-the-macro/gathering-and-converting.md).
 
 ## A gather pattern fails
 
