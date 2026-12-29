@@ -27,7 +27,7 @@ description: Every gather field, sprinkler and converting setting in Fuzzy Macro
 
 ## Sprinklers
 
-Set **Sprinkler Type** and **Sprinkler Slot** under **Hotbar Items**. From 1.5.0, **Spread Out Sprinklers** places Silver, Golden and Diamond sprinklers across the field. **Sprinkler Spacing (studs)** sets the gap, and 0 uses the whole field.
+Set **Sprinkler Type** and **Sprinkler Slot** under **Hotbar Items**. From 1.5.0, **Spread Out Sprinklers** places Silver, Golden and Diamond sprinklers across the field. **Sprinkler Spacing (studs)** sets the gap, and 0 uses the whole field. From 1.5.1, both are set for each field, under **Start location** in its gather settings. Older versions have them under **Hotbar Items**, for every field at once.
 
 ## Converting
 
