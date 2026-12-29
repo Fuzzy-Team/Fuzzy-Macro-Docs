@@ -12,6 +12,14 @@ Some need a hive size, read from **Bees** under **Config → Hive & Travel**: Pa
 
 Quests only run in **Normal** and **Quest** modes. See [Macro modes and task order](macro-modes.md).
 
+### Beesmas quests
+
+**Do Beesmas Quests** (1.5.2), at the top of **Quest Givers**, is on by default. During Beesmas, the macro also does the Beesmas quests of the quest givers you turn on. Turn it off to do those yourself.
+
+**Only Beesmas Quests**, under it, leaves normal quests alone during Beesmas. Polar Bear's normal quests are still done.
+
+While **Do Beesmas Quests** is off, the macro answers No when a bear asks to take items during Beesmas, even with **Give Items to Bears** on. It can't tell which quest is asking.
+
 ## Scheduling
 
 **Scheduling Mode**, under **Quests → Scheduling**, decides which quest field the macro gathers in next.
@@ -23,10 +31,7 @@ For example, Polar Bear is first in your order and wants Rose, then Clover. Blac
 
 Pick **Quest Giver Priority** if you want one quest giver done first. Pick **Optimize Completion** if you have several on and want fewer trips. With only one quest giver on, you won't notice much difference.
 
-Other settings here:
-
-* **Cooldown Field** is where to gather while you wait.
-* **Only Beesmas Quests** (1.5.1) leaves normal quests alone during Beesmas. Polar Bear's normal quests are still done.
+**Cooldown Field**, in the same section, is where to gather while you wait.
 
 **Keep Quest Menu Open**, under **Quests → Live Progress**, ends a gather once the objective is done.
 
