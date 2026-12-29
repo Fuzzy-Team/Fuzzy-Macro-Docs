@@ -27,6 +27,7 @@ Other settings here:
 
 * **Cooldown Field** is where to gather while you wait.
 * **Keep Quest Menu Open** ends a gather once the objective is done.
+* **Only Beesmas Quests** (1.5.1) leaves normal quests alone during Beesmas. Polar Bear's normal quests are still done.
 
 ## Objective gather settings
 
@@ -35,6 +36,8 @@ Pick an **Objective Type** and **Objective** to set its field, pattern and gathe
 ## Items quests may use
 
 Jelly Beans, Magic Beans, Field Dice, Cloud Vials, Red and Blue Extracts, Wind Shrine Donations, Memory Match, Vicious Bees and Blender Crafts are under **Quest Items**. They're off until you turn them on, and you get a ping for anything left to you. Wind Shrine Donations can spend eggs, Royal Jelly and thousands of Treats.
+
+**Goo** and **Feed Bees** (1.5.1) are on by default. Turn them off to stop quests from using Gumdrops for goo, or treats and berries for feeding.
 
 ## Petal quests
 

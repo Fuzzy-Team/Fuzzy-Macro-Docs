@@ -42,3 +42,4 @@ These are under **Config → Bee Swarm**.
 | Max Convert Time (Mins) | How long converting may take, 5 by default |
 | Timeout Behavior | Move on, or rejoin, when that time runs out |
 | Disable Tool at Hive | Stops clicking while you convert |
+| Exact Balloon Honey | Shows balloon honey in Discord as the full number, like 41,554,000,000 instead of 41.554B. 1.5.1 |
