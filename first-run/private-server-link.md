@@ -14,9 +14,9 @@ Open Bee Swarm Simulator -> Servers -> click the three dots on your server -> Co
 {% step %}
 ### Open up macro
 
-Go to Config -> Rejoin & Recovery -> Joining and paste the link into Private Server Link.
+Go to Config → Rejoin & Failsafes → Joining and paste the link into Private Server Link.
 
-![Private Server Link under Config, Rejoin & Recovery, Joining](../.gitbook/assets/first-run/private-server-link.png)
+![Private Server Link under Config, Rejoin & Failsafes, Joining](../.gitbook/assets/first-run/private-server-link.png)
 {% endstep %}
 {% endstepper %}
 

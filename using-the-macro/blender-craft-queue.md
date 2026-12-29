@@ -4,9 +4,9 @@ description: Choose what Fuzzy Macro's blender crafts, how many, and how many ti
 
 # Blender craft queue
 
-The blender is set up on the **Collect** tab, in the **Blender** section.
+The blender is set up on the **Collect** tab, on the **Blender** page.
 
-1. Tick **Enable Task**.
+1. Turn on **Enable Task**.
 2. In **Craft Queue**, set up each slot:
    * **Item**: what to craft.
    * **Amount**: how many to craft each time. Tick **Max** to craft the largest amount you can.

@@ -6,12 +6,12 @@ description: Update Fuzzy Macro, switch to beta releases, test a specific build 
 
 ## Update
 
-Go to **Config → App Settings → Updates**. **Update Channel** decides what you get:
+Go to **Config → Updates & Support** (before 1.5.1, **Config → App Settings → Updates**). **Update Channel** decides what you get:
 
 * **Stable Releases** (default) skips betas.
 * **Beta Releases** takes the newest release of either kind.
 
-Then run **Update Fuzzy Macro**. If you use the launcher, you can also use **Change Version** on your instance. See [Managing instances](../launcher/managing-instances.md).
+Then press **Check for Updates**, the circular arrow in the bar at the top. On 1.5.0 with the sidebar, the button is in the sidebar, and with Top Navigation it is **Update Fuzzy Macro** under **Updates**. If you use the launcher, you can also use **Change Version** on your instance. See [Managing instances](../launcher/managing-instances.md).
 
 An update keeps your settings, profiles, patterns and AI models. It also makes a `backup_macro.zip`. Later the macro asks whether to delete that backup. Delete it once the new version works.
 

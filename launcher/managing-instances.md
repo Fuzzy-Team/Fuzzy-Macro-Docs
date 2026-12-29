@@ -65,7 +65,7 @@ Fuzzy Macro normally opens in Google Chrome or another browser on your computer.
 
 You need launcher 0.9.0 or newer. On a Mac, you also need macOS 13 or later.
 
-From launcher 0.9.2, the **Interactive Report** button on the Home tab opens the report in a launcher window too. The report stays open until you close it, even after you close Fuzzy Macro. The guide buttons still open in your browser.
+From launcher 0.9.2, the **Open** button on the **Interactive Report** card on the Home tab opens the report in a launcher window too. The report stays open until you close it, even after you close Fuzzy Macro. The guide buttons still open in your browser.
 
 The first launch downloads Chromium, which takes up about 250 MB on a Mac. Later launches reuse it. If the download fails, Fuzzy Macro opens in your usual browser and the instance's log says why.
 

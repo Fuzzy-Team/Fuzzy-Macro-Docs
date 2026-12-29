@@ -10,7 +10,7 @@ These guides are by members of the Fuzzy Macro community, collected from the gui
 
 This walkthrough is written for Blue Hives in the mid and late game. To turn reports on, see [Reports and pings](../discord-setup/reports-and-pings.md).
 
-The pictures show the card layout, which needs 1.5.0. If your report looks different, turn on **Card Report Layout** under **Config → Discord**. The honey, buff and planter numbers in them are made up.
+The pictures show the card layout, which needs 1.5.0. If your report looks different, turn on **Card Report Layout** under **Config → Reports** (before 1.5.1, **Config → Discord**). The honey, buff and planter numbers in them are made up.
 
 ## The basics
 

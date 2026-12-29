@@ -12,7 +12,7 @@ These guides are by members of the Fuzzy Macro community, collected from the gui
 
 Level your bees together where you can, for example take all of them from 18 to 19. When that's too expensive, do a group at a time, such as all your buoyant bees or all your tadpoles. Level 20 costs run into quadrillions.
 
-To work out the treats and honey you need, open **Tools → Bond Calculator** in the macro. See [Standalone tools](../tools/standalone-tools.md).
+To work out the treats and honey you need, open **Tools → Bonds** in the macro. See [Standalone tools](../tools/standalone-tools.md).
 
 ## Sticker stack
 

@@ -12,13 +12,13 @@ On the **Planters** tab, set **Planter mode** to **Manual**, then use these sett
 
 | Setting | Value |
 | --- | --- |
-| Harvest Every X Hours | 2 |
+| Harvest Every | 2 |
 | Harvest When Full | Off |
-| Planter check | Off |
+| Planter Check | Off |
 
 ![Manual planter settings](../.gitbook/assets/planters/blue-manual-settings.png)
 
-Under **Planter Cycles**, fill in all four cycles:
+Under **Cycles**, fill in the first four cycles:
 
 | Cycle | Hydroponic | Pesticide | Petal |
 | --- | --- | --- | --- |
@@ -39,18 +39,18 @@ If you don't have the Hydroponic planter, use Blue Clay in its place. If you don
 
 ## Auto setup
 
-Set **Planter mode** to **Auto** and pick **Blue** under **Presets**. Then check that your settings match the ones below.
+Set **Planter mode** to **Auto** and pick **Blue** under **Presets** on the **Nectars** page. Then check that your settings match the ones below.
 
 | Setting | Value |
 | --- | --- |
-| Harvest Every X Hours | 2 |
+| Harvest Every | 2 |
 | Harvest When Full | Off |
-| Planter check | Off |
+| Planter Check | Off |
 | Auto Harvest | On |
 | Max Planters | 3 |
 | Gather in Planter Fields | Off |
 
-Auto Harvest overrides Harvest Every X Hours.
+Auto Harvest overrides **Harvest Every**, so set that before you turn Auto Harvest on. From 1.5.1 it is hidden while Auto Harvest is on.
 
 ![Auto planter settings](../.gitbook/assets/planters/blue-auto-settings.png)
 
@@ -68,13 +68,13 @@ Auto Harvest overrides Harvest Every X Hours.
 
 ### Planters
 
-Under **Planters Allowed & Restrictions**, turn on Plastic, Candy, Red Clay, Blue Clay, Tacky and Pesticide. If you have more planters, turn those on too.
+On the **Planters** page, turn on Plastic, Candy, Red Clay, Blue Clay, Tacky and Pesticide. If you have more planters, turn those on too.
 
 ![Allowed planters](../.gitbook/assets/planters/blue-auto-planters.png)
 
 ### Fields
 
-Under **Allowed Fields**, set the fields like this:
+On the **Fields** page, set the fields like this:
 
 * **On**: Sunflower, Dandelion, Mushroom, Blue Flower, Strawberry, Spider, Bamboo, Pineapple, Pumpkin, Pine Tree and Rose.
 * **Off**: Clover, Stump, Cactus, Mountain Top, Pepper and Coconut.

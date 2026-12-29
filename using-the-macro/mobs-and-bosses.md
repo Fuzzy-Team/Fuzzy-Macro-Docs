@@ -8,9 +8,9 @@ These are on the **Kill** tab.
 
 ## Regular mobs
 
-Turn on Ladybugs, Rhino Beetles, Scorpions, Mantises, Spider or Werewolf. From 1.5.0 you can pick **Fields** for some bugs, and set **Collect Loot** and **Minimum Time Between Kills (Mins)**.
+Turn on Ladybugs, Rhino Beetles, Scorpions, Mantises, Spider or Werewolf. From 1.5.0 you can pick **Fields** for some bugs, and set **Collect Loot** and **Minimum Time Between Kills**.
 
-Enter your respawn bonuses under **Respawn Time Modifiers**: **Gifted Vicious Bee**, **Stick Bug Amulet** and **Icicles Beequip**.
+Enter your respawn bonuses on the **Respawn Time** page: **Gifted Vicious Bee**, **Stick Bug Amulet** and **Icicles Beequip**.
 
 ## Stinger Hunt
 
@@ -20,8 +20,8 @@ Hunts the Vicious Bee at night in the fields you leave on. **Target Sense Fight*
 
 * **Amulet**: **Keep**, **Replace**, **Stop**, or **Wait for command** from your Discord bot.
 * **Pattern**: **Click**, or **AI Gather**, which needs the [AI models](ai-gathering.md#models).
-* **Regain Balloons Every (Minutes)** and **Convert When Backpack Is Full**.
-* **Max Fight Time (Mins)**: 0 has no limit. 1.5.0.
+* **Regain Balloons Every** and **Convert When Backpack Is Full**.
+* **Max Fight Time**: 0 has no limit. 1.5.0.
 
 ## Other bosses
 
@@ -31,8 +31,8 @@ Hunts the Vicious Bee at night in the fields you leave on. **Target Sense Fight*
 
 The macro only goes shortly before the hour and in the first 10 minutes after it.
 
-* **Prep time (seconds)**: how early to walk there.
-* **Damage Mondo instead of waiting**: attack, then leave.
+* **Prep Time**: how early to walk there.
+* **Damage Mondo Instead of Waiting**: attack, then leave.
 * **Collect Loot From Mondo**: stay and loot.
 * **Hop Servers For More Mondos**: needs looting on.
-* **Mondo Buff Interrupts gathering**.
+* **Interrupt Gathering**: leave a gather to go to Mondo.

@@ -6,7 +6,7 @@ description: What Fuzzy Macro does when it disconnects or Roblox won't let it ba
 
 When the macro disconnects or has to rejoin, it works through your servers in order:
 
-1. Your private server link, with up to **Rejoin Attempts Per Private Server** tries (default 5).
+1. Your private server link, with up to **Rejoin Attempts** tries (default 5).
 2. Each backup server, with the same number of tries. Set up to three under **Fallback Private Servers** (click **Manage Servers**).
 3. A public server, if every private link fails.
 
@@ -22,17 +22,17 @@ The macro watches for Bee Swarm's loading screen to come and go, with the sprink
 
 ## Rejoin settings
 
-Under **Config → Rejoin & Recovery**:
+Under **Config → Rejoin & Failsafes** (before 1.5.1, **Config → Rejoin & Recovery**, with some longer setting names):
 
 * **Always Rejoin** is on by default and rejoins whenever the macro starts. Turn it off to keep the Roblox session you already have open. Then set **Hive Slot** to the hive you own.
-* **Private Server Link**, **Fallback Private Servers** and **Rejoin Attempts Per Private Server** decide which servers it tries. Raise the attempts if your connection can stay down for a while.
-* **Scheduled Rejoin Mode** rejoins every X hours, or daily at a time in local time or UTC.
-* **Stop Macro After X Hours** stops the macro. 0 turns it off.
+* **Private Server Link**, **Fallback Private Servers** and **Rejoin Attempts** decide which servers it tries. Raise the attempts if your connection can stay down for a while.
+* **Scheduled Rejoin** rejoins every X hours, or daily at a time in local time or UTC.
+* **Stop Macro After** stops the macro after that many hours. 0 turns it off.
 
-Under **Config → Bee Swarm → Hive**:
+Under **Config → Hive & Travel → Hive** (before 1.5.1, **Config → Bee Swarm → Hive**):
 
 * **Hive Slot** (1.5.0) is the hive you own. The macro uses it when Always Rejoin is off.
-* **Exclude Hive Slot On Private-Server Rejoin** skips the slots you pick, only on a private server.
+* **Hive Slots to Skip** skips the slots you pick, only on a private server.
 
 ## Join error codes
 

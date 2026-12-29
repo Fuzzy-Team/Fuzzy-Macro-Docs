@@ -50,29 +50,29 @@ For the Main options, see [Running several accounts](multiple-accounts.md). To p
 
 ## Field boosters
 
-On **Boost → Buffs**, turn on **Blue Booster**, **Red Booster** or **Mountain Booster**.
+On **Boost → Field Boosters**, turn on **Blue Booster**, **Red Booster** or **Mountain Booster**.
 
-* **Gather in boosted fields** goes to whatever gets boosted.
-* **Seperate boosts by X mins** spaces out the boosters.
+* **Gather in Boosted Fields** goes to whatever gets boosted.
+* **Separate Boosts By** spaces out the boosters.
 * **Glitter Extending** uses Glitter at 14:30 to extend a boost.
 
 ## Guiding Star taps
 
-**Stump Tap** and **Pine Tap** visit those fields. Their **Gather Multiplier** makes later gathers longer and fades over 15 minutes. **Pine Tap** needs **Gather in boosted fields** and **Glitter Extending**.
+On **Boost → Guiding Stars**, **Stump Tap** and **Pine Tap** visit those fields. Their **Gather Multiplier** makes later gathers longer and fades over 15 minutes. **Pine Tap** needs **Gather in Boosted Fields** and **Glitter Extending**.
 
 ## Automatic Field Boost
 
-**AFB** keeps a field boosted with dice and Glitter. Turn off other tasks while you use it.
+**Boost → Auto Field Boost** keeps a field boosted with dice and Glitter. Turn off other tasks while you use it.
 
-* **Field**, **Field Dice** and **Dice Slot**. Slot 0 searches the inventory. From 1.5.1 it first uses the hotbar slot you set that item in.
+* **Field**, **Field Dice** and **Dice Slot**. **Find it for me** searches the inventory. From 1.5.1 it first uses the hotbar slot you set that item in.
 * **Dice Attempts** is the most rolls it makes.
-* **Re-Buff** is the minutes between rebuffs. Don't set it to 0.
-* **Enable Time Limit** stops AFB after the hours in **Time Limit Length**.
-* **Reset Dice and Glitter timings** clears what the macro remembers.
+* **Re-Buff Every** is the minutes between rebuffs. Don't set it to 0.
+* **Time Limit** stops it after the number of **Hours** you set.
+* **Reset Dice and Glitter Timers** clears what the macro remembers.
 
 ## Sticker Stack
 
-Choose **Sticker**, **Ticket** or **Sticker/Ticket** as the **Item**. **Sticker Stack Interrupts gathering** activates it as soon as it's ready. [Hive and routine tips](../guides/hive-tips.md#sticker-stack) explains how the stack works.
+Choose **Sticker**, **Ticket** or **Sticker/Ticket** as the **Item**. **Interrupt Gathering** activates it as soon as it's ready. [Hive and routine tips](../guides/hive-tips.md#sticker-stack) explains how the stack works.
 
 ### Keep stickers out of the stack (1.5.0)
 

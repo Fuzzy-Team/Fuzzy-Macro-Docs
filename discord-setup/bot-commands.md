@@ -11,7 +11,7 @@ Set up the [Discord bot](discord-bot-setup.md) first.
 By default, a blank command-permission category lets anyone who can use the bot in the server run that category’s commands. For a private server with only you, that may be fine. For any shared server, restrict the categories.
 
 1. With Developer Mode still enabled, right-click your Discord user and choose **Copy User ID**.
-2. In **Config → Discord → Advanced → Bot Command Permissions**, paste your user ID into each category you want to protect. Separate multiple user IDs with commas.
+2. In **Config → Routes & Permissions → Bot Command Permissions**, paste your user ID into each category you want to protect. Separate multiple user IDs with commas.
 3. At minimum, restrict **Macro Control**, **Task Interrupts**, **Configuration**, **System Actions**, **Profile Access**, and **Streaming**.
 
 The permission categories are designed around risk: observation commands include `/status` and `/screenshot`; control and configuration categories can start, stop, rejoin, or change macro settings. Public Info (`/help`, `/ping`), Observation, and Reports are the low-risk categories.

@@ -21,8 +21,8 @@ This isn't a way to macro two accounts at once. Fuzzy Macro closes Roblox before
 
 On the main account, go to **Boost → Alt Sync**.
 
-1. Turn on **Enable Alt Sync** and up to three alts.
-2. For each, paste a **Remote-Control Webhook**: a webhook in a channel that alt's bot can see.
+1. Turn on the switch at the top of the page, then up to three alts.
+2. For each, paste a remote-control webhook into its box: a webhook in a channel that alt's bot can see.
 3. Choose the **Default Alt Field**.
 4. Put each alt in **Alt** mode.
 
@@ -30,7 +30,7 @@ When the main collects a booster, the alts move to that field, then return after
 
 ### Request materials during a boost (1.5.1)
 
-1. On the main account, record **Request Alt Materials** under **Config → App Settings → Keybinds**. It starts unassigned.
+1. On the main account, record **Request Alt Materials** under **Config → Keybinds & Mini Window**. It starts unassigned.
 2. On each alt, go to **Boost → Alt Sync → Material Webhook ID**. Enter only the digits immediately after `/webhooks/` in the webhook URL the main uses for that alt. For a field alt, use the Field Alt Webhook ID. Leaving this blank disables requests.
 3. On each alt, open **Boost → Hotbar** and set **Use When** to **Main: Materials** for the slots you want it to use.
 
@@ -42,4 +42,4 @@ On **Boost → Account Role**, set **Solo**, **Main** or **Field Alt 1** to **3*
 
 ## Pattern Sync (1.5.0)
 
-Alts sent to the same field start their patterns together. On the main and every alt, turn on **Pattern Run Sync** and use the same **Pattern Sync Webhook**. **Sync Timeout** is how long the main waits for late alts.
+Alts sent to the same field start their patterns together. On the main and every alt, open **Boost → Pattern Sync**, turn it on and use the same **Webhook**. **Sync Timeout** is how long the main waits for late alts.

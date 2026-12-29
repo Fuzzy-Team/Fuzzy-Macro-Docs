@@ -6,7 +6,7 @@ description: What each Fuzzy Macro mode runs, the order tasks run in, and why an
 
 ## Changing the mode
 
-Use the **Macro Mode** dropdown on the Home tab. You can also use the `/macromode` command in Discord (see [Bot commands and permissions](../discord-setup/bot-commands.md)). The mode is saved in your profile.
+Use the **Macro Mode** dropdown in the bar at the top. Before 1.5.1 it is on the Home tab. You can also use the `/macromode` command in Discord (see [Bot commands and permissions](../discord-setup/bot-commands.md)). The mode is saved in your profile.
 
 ## What each mode runs
 
@@ -35,12 +35,11 @@ To set up the tasks themselves, see:
 The **Tasks** list on the **Home** tab shows your enabled tasks in your task order, the order the macro tries them in.
 
 * **Reorder:** drag a task, or select its grip and press the up or down arrow key.
-* **Turn off:** hover over a task and press the **X**. It's the same switch as on the task's own tab.
+* **Turn off:** press the **X** on a task. It's the same switch as on the task's own tab.
 
 Some rows behave a little differently:
 
-* Gather entries for the same field share one place in the order, so they move together.
-* In **Field** mode each field is one row, and its **X** turns off every gather entry for that field.
+* If you gather in the same field twice, each one has its own row, place in the order and **X**.
 * The **X** on Planters sets **Planter mode** to **Off**. To turn planters back on, choose **Manual** or **Auto** on the Planters tab.
 
 A task only runs when both of these are true:
@@ -56,11 +55,11 @@ In Bug Run mode only the tasks that appear in your task order run. A mob that is
 
 ## Task rules
 
-From 1.5.0, **Config → Task Rules** limits when a task runs and how often. A task without rules follows your task order as usual.
+From 1.5.0, **Config → Task Rules & Beesmas** limits when a task runs and how often. A task without rules follows your task order as usual.
 
 1. Pick a task under **Choose a task to add rules to**.
 2. Fill in the rules you want. Leave the rest blank.
-3. Press **Save rules**. **Edit** and **Remove** change it later.
+3. Press **Save Rules**. **Edit** and **Remove** change it later.
 
 | Rule | What it does |
 | --- | --- |
@@ -91,7 +90,7 @@ A task set to **Run right before the next gather** never runs if nothing gathers
 
 ### Share rules with a group
 
-Under **Groups**, type a name, press **Add group** and set its rules. Then edit each task and choose the group under **Group**.
+Under **Groups**, type a name, press **Add Group** and set its rules. Then edit each task and choose the group under **Group**.
 
 * A task's own rule wins over its group's. A blank rule uses the group's value.
 * Enter 0 to lift the group's wait or run limit for one task.

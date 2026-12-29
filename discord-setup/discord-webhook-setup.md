@@ -46,7 +46,7 @@ Select **New Webhook**, give it a recognizable name, confirm its channel, and sa
 
 ## Connect it to Fuzzy Macro
 
-1. Open Fuzzy Macro and go to **Config → Discord**.
+1. Open Fuzzy Macro and go to **Config → Setup & Messages**.
 2. Set **Delivery Mode** to **Use Webhook**.
 3. Paste the URL into **Webhook URL**.
 4. Start the macro and wait for a notification, or trigger an event such as starting the macro to test it.
@@ -57,7 +57,7 @@ Webhook mode uses the Webhook URL as the default destination. The macro can atta
 
 ## Optional notification routing
 
-In **Notification Routes** (under **Config → Discord → Advanced**), paste a webhook URL into any category you want to send elsewhere. Categories left blank fall back to the default Webhook URL.
+In **Notification Routes** (under **Config → Routes & Permissions**), paste a webhook URL into any category you want to send elsewhere. Categories left blank fall back to the default Webhook URL.
 
 Route values must be a full `https://` webhook URL in webhook mode. Do not paste a channel ID unless you are using the Discord bot.
 
@@ -65,4 +65,4 @@ Route values must be a full `https://` webhook URL in webhook mode. Do not paste
 
 * **No messages arrive:** Verify Delivery Mode is **Use Webhook**, the URL begins with `https://`, and the webhook has not been deleted or regenerated.
 * **A route does not work:** Check that its value is a complete webhook URL, not a channel ID or a copied message link.
-* **Screenshots are missing:** Enable **Send Screenshots** in Config → Discord and ensure Discord allows file attachments in the destination channel.
+* **Screenshots are missing:** Enable **Send Screenshots** in Config → Setup & Messages and ensure Discord allows file attachments in the destination channel.

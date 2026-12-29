@@ -4,13 +4,13 @@ description: Set up a gather field in Fuzzy Macro, choose how it gets there and 
 
 # Your first gather
 
-Gathering is set up on the **Gather** tab. Each field has its own page; use **Add Field** to add more.
+Gathering is set up on the **Gather** tab. Each field has its own card in the list on the left; use **Add Field** to add more.
 
 {% stepper %}
 {% step %}
 ### Pick the field and turn it on
 
-Choose the field in **Field**, then tick **Enable Task**. A field that is not enabled never runs.
+Choose the field in **Field**, then turn on **Enable Task**. A field that is not enabled never runs.
 {% endstep %}
 
 {% step %}
@@ -22,13 +22,13 @@ Under **Pattern**, choose a **Shape**, then adjust **Size** and **Width**. Size 
 {% step %}
 ### Set when to stop
 
-Under **Gather Until**, set **Mins** and **Backpack%**. Backpack% 95 is recommended instead of 100. **Infinite Gathering** ignores both limits and keeps gathering until something interrupts it.
+Under **Gather Until**, set **Time Limit** and **Backpack Limit**. A Backpack Limit of 95 is recommended instead of 100. **Infinite Gathering** ignores both limits and keeps gathering until something interrupts it.
 {% endstep %}
 
 {% step %}
 ### Choose how to return to the hive
 
-**Return To Hive** can be Reset, Walk, Rejoin, or Whirligig. If you choose Walk, **Use Whirlwig Fallback** (spelled this way in the app) tries a whirligig when walking cannot find the hive, before it resets.
+**Return To Hive** can be Reset, Walk, Rejoin, or Whirligig. If you choose Walk, **Use Whirligig Fallback** tries a whirligig when walking cannot find the hive, before it resets.
 {% endstep %}
 
 {% step %}
@@ -42,14 +42,14 @@ Check the sprinkler type and slot on the [Important settings](important-settings
 
 ## Getting to the field
 
-By default the macro uses the cannon to reach a field. Two options under **Config → Bee Swarm** change how it travels:
+By default the macro uses the cannon to reach a field. Two options under **Config → Hive & Travel** change how it travels:
 
 * **Walk to Fields** walks from the hive to each field instead of using the cannon. It is slower, but it does not depend on finding the cannon. Mushroom always walks.
 * **Faster Walk Home** uses shorter walks back to the hive from Clover, Coconut, Dandelion, Mountain Top, Mushroom, Pepper, Pine Tree (by glider), Rose, Spider, Strawberry, Stump and Sunflower. It was tested on Hive 3 only, so turn it off if the macro gets lost walking home from another hive.
 
 ## Optional extras
 
-* **Use Goo** uses goo while gathering in this field. **Goo Interval (seconds)** sets how often (minimum 3).
+* **Use Goo** uses goo while gathering in this field. **Goo Interval** sets the seconds between uses (minimum 3).
 * **Use Shift Lock** switches shift lock on while gathering.
 * **Field Drift Compensation** moves the player back to the sprinkler (or the Supreme Saturator) between gather patterns.
 * **Sprinkler Offset X / Y** moves where the sprinkler is placed. Leave these at 0 unless lag makes the sprinkler land off center.
