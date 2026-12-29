@@ -37,7 +37,7 @@ If you don't have the Hydroponic planter, use Blue Clay in its place. If you don
 
 ## Auto setup
 
-Set **Planter mode** to **Auto** and pick **Blue** under **Presets** on the **Nectars** page. Then change your settings to match the ones below. From 1.5.1 the preset then reads **Blue, edited**, because these values differ from it.
+Set **Planter mode** to **Auto** and pick **Blue** under **Presets** on the **Nectars** page. It sets the nectars and fields shown below. The preset changed in 1.5.1, so if it reads **Blue, edited**, click **Reset to Blue**. Then set the rest to match.
 
 | Setting | Value |
 | --- | --- |
@@ -56,11 +56,11 @@ Auto Harvest overrides **Harvest Every**, so set that before you turn Auto Harve
 
 | Priority | Nectar | Minimum % |
 | --- | --- | --- |
-| 1 | Comforting | 80 |
-| 2 | Motivating | 90 |
-| 3 | Satisfying | 60 |
-| 4 | Refreshing | 30 |
-| 5 | Invigorating | 10 |
+| 1 | Motivating | 80 |
+| 2 | Comforting | 80 |
+| 3 | Satisfying | 80 |
+| 4 | Refreshing | 80 |
+| 5 | Invigorating | 40 |
 
 ![Nectar priority](../.gitbook/assets/planters/blue-auto-nectar-priority.png)
 
@@ -72,9 +72,9 @@ On the **Planters** page, turn on Plastic, Candy, Red Clay, Blue Clay, Tacky and
 
 ### Fields
 
-On the **Fields** page, set the fields like this:
+The preset sets the fields on the **Fields** page like this:
 
-* **On**: Sunflower, Dandelion, Mushroom, Blue Flower, Strawberry, Spider, Bamboo, Pineapple, Pumpkin, Pine Tree and Rose.
-* **Off**: Clover, Stump, Cactus, Mountain Top, Pepper and Coconut.
+* **On**: Sunflower, Dandelion, Mushroom, Blue Flower, Clover, Strawberry, Spider, Pineapple, Cactus, Pine Tree, Rose and Pepper.
+* **Off**: Bamboo, Stump, Pumpkin, Mountain Top and Coconut.
 
 ![Allowed fields](../.gitbook/assets/planters/blue-auto-fields.png)
