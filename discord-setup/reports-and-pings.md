@@ -36,3 +36,7 @@ Anyone with your report link can see these totals.
 ## Pings
 
 Enter your **Discord User ID**, then choose events: critical errors, disconnects, deaths, emergency balloon, reports, unusual sprouts, Windy Bee, Gummyball, Guiding Star and night detected. Night detected needs Stinger Hunt. Set **Emergency Balloon Time (m)** higher than your balloon convert timing.
+
+## Sounds (1.5.1)
+
+**Config → Bee Swarm → Buff Sounds** plays a sound on the computer running the macro when Gummyball reaches 8x or 9x. Play it once, or repeat it every 10 seconds until the buff is gone. You can also pick the sound and its volume. It's off by default and works without Discord.

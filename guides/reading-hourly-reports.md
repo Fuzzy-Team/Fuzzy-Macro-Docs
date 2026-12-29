@@ -36,6 +36,8 @@ Here is the whole report:
 
 ![Fixing overfilling and underfilling](../.gitbook/assets/guides/hourly-4.png)
 
+From 1.5.1, the interactive report tells you above the backpack graph when your bag usually fills too fast or too slowly. It needs at least 3 gathers to judge.
+
 ## Buff uptime
 
 ![Reading buff uptime charts](../.gitbook/assets/guides/hourly-5.png)
