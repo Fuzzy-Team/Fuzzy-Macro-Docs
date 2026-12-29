@@ -36,6 +36,8 @@ Pick an **Objective Type** and **Objective** to set its field, pattern and gathe
 
 Jelly Beans, Magic Beans, Field Dice, Cloud Vials, Red and Blue Extracts, Wind Shrine Donations, Memory Match and Blender Crafts are under **Quest Items**. They're off until you turn them on, and you get a ping for anything left to you. Wind Shrine Donations can spend eggs, Royal Jelly and thousands of Treats.
 
+**Vicious Bees** is in the same section and is on by default (1.5.1). When a quest asks for vicious bee kills, the macro hunts at night in the fields you leave on under Stinger Hunt, even if Stinger Hunt itself is off. It works in Normal and Quest modes. See [Stinger Hunt](mobs-and-bosses.md#stinger-hunt).
+
 ## Petal quests
 
 They use BloomsAI. See [AI Gathering](ai-gathering.md). **Ignore Petal Quests** skips them.
