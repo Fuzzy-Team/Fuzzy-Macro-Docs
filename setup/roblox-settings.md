@@ -7,7 +7,7 @@ description: The Roblox camera, movement and display settings to use when runnin
 Make sure your Roblox settings are set as follows:
 
 * Camera Mode: **Classic**
-* Camera Sensitivity: **1** when using Vic Hop or Stinger Hunt
+* Camera Sensitivity: **1** when using Stinger Hunt
 * Movement Mode: **Default (Keyboard)**
 * Fullscreen: **On**
 * Performance Stats: **Off**
@@ -17,7 +17,7 @@ Make sure your Roblox settings are set as follows:
 * Experience Language: **English**
 * Background Transparency: **0**
 
-Vic Hop and Stinger Hunt use mouse camera movements that require sensitivity 1. This also changes how fast the camera turns when you play manually. Fuzzy does not change this Roblox setting for you.
+Stinger Hunt uses mouse camera movements that require sensitivity 1. This also changes how fast the camera turns when you play manually. Fuzzy does not change this Roblox setting for you.
 
 ## Warnings when you press Start (1.5.1)
 
@@ -28,7 +28,7 @@ The macro reads Roblox's saved settings when you press **Start**, without changi
 * **Movement Mode** is Click to Move.
 * **Camera Inverted** is on.
 * **Shift Lock Switch** is off while the profile uses Shift Lock.
-* **Camera Sensitivity** doesn't suit Vic Hop or Stinger Hunt.
+* **Camera Sensitivity** doesn't suit Stinger Hunt.
 
 On Windows it also warns when the display scale isn't 100%. It only warns: the macro still starts. No warning doesn't guarantee that every setting is right, so check the list above.
 

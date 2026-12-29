@@ -10,7 +10,7 @@ description: Start Fuzzy Macro on macOS or Windows, and what to check first.
 * Make sure to disconnect any external monitors. They _may_ not work with the macro (only applies to laptops/MacBooks)
 * Make sure Roblox is on your main monitor (It is the one with the "1" when in display settings on Windows)
 * With **Always Rejoin** on (the default), the macro rejoins and claims a hive for you. With it off, claim a hive first and set **Hive Slot** (1.5.0)
-* Pick a macro mode on the Home tab (Normal, Alt, Field, Quest, Bug Run, Boost, Resources or Vic Hop). See [Macro modes and task order](../using-the-macro/macro-modes.md)
+* Pick a macro mode on the Home tab (Normal, Alt, Field, Quest, Bug Run, Boost or Resources). See [Macro modes and task order](../using-the-macro/macro-modes.md)
 
 ## Fuzzy Macro Launcher (recommended)
 

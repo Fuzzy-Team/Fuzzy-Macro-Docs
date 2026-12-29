@@ -32,8 +32,8 @@ Type `/help` in Discord for the command list that matches the current macro vers
 * Control: `/start`, `/stop`, `/standby`, `/pause`, `/resume`, `/rejoin`, `/skipserver`, `/reset`, `/skip`, `/reroll`
 * Configuration: `/settings`, `/fields`, `/field`, `/swapfield`, `/quests`, `/quest`, `/collectibles`, `/collectible`, `/mobs`, `/mob`, `/hiveslot`, `/macromode`
 * Planters and items: `/planterreset`, `/collectplanter`, `/usehotbar`, `/finditem`
-* Reports and stream: `/hourlyreport`, `/session`, `/vicstats`, `/stream`, `/streamurl` (see [Stream setup](stream-setup.md))
+* Reports and stream: `/hourlyreport`, `/session`, `/stream`, `/streamurl` (see [Stream setup](stream-setup.md))
 
-`/macromode` can switch between normal, alt, quests, field, bug runs, boost, resources, and vic hop. See [Macro modes](../using-the-macro/macro-modes.md). `/standby` stops the macro, quits Roblox, and keeps the Mac awake, optionally for a set time such as `30m`.
+`/macromode` can switch between normal, alt, quests, field, bug runs, boost, and resources. See [Macro modes](../using-the-macro/macro-modes.md). `/standby` stops the macro, quits Roblox, and keeps the Mac awake, optionally for a set time such as `30m`.
 
 More commands: `/privateserver`, `/shiftlock`, `/swapprofile`, `/amulet`, `/ssa`, `/close`, `/enablegoo`, `/disablegoo`, `/goostatus`, `/mute` and `/unmute` (macOS), and `/interactivereport` (1.5.0, needs cloudflared).

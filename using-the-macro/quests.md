@@ -34,7 +34,7 @@ Pick an **Objective Type** and **Objective** to set its field, pattern and gathe
 
 ## Items quests may use
 
-Jelly Beans, Magic Beans, Field Dice, Cloud Vials, Red and Blue Extracts, Wind Shrine Donations, Memory Match, Vicious Bees and Blender Crafts are under **Quest Items**. They're off until you turn them on, and you get a ping for anything left to you. Wind Shrine Donations can spend eggs, Royal Jelly and thousands of Treats.
+Jelly Beans, Magic Beans, Field Dice, Cloud Vials, Red and Blue Extracts, Wind Shrine Donations, Memory Match and Blender Crafts are under **Quest Items**. They're off until you turn them on, and you get a ping for anything left to you. Wind Shrine Donations can spend eggs, Royal Jelly and thousands of Treats.
 
 ## Petal quests
 
