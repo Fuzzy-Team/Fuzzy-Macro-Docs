@@ -19,13 +19,12 @@ Use the **Macro Mode** dropdown on the Home tab. You can also use the `/macromod
 | **Bug Run**   | Runs only kill tasks (mobs and bosses), Ant Challenge, and Stinger Hunt.                                       |
 | **Boost**     | Runs only gather fields, Auto Field Boost, the blue, red and mountain boosters, and Guiding Star taps.         |
 | **Resources** | Runs only kill and collect tasks, plus Ant Challenge, Stinger Hunt, and the Mondo Buff.                        |
-| **Vic Hop**   | Runs the Vicious Bee hunt over and over.                                                                       |
 
 To set up the tasks themselves, see:
 
 * [Gathering and converting settings](gathering-and-converting.md)
 * [Collecting](collect.md)
-* [Mobs and bosses](mobs-and-bosses.md) and [Vic Hop](vic-hop.md)
+* [Mobs and bosses](mobs-and-bosses.md)
 * [Quests](quests.md)
 * [Planters](planters.md)
 * [Boosts and hotbar](boosts-and-hotbar.md)

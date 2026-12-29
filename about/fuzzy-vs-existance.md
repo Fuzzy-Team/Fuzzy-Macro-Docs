@@ -23,7 +23,7 @@ Fuzzy Macro is built on Existance Macro. To switch and keep your settings, see [
 | Discord bot commands    | 9 slash commands                                    | Expanded slash command ecosystem (50+ commands)                                           |
 | Rich presence           | None                                                | Discord Rich Presence support                                                             |
 | Hotbar systems          | Minimal                                             | Hotbar Buff tool + redesigned hotbar UI                                                   |
-| Task management         | Simple task flow                                    | Priority queue + drag-and-drop ordering + task rules + Boost/Resources/Vic Hop modes      |
+| Task management         | Simple task flow                                    | Priority queue + drag-and-drop ordering + task rules + Boost/Resources modes              |
 | Debug tooling           | Minimal                                             | Debug export tools + richer diagnostics                                                   |
 | Installation system     | Older/manual flow                                   | Simplified installer + migration scripts                                                  |
 | Error reporting         | Basic                                               | Crash diagnostics + signal logging                                                        |

@@ -48,7 +48,6 @@
 
 * [Quests](using-the-macro/quests.md)
 * [Mobs and bosses](using-the-macro/mobs-and-bosses.md)
-* [Vic Hop](using-the-macro/vic-hop.md)
 
 ## Community Guides
 

@@ -14,7 +14,7 @@ Enter your respawn bonuses under **Respawn Time Modifiers**: **Gifted Vicious Be
 
 ## Stinger Hunt
 
-Hunts the Vicious Bee at night in the fields you leave on. **Target Sense Fight** (1.5.0) dodges its attacks instead of walking a fixed pattern. To hunt across servers, see [Vic Hop](vic-hop.md).
+Hunts the Vicious Bee at night in the fields you leave on. **Target Sense Fight** (1.5.0) dodges its attacks instead of walking a fixed pattern. Vic Hop mode was removed in 1.5.1, because a Bee Swarm update stopped Vicious Bees from appearing for players who join a server later.
 
 ## Stump Snail
 

@@ -65,7 +65,7 @@ paths/
 │   └── ...
 │
 └── vic/                 # Vicious Bee hunt paths
-    ├── travel/          # Walks between the Vic Hop fields
+    ├── travel/          # Walks between the Stinger Hunt fields
     │   ├── cactus_to_rose.py
     │   ├── edge_to_spider.py
     │   └── ...
@@ -91,7 +91,7 @@ paths/
 | **mob\_runs**         | Move between areas during mob combat         | After killing mob in field     |
 | **planters**          | Position for planter placement               | During planter cycles          |
 | **quests**            | Navigate to quest givers                     | Usually after `cannon()`. Mother Bear starts at the hive |
-| **vic/travel**        | Walk between the Vic Hop fields              | During Vic Hop                 |
+| **vic/travel**        | Walk between the Stinger Hunt fields         | During Stinger Hunt            |
 | **vic/kill\_vic**     | Fight Vicious Bee once it is found           | During Vicious Bee combat      |
 
 `cannon()` walks from the hive to the red cannon and stops when its E prompt shows. It doesn't fire it, so a path that starts there has to press E itself.
@@ -190,10 +190,10 @@ sleep(0.5)                        # Wait 0.5 seconds
 
 ### Vicious Bee Paths
 
-Files in `vic/` wrap their steps in `def run(self):` and end with `result = run(self)`. The macro reads `result` when the path finishes. For `vic/kill_vic/` paths, a true `result` means Vicious Bee was defeated. A `vic/travel/` path can return `False` to stop the hunt early. These paths use helpers made for Vic Hop:
+Files in `vic/` wrap their steps in `def run(self):` and end with `result = run(self)`. The macro reads `result` when the path finishes. For `vic/kill_vic/` paths, a true `result` means Vicious Bee was defeated. A `vic/travel/` path can return `False` to stop the hunt early. These paths use helpers made for Stinger Hunt:
 
 ```python
-self.viciousWalk('w', 24)       # Walk with the Vic Hop key timing
+self.viciousWalk('w', 24)       # Walk with the Stinger Hunt key timing
 self.viciousJump()
 self.viciousActivateGlider()
 self.checkIfVicSummoned()       # False when Vicious Bee is not there
