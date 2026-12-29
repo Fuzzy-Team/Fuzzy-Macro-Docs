@@ -14,7 +14,7 @@ Quests only run in **Normal** and **Quest** modes. See [Macro modes and task ord
 
 ### Beesmas quests
 
-**Do Beesmas Quests** (1.5.2), at the top of **Quest Givers**, is on by default. During Beesmas, the macro also does the Beesmas quests of the quest givers you turn on. Turn it off to do those yourself.
+**Do Beesmas Quests** (1.5.1), at the top of **Quest Givers**, is on by default. During Beesmas, the macro also does the Beesmas quests of the quest givers you turn on. Turn it off to do those yourself.
 
 **Only Beesmas Quests**, under it, leaves normal quests alone during Beesmas. Polar Bear's normal quests are still done.
 
