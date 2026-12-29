@@ -33,13 +33,11 @@ Leave **Gather in Planter Field** and **Glitter** off.
 If you don't have the Hydroponic planter, use Blue Clay in its place. If you don't have the Petal planter, use Tacky.
 {% endhint %}
 
-![Cycles 1 and 2](../.gitbook/assets/planters/blue-manual-cycles-1-2.png)
-
-![Cycles 3 and 4](../.gitbook/assets/planters/blue-manual-cycles-3-4.png)
+![The four cycles](../.gitbook/assets/planters/blue-manual-cycles.png)
 
 ## Auto setup
 
-Set **Planter mode** to **Auto** and pick **Blue** under **Presets** on the **Nectars** page. Then check that your settings match the ones below.
+Set **Planter mode** to **Auto** and pick **Blue** under **Presets** on the **Nectars** page. Then change your settings to match the ones below. From 1.5.1 the preset then reads **Blue, edited**, because these values differ from it.
 
 | Setting | Value |
 | --- | --- |
@@ -79,6 +77,4 @@ On the **Fields** page, set the fields like this:
 * **On**: Sunflower, Dandelion, Mushroom, Blue Flower, Strawberry, Spider, Bamboo, Pineapple, Pumpkin, Pine Tree and Rose.
 * **Off**: Clover, Stump, Cactus, Mountain Top, Pepper and Coconut.
 
-![Allowed fields, Sunflower to Stump](../.gitbook/assets/planters/blue-auto-fields-1.png)
-
-![Allowed fields, Cactus to Coconut](../.gitbook/assets/planters/blue-auto-fields-2.png)
+![Allowed fields](../.gitbook/assets/planters/blue-auto-fields.png)
