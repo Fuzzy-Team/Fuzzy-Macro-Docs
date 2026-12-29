@@ -42,6 +42,8 @@ Type `/help` in Discord for the command list that matches the current macro vers
 
 More commands: `/privateserver`, `/shiftlock`, `/swapprofile`, `/amulet`, `/ssa`, `/close`, `/enablegoo`, `/disablegoo`, `/goostatus`, `/mute` and `/unmute` (macOS), and `/interactivereport` (1.5.0, needs cloudflared).
 
+From 1.5.1, the alerts that say the macro has stopped have two buttons if you use slash commands. **Start again** does the same as `/start`, and **Dismiss** removes the buttons. They also go away after an hour.
+
 ### See who is in your server
 
 `/players` (`fuzz!players` with prefix commands) sends a picture of the People page in Roblox's menu, so you can see who is in your server while you're away. It needs the Observation permission, and Roblox has to be open.
