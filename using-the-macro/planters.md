@@ -80,6 +80,8 @@ If an option is greyed out with a hint, enable a planter that gives that drop un
 
 **Bonus Drop Ranking** (1.5.0): add the drops you want and put the most important first. Both options then plant only for the drops on the list. Leave it empty to plant for every drop they cover.
 
+**Drop Cooldowns** (1.5.1): if you already collected some of these drops yourself, press **Set** and enter how many days are left on each one. The macro waits that long before it plants for it. Enter 0 if a drop is ready.
+
 ## Share your settings
 
 **Export Settings** copies your planter setup to the clipboard. **Import Settings** opens a box where you paste it to load it.
