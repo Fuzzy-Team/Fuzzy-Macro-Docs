@@ -45,7 +45,7 @@ Check the sprinkler type and slot on the [Important settings](important-settings
 By default the macro uses the cannon to reach a field. Two options under **Config → Hive & Travel** change how it travels:
 
 * **Walk to Fields** walks from the hive to each field instead of using the cannon. It is slower, but it does not depend on finding the cannon. Mushroom always walks.
-* **Faster Walk Home** uses shorter walks back to the hive from Clover, Coconut, Dandelion, Mountain Top, Mushroom, Pepper, Pine Tree (by glider), Rose, Spider, Strawberry, Stump and Sunflower. It was tested on Hive 3 only, so turn it off if the macro gets lost walking home from another hive.
+* **Faster Walk Home** uses shorter walks back to the hive from Coconut, Mushroom, Pepper, Pine Tree, Pumpkin, Rose, Spider, Strawberry and Stump. Pine Tree and Pumpkin need a Glider. It was tested on Hive 3 only, so turn it off if the macro gets lost walking home from another hive.
 
 ## Optional extras
 

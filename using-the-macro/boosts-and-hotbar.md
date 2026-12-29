@@ -11,6 +11,7 @@ On **Boost → Hotbar**, pick a slot from 1 to 7 and set **Use When** and **Use 
 | Use When | The slot is used |
 | --- | --- |
 | Always, Gathering, Converting, Attacking | While that's happening |
+| Converting Balloon | Once your bag is empty and the bees are converting the hive balloon. 1.5.1 |
 | Tap, Tap + Gather | With Guiding Star taps |
 | In Field | While gathering in the field you choose. 1.5.0 |
 | Boost Start | Once, when a booster or Auto Field Boost starts while you gather in that field |
