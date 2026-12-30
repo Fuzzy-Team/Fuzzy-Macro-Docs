@@ -53,7 +53,7 @@ You can pair up to four computers, with 24 instances between them. From launcher
 
 ## Windows
 
-Fuzzy Macro needs administrator rights on Windows. So that remote **Launch** and **Close** don't stall on a Windows prompt, press **Restart as Administrator** on the **Remote Access** tab.
+Launcher 0.10.0 and older start the macro as administrator. So that remote **Launch** and **Close** don't stall on a Windows prompt there, press **Restart as Administrator** on the **Remote Access** tab, or update the launcher.
 
 The computer has to be awake with the launcher open. Turn on **Stay open in the background** if you close the window.
 

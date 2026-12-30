@@ -69,7 +69,7 @@ This installs the latest release. To get the newest beta instead, change `stable
 
 ### Open the macro
 
-Double-click **Fuzzy Macro** on your Desktop and allow the administrator prompt. The macro needs it to control your keyboard and mouse.
+Double-click **Fuzzy Macro** on your Desktop. Versions before 1.5.2 also ask for administrator rights, so choose **Yes** there.
 
 ## If the install fails
 
