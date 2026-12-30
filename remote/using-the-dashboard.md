@@ -34,11 +34,15 @@ These buttons show on the open instance when **Allow remote controls** is on.
 
 You can read settings at any time, but only change them while the macro is stopped and no tool is running.
 
-## Switch instance or update the launcher
+## Switch instance or install updates
 
 **Switch instance** closes the open instance and opens another one on the same computer.
 
 The dashboard tells you when a newer launcher is out. It can install it for you while the macro is closed. Very old launchers need one update on the computer first.
+
+When a newer Fuzzy Macro is out, the profile says so and shows **Update Macro**. Close the macro first, then press it. The launcher installs the newest version, or the newest beta if that instance uses betas. Your profiles and patterns are kept, and the macro stays closed until you press **Launch**. This needs **Allow remote controls** and a launcher newer than 0.9.2.
+
+If the instance has **Keep Running** on, turn it off in the launcher before you update.
 
 ## Activity
 
