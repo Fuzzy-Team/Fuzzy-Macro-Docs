@@ -8,6 +8,8 @@ Each instance has its own [profiles](../using-the-macro/importing-a-profile.md).
 
 Launch Fuzzy Macro once in an instance before you look for its profiles here.
 
+If either instance has the Testing Library, both need to run the same build to sync. This keeps an older build from opening a newer profile format. Update both instances, then choose **Sync Now**. Test selections stay with each installation.
+
 ## Sync a profile
 
 Click an instance next to a profile to sync that profile with it. Right-click for one-way sync:
