@@ -18,6 +18,8 @@ Quests only run in **Normal** and **Quest** modes. See [Macro modes and task ord
 
 **Only Beesmas Quests**, under it, leaves normal quests alone during Beesmas. Polar Bear's normal quests are still done.
 
+**Beesmas Tasks**, also under it, chooses which tasks of each Beesmas quest the macro does. Press **Choose Tasks**, pick a quest giver and untick the tasks you want to do yourself. The quest is still handed in once every task is complete. A task with a note under it needs that setting turned on first.
+
 While **Do Beesmas Quests** is off, the macro answers No when a bear asks to take items during Beesmas, even with **Give Items to Bears** on. It can't tell which quest is asking.
 
 ## Scheduling
