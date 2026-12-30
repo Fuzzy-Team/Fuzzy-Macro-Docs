@@ -43,6 +43,10 @@ If `winget` is not available, install it through the Microsoft Store’s **App I
 
 With Discord Bot mode, you can also use `/stream enable`, `/stream disable`, `/stream status`, and `/streamurl`. The bot's replies to those commands are visible only to you.
 
+## Showing AI detections
+
+Turn on **Show AI Detections on Stream** to see what the AI sees. While Fuzzy AI Gather or Blooms AI is gathering, the stream shows a box around each token it detects, its current target and your sprinkler. It works even if **Show AI Detections Over Roblox** is off, and applies from the next gather.
+
 ## Pinning the stream link
 
 The **Pin Stream URL in Discord** setting requires **Use Both** delivery mode: a webhook posts the stream message and the bot pins it. Configure both the bot and webhook guides before enabling this option.
