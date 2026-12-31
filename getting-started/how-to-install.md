@@ -71,6 +71,8 @@ Fuzzy Macro 1.4.0 and older can't press keys or click on macOS 27.3 and later. U
 
 The launcher keeps each copy of Fuzzy Macro as an instance. It looks for copies already on your computer and lists them under **Instances**. If yours is there, select it and press **Launch**. Otherwise, make a new one.
 
+If it doesn't find a copy during first-time setup, the launcher asks **Install Fuzzy Macro?** On a Mac this comes after the permissions screen. Press **Install** and continue from step 2 below, or press **Not Now** to do it later. This isn't in launcher 0.10.0 or older.
+
 ![No instances yet, with the New Instance button](../.gitbook/assets/launcher/no-instances.png)
 
 1. Press **New Instance**.
