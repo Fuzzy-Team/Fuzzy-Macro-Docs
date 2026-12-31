@@ -9,13 +9,7 @@ This page is for the command-line installer. If you use the [Fuzzy Macro Launche
 {% endhint %}
 
 {% hint style="info" %}
-If you don't see Terminal in the list of apps, you can add it by clicking the "+" button under the list and selecting Terminal from Applications -> Utilities.
-{% endhint %}
-
-{% hint style="info" %}
-If there's no "+" button, you might have to skip this for now. You can revisit this after you run the macro, as Terminal might show up.
-
-Automation never has a "+" button. If macOS asks to let Terminal control another app, allow it.
+If Terminal isn't listed, add it with **+** from Applications > Utilities. If there's no **+** button (or on older macOS where a category is missing), run the macro once and check again. Automation never has a **+** button; allow its prompt if macOS asks.
 {% endhint %}
 
 Enable Terminal for these categories:
@@ -25,18 +19,12 @@ Enable Terminal for these categories:
 * Screen Recording (lets macro read the screen)
 * Input Monitoring (lets macro detect keypresses)
 
-If Terminal does not show up there, it should appear after running the macro.
-
 On macOS 27.0 to 27.2, Accessibility is called **Device Control and Data Access**. On macOS 27.3 and later, it's **System & App Protection Override**, where you also need to open Terminal's entry, add Roblox and set it to **Always**. Fuzzy Macro 1.4.0 and older can't press keys or click on macOS 27.3 and later, so use 1.5.0 or newer.
 
 When you start the macro, it checks Accessibility and Screen & System Audio Recording (called Screen Recording on older macOS) and asks macOS for any that are missing. After you allow them, start the macro again.
 
 {% hint style="info" %}
 macOS 10.12 to 10.14 has no Screen Recording category. If the macro still can't see the screen there, update to 1.5.0 or later.
-{% endhint %}
-
-{% hint style="warning" %}
-NOTE: On older macOS versions, some of these categories may not show up, which is normal.
 {% endhint %}
 
 <details>

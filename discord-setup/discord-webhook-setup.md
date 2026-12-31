@@ -10,8 +10,6 @@ description: Send Fuzzy Macro notifications to a Discord channel with a webhook,
 
 ## When a webhook makes sense
 
-Choose a webhook if you only want notifications in one channel and do not want to create a Discord application. It is also useful when an existing server already manages notifications through a webhook.
-
 Choose **Use Both** only when you need bot commands plus a webhook-specific feature, such as pinning the stream URL. Otherwise, use **Use Discord Bot** instead.
 
 {% hint style="warning" %}

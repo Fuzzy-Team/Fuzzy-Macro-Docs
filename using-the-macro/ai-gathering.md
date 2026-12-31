@@ -40,9 +40,3 @@ Under **Config → Display & AI → AI Models**:
 If a model is missing, open **Model Downloads** on the same page and press **Download Missing Models**.
 
 **Config → Display & AI → Show AI Detections Over Roblox** (1.5.0) draws what the model sees.
-
-## Patterns tied to a field
-
-Some patterns only work in certain fields, such as the pine, bamboo, pepper, rose and strawberry patterns made for them. [Gather patterns](gather-patterns.md) lists them. From 1.5.0, bambe also works on Spider, and **Config → Appearance → Show Disabled Patterns** lets you run any pattern in any field. It's off by default, and a pattern may drift off a field it wasn't made for.
-
-Spider and Coconut use the lines pattern by default from 1.5.0. Fields you've already saved keep their settings.

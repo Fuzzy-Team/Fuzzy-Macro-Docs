@@ -29,13 +29,7 @@ Follow these steps to kill the gamepolicyd process in Activity Monitor:
 
 ![](../.gitbook/assets/setup/open-activity-monitor.jpg)
 
-*   Press the magnifying-glass icon and search:
-
-    Copy:
-
-    ```
-    gamepolicyd
-    ```
+* Press the magnifying-glass icon and search for `gamepolicyd`.
 
 ![](../.gitbook/assets/setup/search-gamepolicyd.jpg)
 
@@ -43,17 +37,9 @@ Follow these steps to kill the gamepolicyd process in Activity Monitor:
 
 ![](../.gitbook/assets/setup/gamepolicyd-process.jpg)
 
-* Press the Quit button and choose Force Quit.
+* Press the Quit button and choose Force Quit. `gamepolicyd` restarts by itself; that's normal.
 
 ![](../.gitbook/assets/setup/gamepolicyd-force-quit.jpg)
-
-Alternatively:
-
-* Back on the search results, select gamepolicyd (click ONCE) and press the "x" in a hexagon in the upper-left to quit.
-
-![](../.gitbook/assets/setup/gamepolicyd-stop-button.jpg)
-
-Note: gamepolicyd will start to back up after being force-quit (this is normal).
 
 * After force-quitting, you should be able to turn off Game Mode. Go to the upper-right and press the game controller icon.
 

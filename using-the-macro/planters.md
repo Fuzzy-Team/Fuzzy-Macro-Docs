@@ -19,7 +19,7 @@ Running a blue hive? Start with one of the [recommended blue hive setups](blue-h
 These are on the **Harvest** page, except the hotbar slots.
 
 * **Harvest Every**: how often to collect planters. 2 to 3 is recommended.
-* **Harvest When Full**: collect planters when they are fully grown. This overrides **Harvest Every**. From 1.5.0, manual planters use the same per-field grow times as auto mode, so they no longer harvest early.
+* **Harvest When Full**: collect planters when they are fully grown. This overrides **Harvest Every**.
 * **Collect Planter Loot**: collect the tokens a planter drops when harvested. Turn it off to harvest without sweeping up the loot.
 * **Planter Check**: after looting, check your inventory to make sure the planter was collected.
 * **Hold Planter Timers** (1.5.0): stop the timers while the macro is paused, stopped or closed. Off by default. Real planters only stop growing while you are out of the game, so turn this on only if you leave Bee Swarm whenever the macro isn't running and don't use an Offline Voucher.
@@ -52,9 +52,8 @@ A schedule sets the harvest time when the planter is placed, so changes apply fr
 
 ## Planters not being placed
 
-* In Auto mode, check the **Fields** page. If every field is off, nothing happens and there's no warning. Pick another preset and then yours again, or tick the fields.
+* In Auto mode, if nothing is placed, check the **Fields** page. See [Auto mode never places anything](../troubleshooting/planters.md#auto-mode-never-places-anything).
 * If the macro keeps placing planters that are already out, pick them all up and press **Reset** next to **Clear Planter Timers**.
-* Collect your planters before you reinstall.
 
 See [Planter problems](../troubleshooting/planters.md) for more.
 
@@ -81,8 +80,6 @@ Two options on the **Bonus Loot** page plant the planter and field pairs that dr
 If an option is greyed out with a hint, enable a planter that gives that drop on the **Planters** page. The **Wax from planters** chart on the **Bonus Loot** page shows which planters drop which wax.
 
 **Drop ranking** (1.5.0): add the drops you want and put the most important first. Both options then plant only for the drops on the list. Leave it empty to plant for every drop they cover.
-
-**Drop Cooldowns** (1.5.1): if you already collected some of these drops yourself, press **Set** and enter how many days are left on each one. The macro waits that long before it plants for it. Enter 0 if a drop is ready.
 
 **Drop Cooldowns** (1.5.1): if you already collected some of these drops yourself, press **Set** and enter how many days are left on each one. The macro waits that long before it plants for it. Enter 0 if a drop is ready.
 

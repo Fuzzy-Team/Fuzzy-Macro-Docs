@@ -29,7 +29,7 @@ The gather repeats the pattern from wherever the last loop ended. If a loop ends
 | Pine Tree | `skillet` |
 | Rose | `supercat` |
 
-Before 1.5.0, Spider uses `cornerxe_lol` and Coconut uses `cornerxsnake`. Fields you've already saved keep their settings.
+Fields you've already saved keep their settings.
 
 ## Patterns for any field
 
@@ -179,7 +179,7 @@ Overlapping squares and diamonds that turn the camera. It adds small pushes in t
 
 ## Patterns for certain fields
 
-**Shape** only lists these in the fields they work in. In any other field, the gather uses `e_lol`. From 1.5.0, **Show Disabled Patterns** under **Config → Appearance** lets you use them anywhere.
+**Shape** only lists these in the fields they work in. In any other field, the gather uses `e_lol`. From 1.5.0, **Show Disabled Patterns** under **Config → Appearance** lets you use them anywhere. It's off by default, and a pattern may drift off a field it wasn't made for.
 
 ### PineSkirt
 

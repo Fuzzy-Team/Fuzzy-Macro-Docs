@@ -49,16 +49,14 @@ The **Pin Stream URL in Discord** setting requires **Use Both** delivery mode: a
 
 ## Stream quality and performance
 
-With **Enable Stream** turned on, four settings control how much CPU, battery, and bandwidth the stream uses. Changes apply while the stream is running, so you do not need to restart it.
+With **Enable Stream** turned on, four settings control CPU, battery and bandwidth use. Changes apply while the stream is running.
 
-* **Frame Rate (FPS)** caps the frames sent per second. Options are `5`, `10`, `15` (default), `30`, and `60`.
-* **Max Width** caps the stream width in pixels on Retina and other high-resolution displays. Options are `960`, `1280` (default), `1920`, and `Full` (no cap).
-* **Resolution Scale** scales the screen before **Max Width** applies. Options are `35%`, `50%`, `75%` (default), and `100%`.
-* **JPEG Quality** sets image compression. Options are `Low`, `Medium` (default), and `High`.
+* **Frame Rate (FPS)**: caps frames per second (default `15`).
+* **Max Width**: caps stream width in pixels on high-resolution displays (default `1280`).
+* **Resolution Scale**: scales the screen before **Max Width** applies (default `75%`).
+* **JPEG Quality**: sets image compression (default `Medium`).
 
-If your device falls behind the target frame rate, the stream temporarily lowers quality and resolution, then raises them back once it catches up. When the screen stays still, the stream skips unchanged frames instead of re-encoding and re-sending them.
-
-Screen capture runs only while a viewer has the stream page open. Hiding the browser tab or locking your phone pauses the video feed, and switching back resumes it.
+Quality and resolution may drop temporarily if your device falls behind the target frame rate. Capture runs only while a viewer has the stream page open.
 
 ## Safety notes
 
