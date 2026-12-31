@@ -8,16 +8,18 @@ Set up the [Discord bot](discord-bot-setup.md) first.
 
 ## Keep remote control private
 
-By default, a blank command-permission category lets anyone who can use the bot in the server run that category’s commands. For a private server with only you, that may be fine. For any shared server, restrict the categories.
+A blank command-permission category denies that category's commands. **Public Info** is the exception. Leave it blank if anyone who can use the bot should still run `/help` and `/ping`. Put Discord user IDs in every other category you want to use.
+
+If you already left **Macro Control** and the other sensitive boxes empty, add your user ID after you update. Those commands stay blocked until you do.
 
 1. With Developer Mode still enabled, right-click your Discord user and choose **Copy User ID**.
-2. In **Config → Routes & Permissions → Bot Command Permissions**, paste your user ID into each category you want to protect. Separate multiple user IDs with commas.
-3. At minimum, restrict **Macro Control**, **Task Interrupts**, **Configuration**, **System Actions**, **Profile Access**, and **Streaming**.
+2. In **Config → Routes & Permissions → Bot Command Permissions**, paste your user ID into each category you want to allow. Separate multiple user IDs with commas.
+3. Fill **Macro Control**, **Task Interrupts**, **Configuration**, **System Actions**, **Profile Access**, and **Streaming**. Fill **Observation** and **Reports** too if you want those commands.
 
-The permission categories are designed around risk: observation commands include `/status` and `/screenshot`; control and configuration categories can start, stop, rejoin, or change macro settings. Public Info (`/help`, `/ping`), Observation, and Reports are the low-risk categories.
+Observation commands include `/status` and `/screenshot`. Control and configuration categories can start, stop, rejoin, or change macro settings. Public Info (`/help`, `/ping`) is the only category that still works with a blank list.
 
 {% hint style="warning" %}
-A category you leave blank is open to everyone who can use the bot.
+A category you leave blank, other than Public Info, denies those commands. Prefix commands and the stop-alert buttons use the same lists.
 {% endhint %}
 
 ## Slash or prefix commands
