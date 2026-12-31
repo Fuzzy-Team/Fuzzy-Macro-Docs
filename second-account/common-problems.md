@@ -22,6 +22,8 @@ macRDP and this setup are experimental, so you may run into problems that aren't
 
 **macRDP says "Failed to connect to server".** Turn Screen Sharing off and on again in **System Settings > General > Sharing**, then reconnect.
 
+**The window shows noVNC and "New connection has been rejected".** Open **System Settings > General > Sharing**, press the **i** button next to **Screen Sharing**, and make sure the second account is allowed.
+
 **macRDP says the account is already signed in, or the picture shows parts of your own desktop.** The second account lost its own screen. That happens if you signed in to it without macRDP, or if macRDP's helper stopped while macRDP was closed. Press **Cancel** if macRDP asks, save your work in both accounts, restart your Mac and connect again. Enter the password in macRDP itself, not in the window that opens, or the helper won't start.
 
 **The resolution doesn't change.** The second account keeps the size it signed in with. Restart your Mac, pick the size you want and connect.

@@ -59,7 +59,9 @@ Stay in your main account.
 {% step %}
 ### Turn on Screen Sharing
 
-Press **Open Sharing** in macRDP, or go to **System Settings > General > Sharing**. Turn on **Screen Sharing**, then press the **i** next to it and make sure the second account is allowed.
+Press **Open Sharing** in macRDP, or go to **System Settings > General > Sharing**. Turn on **Screen Sharing**, then **press the i button next to it and allow the second account**. If you skip that, the window shows noVNC and "New connection has been rejected".
+
+To limit which accounts can sign in over Screen Sharing, set **Allow access for** to **Only these users** and add the second account instead of leaving it on **All users**.
 
 Turn it on here, not with a Terminal command. Turning it on from Terminal can leave it unable to show or control the screen, and macRDP then can't connect.
 
@@ -112,7 +114,7 @@ Do all of this inside the macRDP window.
 
 1. [Install Fuzzy Macro](../getting-started/how-to-install.md) again. Don't share one macro folder between the two accounts.
 2. Allow the permissions it asks for. macOS may want your admin password.
-3. Go through [Keyboard Settings](../setup/keyboard-settings.md) and [Roblox Settings](../setup/roblox-settings.md) again. Your main account's settings don't carry over.
+3. Go through [Keyboard Settings](../setup/keyboard-settings.md) and [Roblox Settings](../setup/roblox-settings.md) again. Your main account's macOS and Roblox settings don't carry over. For your Fuzzy Macro settings, export your profile in your main account and import it under **Config > Profiles**, then set your private server link, webhook links, notification route URLs and bot token again. See [Profiles](../using-the-macro/importing-a-profile.md).
 4. Open Roblox and sign in to your alt. If Roblox won't open, close it in your main account first.
 5. Turn off [Game Mode](../setup/disable-game-mode.md). While Roblox is open, click the Game Mode icon in the menu bar and turn it off. With it on, the macro can land in the wrong field.
 6. Leave **Config > Display & AI > Use Virtual Display** off. macRDP already gives you a 1920x1080 screen.

@@ -14,7 +14,7 @@ For the first run, macro on the alt only. Watch it rejoin and do one full field 
 
 Once it's running, press **View Only** at the top of the macRDP window. Your clicks and keys then stay out of the second account, and the macro keeps running. The pointer you see in the window is the second account's, so you can watch what the macro does. Press **Take Control** when you want to use the window again.
 
-You can close the macRDP window while the macro runs. The second account keeps going in the background, and your Mac does less work because the picture stops. Leave macRDP itself open, and press **Show** to see the window again.
+You can close the macRDP window while the macro runs with either the **Close** button at the top right of its title bar or the red close button at the top left. Both do the same thing and only hide the window. The second account keeps going in the background, and your Mac does less work because the picture stops. Leave macRDP itself open, and press **Show** followed by the account name, or **Show** if the name is long, to see the window again.
 
 ## Stop and disconnect
 
