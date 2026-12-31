@@ -20,7 +20,7 @@ When gathering is active, the macro:
 Patterns are `.py` files that execute within the macro's gather function context. Basic structure:
 
 ```python
-# Size conversion (standard for all patterns)
+# Optional: override the default size scaling (size is already set from sizeword)
 if sizeword.lower() == "xs":
     size = 0.5
 elif sizeword.lower() == "s":
@@ -30,7 +30,7 @@ elif sizeword.lower() == "l":
 elif sizeword.lower() == "xl":
     size = 2.5
 else:
-    size = 1.5  # Default:  M
+    size = 1.5  # Default: M
 
 # Pattern movement logic
 self.keyboard.walk(tcfbkey, 0.5 * size)

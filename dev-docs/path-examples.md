@@ -24,13 +24,6 @@ self.keyboard.walk("a", 0.8)
 self.keyboard.walk("w", 3.2)
 ```
 
-**How it works:**
-
-1. Fire the cannon and land
-2. Walk forward toward field
-3. Walk left to align
-4. Walk forward into field center
-
 ## Example 2: Collect Path with Camera Adjustment
 
 **File:** `paths/collect/wealth_clock.py`
@@ -56,58 +49,7 @@ for _ in range(2):
 self.keyboard.walk("w", 0.3)
 ```
 
-**How it works:**
-
-1. Fire the cannon, land and walk toward clock
-2. Turn right to approach
-3. Walk forward to clock
-4. Rotate camera to face dispenser
-5. Fine-tune position
-
-## Example 3: Complex Multi-Stage Path
-
-**File:** `paths/collect/blender.py`
-
-```python
-# Navigate to Blender (requires climbing ramps)
-# Complex path with elevation changes
-
-# Fire the cannon and wait to land
-self.keyboard.slowPress("e")
-sleep(3)
-
-# Initial approach
-self.keyboard.walk("w", 3.0)
-self.keyboard.walk("d", 4.5)
-
-# Climb first ramp (requires multiple movements)
-for _ in range(3):
-    self.keyboard.walk("w", 1.0)
-    sleep(0.1)  # Brief pause for stability
-
-# Navigate platform
-self.keyboard.walk("d", 1.5)
-self.keyboard.walk("w", 2.0)
-
-# Climb second ramp
-for _ in range(2):
-    self.keyboard.walk("w", 0.8)
-    sleep(0.1)
-
-# Final positioning at blender
-self.keyboard.walk("d", 0.5)
-self.keyboard.walk("w", 1.2)
-```
-
-**How it works:**
-
-1. Fire the cannon, land and walk to base of ramps
-2. Climb first ramp with controlled movements
-3. Navigate across platform
-4. Climb second ramp
-5. Position at blender interface
-
-## Example 4: Mob Run Inter-Field Path
+## Example 3: Mob Run Inter-Field Path
 
 **File:** `paths/mob_runs/clover.py`
 
@@ -124,47 +66,9 @@ self.keyboard.walk("s", 2.5)
 self.keyboard.walk("a", 1.5)
 ```
 
-**How it works:**
+These paths are optional (the macro works without them).
 
-* After killing mob in one area, sweep to other areas
-* Collects any missed loot tokens
-* Optional (macro works without these paths)
-
-## Example 5: Quest Giver Path
-
-**File:** `paths/quests/polar bear.py`
-
-```python
-# Navigate to Polar Bear (in far corner of map)
-# Long path requiring multiple stages
-
-# Fire the cannon and wait to land
-self.keyboard.slowPress("e")
-sleep(3)
-
-# Leave the landing spot
-self.keyboard.walk("w", 5.0)
-
-# Navigate to far side of map
-self.keyboard.walk("a", 8.0)
-self.keyboard.walk("w", 10.0)
-
-# Approach Polar Bear area
-self.keyboard.walk("d", 2.0)
-self.keyboard.walk("w", 3.0)
-
-# Fine positioning
-self.keyboard.walk("a", 0.5)
-```
-
-**How it works:**
-
-1. Fire the cannon, land and walk forward
-2. Walk left toward far corner
-3. Walk forward to Polar Bear area
-4. Approach and position near NPC
-
-## Example 6: Vicious Bee Combat Path
+## Example 4: Vicious Bee Combat Path
 
 **File:** `paths/vic/kill_vic/rose.py` (shortened)
 

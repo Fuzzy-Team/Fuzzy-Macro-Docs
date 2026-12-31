@@ -20,7 +20,7 @@ macOS 13 or newer on Apple silicon, macOS 10.12 or newer on Intel, or Windows 10
 4. Open Fuzzy Macro Launcher.
 
 {% hint style="info" %}
-Windows Defender may flag the launcher as a trojan and remove it. Microsoft checked version 0.9.2 and confirmed it was a false alarm. If it happens, [update Defender and download the launcher again](../troubleshooting/install-errors.md#windows-defender-flags-the-launcher-as-a-trojan). This is a different message from the SmartScreen warning.
+Windows Defender may flag the launcher as a trojan and remove it. This isn't the SmartScreen warning. [How to fix it](../troubleshooting/install-errors.md#windows-defender-flags-the-launcher-as-a-trojan).
 {% endhint %}
 
 You don't need the `.zip` files on that page. The launcher uses them to update itself.
@@ -87,5 +87,5 @@ Have a Fuzzy Macro folder the launcher didn't find? Press **+** and choose **Add
 ## Next steps
 
 {% hint style="success" %}
-After installing, go through **Computer and Roblox Setup**, starting with [Display Settings](../setup/display-settings.md), then **First Run**, starting with [Important settings](../first-run/important-settings.md). **You can skip these if you have used Existance Macro previously.**
+After installing, go through **Computer and Roblox Setup**, starting with [Display Settings](../setup/display-settings.md), then **First Run**, starting with [Important settings](../first-run/important-settings.md).
 {% endhint %}

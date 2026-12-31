@@ -53,7 +53,6 @@ By default the macro uses the cannon to reach a field. Two options under **Confi
 * **Use Shift Lock** switches shift lock on while gathering.
 * **Field Drift Compensation** moves the player back to the sprinkler (or the Supreme Saturator) between gather patterns.
 * **Sprinkler Offset X / Y** moves where the sprinkler is placed. Leave these at 0 unless lag makes the sprinkler land off center.
-* **Spread Out Sprinklers** and **Sprinkler Spacing (studs)** choose how far apart Silver, Golden and Diamond sprinklers go in this field. 1.5.1
 
 For every other gather option, see [Gathering and converting settings](../using-the-macro/gathering-and-converting.md).
 
