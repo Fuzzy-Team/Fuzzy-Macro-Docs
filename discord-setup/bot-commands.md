@@ -38,6 +38,8 @@ Type `/help` in Discord for the command list that matches the current macro vers
 
 `/movetask` (1.5.1) moves a task to another place in the task list. Pick the task and its new number, as shown in `/tasklist`.
 
+`/enabletask` and `/disabletask` (after 1.5.1) turn a task on or off. The suggestions only show tasks you can change. If a name fits more than one task, such as `spider`, the reply lists the choices and nothing changes. Turning Planters back on uses Manual mode.
+
 `/backupserver` (1.5.1) shows, sets or clears your three backup private servers. Only you see its replies. It's in the **Profile Access** permission category.
 
 More commands: `/privateserver`, `/shiftlock`, `/swapprofile`, `/amulet`, `/ssa`, `/close`, `/enablegoo`, `/disablegoo`, `/goostatus`, `/mute` and `/unmute` (macOS), and `/interactivereport` (1.5.0, needs cloudflared).
