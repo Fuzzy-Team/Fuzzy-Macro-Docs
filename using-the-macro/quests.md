@@ -27,7 +27,9 @@ While **Do Beesmas Quests** is off, the macro answers No when a bear asks to tak
 * **Quest Giver Priority** (the default) works through your quest givers in order. It gathers for the first one, then moves on to the next. Change the order in the **Tasks** list on the **Home** tab.
 * **Optimize Completion** goes to the field that helps the most quests at once, whichever quest giver asked for it. It also finishes what it can in the field it's already in before moving. Your order only breaks ties.
 
-For example, Polar Bear is first in your order and wants Rose, then Clover. Black Bear and Brown Bear both want Clover too. **Quest Giver Priority** starts in Rose. **Optimize Completion** starts in Clover, because it counts for all three. With only one quest giver on, you won't notice much difference.
+For example, Polar Bear is first in your order and wants Rose, then Clover. Black Bear and Brown Bear both want Clover too. **Quest Giver Priority** starts in Rose. **Optimize Completion** starts in Clover, because it counts for all three.
+
+Pick **Quest Giver Priority** if you want one quest giver done first. Pick **Optimize Completion** if you have several on and want fewer trips. With only one quest giver on, you won't notice much difference.
 
 **Cooldown Field**, in the same section, is where to gather while you wait.
 

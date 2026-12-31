@@ -36,6 +36,6 @@ If macOS won't open `run_macro.command`, see [The macro won't open](../troublesh
 
 ## Windows:
 
-Double-click **Fuzzy Macro** on your Desktop, or `run_macro.bat` in the macro folder, and allow the administrator prompt so the macro can control your keyboard and mouse.
+Double-click **Fuzzy Macro** on your Desktop, or `run_macro.bat` in the macro folder.
 
 If something goes wrong, see [Troubleshooting and getting support](../troubleshooting/getting-support.md).

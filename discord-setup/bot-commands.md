@@ -46,6 +46,6 @@ From 1.5.1, the alerts that say the macro has stopped have two buttons if you us
 
 ### See who is in your server
 
-`/players` (`fuzz!players`) presses Esc to capture Roblox's People page. It needs the Observation permission and Roblox open, and sends nothing if the menu is already open on another page.
+`/players` (`fuzz!players`) presses Esc to capture Roblox's People page while Roblox is open, and sends nothing if the menu is already open on another page.
 
 While the macro is running, it waits for a gap between tasks or gather patterns. When stopped or paused, it answers right away, except with the virtual display on, where it works only while running.

@@ -4,8 +4,6 @@ description: Reinstall Fuzzy Macro without losing your profiles, patterns or dat
 
 # Reinstall macro
 
-Collect your planters before you reinstall.
-
 ## Fuzzy Macro Launcher (recommended)
 
 If you use the [Fuzzy Macro Launcher](../launcher/fuzzy-macro-launcher.md), select your instance and open its **...** menu:

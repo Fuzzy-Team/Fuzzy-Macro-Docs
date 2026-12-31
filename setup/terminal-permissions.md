@@ -9,7 +9,7 @@ This page is for the command-line installer. If you use the [Fuzzy Macro Launche
 {% endhint %}
 
 {% hint style="info" %}
-If Terminal isn't listed, add it with **+** from Applications > Utilities. If there's no **+** button (or on older macOS where a category is missing), run the macro once and check again. Automation never has a **+** button; allow its prompt if macOS asks.
+If Terminal isn't listed, add it with **+** from Applications > Utilities. If there's no **+** button, run the macro once and check again. Automation never has a **+** button; allow its prompt if macOS asks.
 {% endhint %}
 
 Enable Terminal for these categories:
@@ -25,6 +25,10 @@ When you start the macro, it checks Accessibility and Screen & System Audio Reco
 
 {% hint style="info" %}
 macOS 10.12 to 10.14 has no Screen Recording category. If the macro still can't see the screen there, update to 1.5.0 or later.
+{% endhint %}
+
+{% hint style="warning" %}
+NOTE: On older macOS versions, some of these categories may not show up, which is normal.
 {% endhint %}
 
 <details>

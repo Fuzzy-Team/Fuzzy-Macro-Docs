@@ -179,7 +179,7 @@ Overlapping squares and diamonds that turn the camera. It adds small pushes in t
 
 ## Patterns for certain fields
 
-**Shape** only lists these in the fields they work in. In any other field, the gather uses `e_lol`. From 1.5.0, **Show Disabled Patterns** under **Config → Appearance** lets you use them anywhere. It's off by default, and a pattern may drift off a field it wasn't made for.
+**Shape** only lists these in the fields they work in. In any other field, the gather uses `e_lol`. From 1.5.0, **Show Disabled Patterns** under **Config → Appearance** lets you use them anywhere.
 
 ### PineSkirt
 

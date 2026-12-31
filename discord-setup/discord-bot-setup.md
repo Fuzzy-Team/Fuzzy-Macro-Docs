@@ -74,6 +74,8 @@ Enable Discord **Developer Mode** (User Settings → Advanced), right-click the 
 ### Copy the bot token
 
 Return to **Bot** in the Developer Portal. Select **Reset Token** or **Copy** (Discord may require you to reset it first), then copy the token.
+
+Treat the token like your Discord password.
 {% endstep %}
 {% endstepper %}
 
