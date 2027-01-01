@@ -21,7 +21,7 @@ The zip holds:
 * your last performance diagnostics result (1.5.0), if you recorded one
 * recent failure recordings in `failures/` (the last 30 seconds of game screenshots, keys and messages before the macro got lost, stuck, died, or failed a planter/hive check)
 
-Webhook links, Discord bot token, and private server links are blanked in the exported profile and logs. However, the screenshots in `failures/` capture the Roblox window and can show Roblox usernames and in-game chat — check or remove the `failures/` folder inside the zip before sharing if you do not want those visible.
+Webhook links, Discord bot token, and private server links are blanked in the exported profile. The recent log lines are not blanked: if you use screen streaming, they can include the stream link, which lets others watch until the stream stops. The screenshots in `failures/` capture the Roblox window and can show Roblox usernames and in-game chat — check or remove the `failures/` folder inside the zip before sharing if you do not want those visible.
 
 If the macro crashed, also click **Open Log Folder** in the same section and send `errors.log`. It records the crash with its stack trace.
 
