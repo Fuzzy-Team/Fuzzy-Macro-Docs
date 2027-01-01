@@ -8,6 +8,10 @@ Coming from Existance Macro on macOS? Follow [Migrating from Existance Macro](mi
 
 You install the Fuzzy Macro Launcher first, then use it to install Fuzzy Macro. If you'd rather use a terminal, see the [command-line installer](command-line-installer.md).
 
+## Video tutorial
+
+{% embed url="https://youtu.be/YpfYIJvlgYo" %}
+
 ## Requirements
 
 macOS 13 or newer on Apple silicon, macOS 10.12 or newer on Intel, or Windows 10 or newer.

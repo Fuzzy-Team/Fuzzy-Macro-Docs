@@ -10,7 +10,7 @@ redirects:
   discord-setup/private-server-link: first-run/private-server-link.md
   getting-started/fuzzy-macro-vs-existance-macro: about/fuzzy-vs-existance.md
   getting-started/migrating-from-existance-macro-1: getting-started/migrating-from-existance-macro.md
-  getting-started/video-installation-tutorial: getting-started/command-line-installer.md
+  getting-started/video-installation-tutorial: getting-started/how-to-install.md
   launcher-and-remote/fuzzy-macro-launcher: launcher/fuzzy-macro-launcher.md
   launcher-and-remote/fuzzy-remote: remote/fuzzy-remote.md
   macro-settings/blender-craft-queue: using-the-macro/blender-craft-queue.md
