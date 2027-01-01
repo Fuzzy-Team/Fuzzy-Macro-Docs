@@ -35,6 +35,7 @@
 * [Profiles](using-the-macro/importing-a-profile.md)
 * [Updates and betas](using-the-macro/updates.md)
 * [Running several accounts](using-the-macro/multiple-accounts.md)
+* [Alt Sync](using-the-macro/alt-sync.md)
 
 ## Farming
 
