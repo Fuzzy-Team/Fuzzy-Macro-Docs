@@ -22,6 +22,8 @@ Open **Boost → Alt Sync**.
 2. For each alt you want to run (**Alt 1**, **Alt 2**, **Alt 3**), paste a Discord webhook URL into its box and turn on its switch. The webhook must post to a channel that alt's Fuzzy Discord bot can read.
 3. Choose the **Default Alt Field**. Alts start in this field and return to it when a boost ends.
 
+![Alt Sync setup on the main account](../.gitbook/assets/alt-sync/alt-sync-alts.png)
+
 ## How Alt mode works
 
 An account in **Alt** mode ignores your task list and waits until a Discord webhook sends `?set FieldName1 <field>`. Once that arrives, it gathers only that field until stopped or moved again.
@@ -54,6 +56,8 @@ Use **Send To Field** to move **Alt 1**, **Alt 2**, or **Alt 3** right away.
 
 **Send To Field** is also available in the Mini Window (**Config → Keybinds & Mini Window → Open Mini Window**) for every alt that is switched on and has a webhook.
 
+![Send To Field and Boost Field Alt Patterns](../.gitbook/assets/alt-sync/alt-sync-send-to-field.png)
+
 ## Boost Field Alt Patterns
 
 Set a pattern override for **Pine Tree**, **Bamboo**, or **Blue Flower** when a boost sends alts to that field.
@@ -76,12 +80,16 @@ These settings are sent whenever alts go to the **Default Alt Field**. To copy t
 | **Invert Left/Right** | Off | Swaps left and right in the pattern. |
 | **Invert Forward/Back** | Off | Swaps forward and back in the pattern. |
 | **Turn Direction** | `None` | `None`, `Left`, or `Right`. Shows **Turns** (`1` to `4`) when not `None`. |
-| **Start Location** | `Center` | With **Distance** from `1` to `10`. |
+| **Start Location** | `Center` | Shows **Distance** (`1` to `10`) when not `Center`. |
 | **Use Goo** | Off | Shows **Goo Interval** (`3` to `300` seconds, default `3`). |
 
 When an alt receives these settings, it saves them to its current alt field and that pattern's preset with infinite gathering turned on.
 
+![Default Alt Gather Pattern settings](../.gitbook/assets/alt-sync/alt-sync-default-pattern.png)
+
 ## Timing & Glitter Extending
+
+![Timing and buff settings for Alt Sync](../.gitbook/assets/alt-sync/alt-sync-timing.png)
 
 ### Follow Buff Bar Boosts
 
@@ -136,6 +144,8 @@ Turn on **Glitter Extending** to have the main use Glitter before a boost ends, 
 * **Glitter Fields**: limits Glitter extending to the selected fields. Leaving it empty extends boosts in any field.
 * Glitter is skipped if every enabled alt was moved away by hand with **Send To Field** after the boost started.
 * When the main uses **Field Boosters → Glitter Extending**, Alt Sync skips its own Glitter use and lets the field booster handle it. Alts stay an extra 15 minutes only if the field booster's Glitter succeeded.
+
+![Glitter Extending settings for Alt Sync](../.gitbook/assets/alt-sync/alt-sync-glitter.png)
 
 ## Webhook commands
 
