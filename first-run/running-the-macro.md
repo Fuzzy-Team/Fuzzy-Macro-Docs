@@ -40,8 +40,4 @@ Double-click **Fuzzy Macro** on your Desktop, or the `run_macro.bat` file in the
 
 If the macro says that Roblox is running as administrator, close Roblox and start the macro again. If you always run Roblox as administrator, right-click `run_macro.bat` and choose **Run as administrator**.
 
-{% hint style="success" %}
-That's all the steps you need for now. If you need help or have any questions, please visit the Discord server: [https://discord.gg/rGRVG8Rpsb](https://discord.gg/rGRVG8Rpsb)
-{% endhint %}
-
 If something goes wrong, see [Troubleshooting and getting support](../troubleshooting/getting-support.md).

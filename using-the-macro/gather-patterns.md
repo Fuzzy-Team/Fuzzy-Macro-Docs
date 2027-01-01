@@ -29,7 +29,7 @@ The gather repeats the pattern from wherever the last loop ended. If a loop ends
 | Pine Tree | `skillet` |
 | Rose | `supercat` |
 
-Before 1.5.0, Spider uses `cornerxe_lol` and Coconut uses `cornerxsnake`. Fields you've already saved keep their settings.
+Fields you've already saved keep their settings.
 
 ## Patterns for any field
 

@@ -6,62 +6,19 @@ description: Test, debug, fix and share your Fuzzy Macro paths.
 
 ## Testing & Debugging
 
-### Manual Path Testing
-
-Test paths directly from Python console or test script:
-
-```python
-# Create macro instance
-macro = MacroInstance(...)
-
-# Test cannon-to-field path
-macro.cannon()
-macro.runPath("cannon_to_field/sunflower")
-
-# Test collect path
-macro.cannon()
-macro.runPath("collect/wealth_clock")
-```
+Enable the matching task in the macro (for example, the field, collectible or quest), run the macro, and watch the route.
 
 ### Check End Position
 
 After running path:
 
-1.  **For collect paths**: Check if player is beside dispenser
-
-    ```python
-    # Macro will verify: 
-    reached = self.isBesideE(["wealth", "clock"])
-    ```
-2. **For field paths**: Check if player is in field center
-   * Observe where character ends up
-   * Should be near center of field
-3.  **For quest paths**: Check if E prompt appears
-
-    ```python
-    # Macro will verify:
-    reached = self.isBesideE(["talk", "polar", "bear"])
-    ```
+1. **For collect paths**: Check if player is beside dispenser (`self.isBesideE(["wealth", "clock"])`)
+2. **For field paths**: Check if player is near the center of the field
+3. **For quest paths**: Check if E prompt appears (`self.isBesideE(["talk", "polar", "bear"])`)
 
 ### Adjust Timings
 
-If path over/undershoots:
-
-```python
-# Undershoots (too short)
-self.keyboard.walk("w", 3.0)  # Original
-self.keyboard.walk("w", 3.5)  # Add 0.5 seconds
-
-# Overshoots (too far)
-self.keyboard.walk("w", 3.0)  # Original
-self.keyboard.walk("w", 2.5)  # Subtract 0.5 seconds
-```
-
-Make small adjustments (0.1-0.3 seconds) and re-test.
-
-### Test with Different Move Speeds
-
-`self.keyboard.walk` already adjusts durations for your movespeed, so write times once and don't scale them yourself. Times are measured at a speed of 28. Set a different movespeed in Config to check your path.
+If the path overshoots or undershoots, adjust the walk duration in small steps (0.1-0.3 seconds) and re-test.
 
 ### Use Screen Recording
 
@@ -81,25 +38,6 @@ Make small adjustments (0.1-0.3 seconds) and re-test.
 | Path works on one hive but not others | Hive-specific positioning  | Macro handles this before path        |
 | Path fails at night                   | Visual navigation          | Paths should work day/night           |
 | Path fails with lag                   | Timing-dependent movements | Add small sleeps, make more forgiving |
-
-### Debug with Logs
-
-Add temporary debug output:
-
-```python
-# Before path
-print("Starting path to Wealth Clock")
-
-# During path
-self.keyboard.walk("w", 3.0)
-print("Walked forward 3.0 seconds")
-
-self.keyboard.walk("d", 2.0)
-print("Walked right 2.0 seconds")
-
-# After path
-print("Path complete")
-```
 
 ## Path Troubleshooting
 
@@ -121,64 +59,14 @@ paths/cannon_to_field/sunflower.py  # ✅ Correct location
 paths/sunflower.py                   # ❌ Wrong location
 ```
 
-### Path Partially Works
-
-**Check for syntax errors:**
-
-```python
-# Missing colon
-for _ in range(3)
-    self.keyboard.walk("w", 1.0)  # ❌ Error
-
-# Correct
-for _ in range(3):
-    self.keyboard.walk("w", 1.0)  # ✅ OK
-```
-
-**Check indentation:**
-
-```python
-# Wrong indentation
-for _ in range(3):
-self.keyboard.walk("w", 1.0)  # ❌ Error
-
-# Correct indentation
-for _ in range(3):
-    self.keyboard.walk("w", 1.0)  # ✅ OK
-```
-
-### Path Fails Verification
-
-**Adjust final positioning:**
-
-```python
-# Path ends too far from target
-self.keyboard.walk("w", 5.0)
-
-# Add fine adjustment
-self.keyboard.walk("w", 5.0)
-self.keyboard.walk("w", 0.5)  # Extra 0.5s to reach E prompt
-```
-
 ## Contributing Paths
 
 ### Before Submitting
 
-1. **Test thoroughly**:
-   * Test 10+ times
-   * Test from full stop
-   * Test with different move speeds
-   * Test day and night
-2. **Verify success rate**:
-   * Should succeed 95%+ of time
-   * Note any failure conditions
-3. **Document**:
-   * Add comments explaining path
-   * Note any special requirements
-4. **Follow conventions**:
-   * Use standard file naming
-   * Place in correct directory
-   * Keep code clean and simple
+1. **Test thoroughly**: 10+ times, from a full stop, with different move speeds, day and night
+2. **Verify success rate**: should succeed 95%+ of the time; note any failure conditions
+3. **Document**: add comments explaining the path and any special requirements
+4. **Follow conventions**: standard file naming, correct directory, clean code
 
 ### Submission Template
 
@@ -203,5 +91,3 @@ Date: [Creation Date]
 * **Existing Paths**: Browse `paths/` directory for examples
 * **Discord Community**: Share paths and get help at [https://discord.gg/rGRVG8Rpsb](https://discord.gg/rGRVG8Rpsb)
 * **Path Creation Guide**: Methods and folders in the [Path Creation Guide](path-creation-guide.md)
-
-See [Credits and notes](../about/credits-and-notes.md).

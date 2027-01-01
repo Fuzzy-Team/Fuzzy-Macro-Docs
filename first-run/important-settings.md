@@ -33,7 +33,7 @@ Fullscreen Roblox, move your mouse to the top, click the controller icon, and ma
 {% step %}
 ### Close unnecessary applications
 
-Close all unnecessary applications, as they may cause lag in the game.
+Close apps you don't need to reduce lag.
 {% endstep %}
 {% endstepper %}
 

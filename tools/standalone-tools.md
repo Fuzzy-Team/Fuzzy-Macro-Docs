@@ -27,9 +27,9 @@ Presses hotbar slots on a timer while you play. For each slot from 1 to 7:
 * **Use Every** sets how often, in seconds or minutes.
 * **Only When Buffs Are Active** (1.5.0) waits until every buff you pick is on the buff bar. Roblox has to be in front.
 
-Click **Start** or press F4. In 1.5.1, each enabled slot shows its countdown or whether it’s waiting for buffs. The count tracks key presses this session. Roblox may ignore a press while an item is on cooldown.
+Click **Start** or press F4. Each enabled slot shows its countdown or whether it's waiting for buffs. Roblox may ignore a press while an item is on cooldown.
 
-In 1.5.1, the tool holds presses while another app is in front. It stops when the macro starts. If you open chat with `/`, press Enter or Escape in Roblox to resume. Pause manually with F2 before clicking into chat. F2 freezes the timers, while switching apps or opening chat lets them count down. You can change these keybinds under **Config → Keybinds & Mini Window**.
+Presses hold while another app is in front, and the tool stops when the macro starts. Press F2 before clicking into chat: it freezes the timers, while switching apps or opening chat lets them count down. If you opened chat with `/`, press Enter or Escape in Roblox to resume. Change these keybinds under **Config → Keybinds & Mini Window**.
 
 ## Alarms (1.5.0)
 

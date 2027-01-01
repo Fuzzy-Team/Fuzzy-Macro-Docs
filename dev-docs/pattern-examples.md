@@ -49,14 +49,6 @@ for _ in range(width):
     self.keyboard.walk(afclrkey, 0.17)
 ```
 
-**How it works:**
-
-1. Moves back slightly to position
-2. Walks left to form top of "E"
-3. Zigzags down and back to form top section
-4. Walks left to form middle of "E"
-5. Zigzags down and back to form bottom section
-
 ## Example 2: Bambe Pattern (bambe.py)
 
 A complex pattern with tight movements, good for dense fields.
@@ -111,13 +103,6 @@ for i in range(width):
     nm_walk(backkey, 9 * size)
     nm_walk(rightkey, 2 * size)
 ```
-
-**How it works:**
-
-1. Positions character at specific start point
-2. Performs serpentine pattern moving left
-3. Performs serpentine pattern moving right
-4. Repeats for each width increment
 
 ## Example 3: Bowl Pattern with Camera Rotation (bowl.py)
 
@@ -194,13 +179,5 @@ self.keyboard.multiWalk([backkey, rightkey], stepsize * size + passivefdc)
 if digistops:  
     sleep(0.85)
 ```
-
-**Advanced features:**
-
-* Camera rotation to change perspective
-* Diagonal walking with `multiWalk()`
-* Digital Bee compatibility with sleep delays
-* Custom drift compensation
-* Complex multi-directional sweeps
 
 See the [Pattern Creation Guide](pattern-creation-guide.md) for the variables these use, and [Testing and sharing patterns](pattern-testing.md) to try your own.
