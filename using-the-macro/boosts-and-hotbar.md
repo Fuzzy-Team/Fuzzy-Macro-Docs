@@ -67,7 +67,8 @@ On **Boost → Guiding Stars**, **Stump Tap** and **Pine Tap** visit those field
 
 * **Field**, **Field Dice** and **Dice Slot**. **Find it for me** searches the inventory. From 1.5.1 it first uses the hotbar slot you set that item in.
 * **Dice Attempts** is the most rolls it makes.
-* **Re-Buff Every** is the minutes between rebuffs. Don't set it to 0.
+* **Re-Buff Every** is the minutes between boosts. Before 1.5.2, don't set it to 0. From 1.5.2 it starts at 15, and 0 or blank counts as 15.
+* **Glitter** extends the boost from the dice. From 1.5.2 it is due 13 minutes after the dice, or sooner with a shorter **Re-Buff Every**, so the boost is still active.
 * **Time Limit** stops it after the number of **Hours** you set.
 * **Reset Dice and Glitter Timers** clears what the macro remembers.
 
