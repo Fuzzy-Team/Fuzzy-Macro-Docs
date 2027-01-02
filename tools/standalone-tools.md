@@ -33,9 +33,9 @@ In 1.5.1, the tool holds presses while another app is in front. It stops when th
 
 ## Boost Tracker
 
-Shows your boosts in a small window you can keep beside Roblox: Precision, Super Smoothie, Scorching Star, Pop Star, Gummy Star, Focus, Bomb Combo and Balloon Aura, with stack counts where they apply and how long each has been up. It reads the buff bar about once a second, so Roblox has to be in front.
+Shows your boosts in a small window you can keep beside Roblox: Precision, Super Smoothie, Scorching Star, Pop Star, Gummy Star, Focus, Bomb Combo and Balloon Aura, with stack counts where they apply and the time since the tracker first saw each one. It reads the buff bar about once a second, so Roblox has to be in front, unless it runs on the macro's virtual display.
 
-Click **Start**, then **Open Window**. **Always on Top** keeps the window over Roblox, and **Open Full Window** brings the main window back. A count the tracker can't read shows as **x?**, and if it can't read the buff bar it says why.
+Click **Start** while the macro is stopped. Tracking starts and the window opens. **Open Window** opens it again if you close it. **Always on Top** keeps the window over Roblox, but not when it opens in your browser, and **Open Full Window** brings the main window back. A count the tracker can't read shows as **x?**, and if it can't read the buff bar it says why.
 
 It keeps running while the macro does. Open its window before you start the macro. The window stops staying on top during a run so it doesn't cover what the macro reads.
 
