@@ -16,11 +16,12 @@ When you ask for help, send a debug folder. It saves the back-and-forth of askin
 The zip holds:
 
 * your exported profile
-* the recent log lines
-* system info: macOS version, chip (Apple silicon or Intel), Python version, and macro version
+* the recent log lines and the terminal log
+* system info: macOS version, chip (Apple silicon or Intel), Python version, macro version, and the graphics card on Windows
 * your last performance diagnostics result (1.5.0), if you recorded one
+* recent failure recordings in `failures/` (the last 30 seconds of game screenshots, keys and messages before the macro got lost, stuck, died, or failed a planter/hive check)
 
-Webhook links, Discord bot token, and private server links are blanked in the exported profile, so the zip is safe to share.
+Webhook links, Discord bot token, and private server links are blanked in the exported profile. Stream links and webhook links are hidden in the log lines too. The screenshots in `failures/` capture the Roblox window and can show Roblox usernames and in-game chat — check or remove the `failures/` folder inside the zip before sharing if you do not want those visible.
 
 If the macro crashed, also click **Open Log Folder** in the same section and send `errors.log`. It records the crash with its stack trace.
 
