@@ -39,7 +39,7 @@ Enter your **Discord User ID**, then choose events: critical errors, disconnects
 
 ### Sticker Picked Up (after 1.5.1)
 
-Turn on **Sticker Picked Up** to get a message with the name, the field and a screenshot when you pick up a sticker, hive skin, cub or voucher while gathering. It pings you if your Discord User ID is set. It works with **Item Monitor** off.
+Turn on **Sticker Picked Up** to get a message with the name and the field when you pick up a sticker, hive skin, cub or voucher while gathering. With **Send Screenshots** on, it also has a screenshot. It pings you if your Discord User ID is set. It works with **Item Monitor** off.
 
 * It reads the pop-up text, so a very long sticker name can be missed.
 * **Only Send Reports** stops it, like other messages.
