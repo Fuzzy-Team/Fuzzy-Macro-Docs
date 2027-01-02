@@ -72,12 +72,14 @@ Auto mode decides what to plant based on your nectar targets. **Auto Harvest**, 
 
 ### Wax and bonus loot drops
 
-Two options on the **Bonus Loot** page plant the planter and field pairs that drop extra items when their cooldown is up. These go before the other planters and grow fully. They use the planters and fields you allowed.
+Two options on the **Bonus Loot** page plant the planter and field pairs that drop extra items when their cooldown is up. They grow fully and use the planters and fields you allowed.
 
 * **Monthly Waxes**: Caustic and Swirled Wax.
 * **Bonus Loot**: other loot such as Glue, Oil, Blue Extract and Neonberries. From 1.5.0 it also gets a daily Loaded Dice, from a Heat-Treated Planter in Mushroom and a Hydroponic Planter in Blue Flower.
 
 If an option is greyed out with a hint, enable a planter that gives that drop on the **Planters** page. The **Wax from planters** chart on the **Bonus Loot** page shows which planters drop which wax.
+
+**Nectar Targets First** (1.5.2), on by default: these drops wait until every nectar you keep up has reached its target. Turn it off to plant them before the nectar planters, as versions before 1.5.2 did.
 
 **Drop ranking** (1.5.0): add the drops you want and put the most important first. Both options then plant only for the drops on the list. Leave it empty to plant for every drop they cover.
 
