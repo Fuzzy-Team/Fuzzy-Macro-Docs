@@ -6,7 +6,7 @@ description: Find a shared Bee Swarm private server inside Fuzzy Macro, check wh
 
 Server Finder (1.5.2) is under **Tools → Server Finder**. It lists the private servers that players share on Fuzzy Servers. You don't need to sign in to read the list.
 
-The list loads when you open the page, and **Refresh** reads it again. Open a server to see its requirements, rules and notes. **Report on the website** and **Add your server on the website** open Fuzzy Servers in your browser.
+The list loads when you open the page, and **Refresh** reads it again once it's at least a minute old. Open a server to see its requirements, rules and notes. **Report on the website** and **Add your server on the website** open Fuzzy Servers in your browser.
 
 ## Filters
 
@@ -19,7 +19,7 @@ Under **More filters**:
 * **No Supreme Star Amulet Needed** hides servers that ask for an amulet or one of its passives.
 * **Only Ones I Qualify For** appears once your game profile has a sprinkler, amulet, passive or bee count in it.
 
-Full servers are left out of the list.
+Full servers are left out of the list. If one fills up while you have it open, **Join now** changes to **Server full**.
 
 ## Game profile
 
@@ -27,7 +27,7 @@ Click **Game profile** and fill in your hive colour, bees, level, sprinkler, Sup
 
 Once you've added a sprinkler, amulet, passive or bee count, each server gets a label:
 
-* **You qualify**: your profile meets the listed requirements.
+* **You qualify**: your profile meets the gear, hive and bee requirements.
 * **Check**: something can't be checked from your profile, often because you left it blank.
 * **Needs**: your profile falls short.
 
@@ -37,9 +37,9 @@ The labels don't cover rules written in a server's notes, so read those before y
 
 ## Join now
 
-Stop the macro and any running tool, open a server and click **Join now**. Roblox opens into that server. Your saved links don't change, so with **Always Rejoin** on, starting the macro takes you back to your own server.
+Stop the macro and any tool that controls Roblox, open a server and click **Join now**. Roblox opens into that server. Your saved links don't change, so with **Always Rejoin** on, starting the macro takes you back to your own server.
 
-Starting the macro while Roblox is still opening cancels the join. Other tools can't start until the join is done.
+Starting the macro while Roblox is still opening cancels the join. Tools that control Roblox can't start until the join is done.
 
 ## Save a server for rejoining
 
