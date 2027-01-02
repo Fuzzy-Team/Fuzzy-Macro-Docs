@@ -9,7 +9,7 @@ Fuzzy Macro is built on Existance Macro. To switch and keep your settings, see [
 | Area                    | Existance Macro                                     | Fuzzy Macro                                                                               |
 | ----------------------- | --------------------------------------------------- | ----------------------------------------------------------------------------------------- |
 | Operating systems       | macOS only                                          | macOS + Windows                                                                           |
-| Quest support           | Polar Bear, Honey Bee, Bucko Bee, Riley Bee         | Adds Brown Bear, Black Bear, Panda Bear, Science Bear, Mother Bear, Spirit Bear and Onett |
+| Quest support           | Polar Bear, Honey Bee, Bucko Bee, Riley Bee         | Adds Brown Bear, Black Bear, Panda Bear, Science Bear, Mother Bear, Spirit Bear, Onett and Bee Bear |
 | Boss support            | Vicious Bee, Stump Snail, Coconut Crab              | Adds King Beetle and Tunnel Bear                                                          |
 | AI support              | None                                                | AI Gather + AI sprinkler detection                                                        |
 | Gather logic            | Traditional patterns                                | Many patterns and AI token chasing + customizable token priorities                        |

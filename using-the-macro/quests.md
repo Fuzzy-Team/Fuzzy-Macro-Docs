@@ -6,7 +6,7 @@ description: Set up quest givers, quest order, objective gather settings and whi
 
 ## Pick quest givers
 
-Turn them on under **Quests → Quest Givers**: Polar, Brown, Black, Honey Bee, Bucko Bee, Riley Bee, Panda, Science, Mother Bear, Onett and Spirit Bear.
+Turn them on under **Quests → Quest Givers**: Polar, Brown, Black, Honey Bee, Bucko Bee, Riley Bee, Panda, Science, Mother Bear, Onett, Spirit Bear and Bee Bear (1.5.2).
 
 Some need a hive size, read from **Bees** under **Config → Hive & Travel**: Panda 5, Science 10, Onett 30, Spirit 35.
 
@@ -17,6 +17,8 @@ Quests only run in **Normal** and **Quest** modes. See [Macro modes and task ord
 **Do Beesmas Quests** (1.5.1), at the top of **Quest Givers**, is on by default. During Beesmas, the macro also does the Beesmas quests of the quest givers you turn on. Turn it off to do those yourself.
 
 **Only Beesmas Quests**, under it, leaves normal quests alone during Beesmas. Polar Bear's normal quests are still done.
+
+**Bee Bear** (1.5.2) only has Beesmas quests, so they only show up in the app during Beesmas or with **Force Beesmas On**. They also need **Do Beesmas Quests** on. They give ten quests, one after another. Some tasks are left for you, such as buying from their catalog, decorating and using stickers. The macro hands the quest in once you've done those and takes the next one.
 
 While **Do Beesmas Quests** is off, the macro answers No when a bear asks to take items during Beesmas, even with **Give Items to Bears** on. It can't tell which quest is asking.
 
