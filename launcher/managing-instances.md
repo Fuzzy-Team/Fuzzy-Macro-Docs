@@ -41,7 +41,7 @@ The log under each instance can be searched or cut down to **Errors only**. You 
 
 **Health Check** looks at permissions, Roblox, the Python environment, disk space and the macro's files. Press **Copy Report** and paste it into your support message. **Export Debug…** saves a debug folder to attach as well. See [Getting support](../troubleshooting/getting-support.md).
 
-**Repair** has two choices. **Repair Install** puts the version's files back and keeps your profiles and patterns. **Repair Environment** replaces the Python environment in `fuzzy-macro-env`, which every instance and `run_macro` share.
+**Repair** has two choices. **Repair Install** puts the version's files back and keeps your profiles and patterns. **Repair Environment** replaces the Python environment in `fuzzy-macro-env`, which every instance and `run_macro` share. If the download fails, you keep the one you have.
 
 ## Settings
 

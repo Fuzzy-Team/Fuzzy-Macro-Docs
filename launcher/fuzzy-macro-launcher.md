@@ -17,6 +17,6 @@ To get it, follow [How to Install](../getting-started/how-to-install.md).
 | **Remote Access** | Control and watch the macro from your phone or another computer. See [Fuzzy Remote](../remote/fuzzy-remote.md). |
 | **Settings** | Launcher updates, startup, notifications and permissions. See [Settings](managing-instances.md#settings). |
 
-Every instance uses the same Python environment, `fuzzy-macro-env`, which `run_macro` uses too.
+Every instance uses the same Python environment, `fuzzy-macro-env`, which `run_macro` uses too. If the launcher installed that environment, it replaces it after a launcher update when a newer one is out. You can't launch the macro until that finishes. An environment made by the macro's own installer is left alone.
 
 On macOS, you can check or change [permissions](../getting-started/how-to-install.md#allow-permissions-macos) any time from **Settings > Setup > Open Setup**.
