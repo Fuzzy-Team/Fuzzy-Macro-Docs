@@ -1,5 +1,5 @@
 ---
-description: Use Fuzzy AI Gather and BloomsAI, pick token priorities and see what the model detects.
+description: Use Mixed AI, Blue AI, Red AI and BloomsAI, pick token priorities and see what the model detects.
 ---
 
 # AI Gathering
@@ -8,7 +8,23 @@ AI Gathering follows tokens on screen instead of walking a fixed shape.
 
 ## Turn it on
 
-On the **Gather** tab, set **Shape** to **Fuzzy AI Gather**. **Preferred Tokens** appears. Choose the tokens to chase and drag them into priority order.
+On the **Gather** tab, set **Shape** to **Mixed AI**. **Preferred Tokens** appears. Choose the tokens to chase and drag them into priority order.
+
+Before 1.5.2, Mixed AI was called **Fuzzy AI Gather**. If you already used it, your fields, presets and token orders carry over.
+
+## Pick an AI pattern (1.5.2)
+
+| Pattern | Made for | Fields |
+| --- | --- | --- |
+| **Mixed AI** | Any hive | All |
+| **Blue AI** | Blue hives | Blue Flower, Bamboo, Pine Tree, Stump, Clover, Cactus, Mountain Top |
+| **Red AI** | Red hives | Mushroom, Strawberry, Rose, Pepper |
+
+**Shape** only lists Blue AI and Red AI in their own fields. In any other field, the macro runs Mixed AI instead.
+
+* **Mixed AI** collects tokens in your order.
+* **Blue AI** stays under your balloons and takes the tokens near them first. During a Pop Star it pops bubbles until Bubble Bloat reaches **Bubble Bloat to Keep**. That setting is per field and starts at x3. **Off** never walks to bubbles.
+* **Red AI** hits Precise Bee's targets first and picks up tokens in between.
 
 ## Hive colors (1.5.0)
 
@@ -17,6 +33,7 @@ In the token list, pick **All**, **Red**, **Blue** or **White**.
 * Picking a color hides the other colors' tokens and stops the macro collecting them, for every field and sprout. The choice is saved in your profile.
 * Red, Blue and White each keep their own order for each field, starting from a preset. Click the selected color again to restore its preset, then **Save Tokens**.
 * **All** uses the field's normal ranking and labels tokens that only some hive colors use.
+* From 1.5.2, Blue AI saves its own color, which starts on **Blue**. Red AI always uses the red order.
 
 Related tokens, such as the bear morphs, share one row. Hover over its icon to see what's in it.
 
@@ -39,7 +56,7 @@ Under **Config → Display & AI → AI Models**:
 
 If a model is missing, open **Model Downloads** on the same page and press **Download Missing Models**.
 
-**Config → Display & AI → Show AI Detections Over Roblox** (1.5.0) draws what the model sees.
+**Config → Display & AI → Show AI Detections Over Roblox** (1.5.0) draws what the model sees. From 1.5.2, Blue AI also shows balloons, and bubbles while it is popping them.
 
 ## Patterns tied to a field
 

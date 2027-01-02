@@ -179,7 +179,7 @@ Overlapping squares and diamonds that turn the camera. It adds small pushes in t
 
 ## Patterns for certain fields
 
-**Shape** only lists these in the fields they work in. In any other field, the gather uses `e_lol`. From 1.5.0, **Show Disabled Patterns** under **Config → Appearance** lets you use them anywhere.
+**Shape** only lists these in the fields they work in. In any other field, the gather uses `e_lol`, or Mixed AI if you picked Red AI or Blue AI. From 1.5.0, **Show Disabled Patterns** under **Config → Appearance** lets you use them anywhere.
 
 ### PineSkirt
 
@@ -236,10 +236,12 @@ The first three walk to targets they see. With none in view, they circle and loo
 
 These also choose their own path, so there is no picture.
 
-* **Fuzzy AI Gather** walks to the tokens you prefer, then goes back to the sprinkler.
+* **Mixed AI** walks to the tokens you prefer, then goes back to the sprinkler. Before 1.5.2 it was called **Fuzzy AI Gather**.
+* **Blue AI** (1.5.2) stays under your balloons and pops bubbles during a Pop Star.
+* **Red AI** (1.5.2) hits Precise Bee's targets and picks up tokens in between.
 * **BloomsAI** finds blooms, waits for them to pop, then walks around them to collect the petals.
 
-For both, Width lets them go further from the sprinkler. See [AI Gathering](ai-gathering.md).
+Width lets them go further from the sprinkler. See [AI Gathering](ai-gathering.md).
 
 ## Make your own
 

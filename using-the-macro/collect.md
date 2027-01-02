@@ -11,7 +11,7 @@ Each item on the **Collect** tab has its own switch. [The blender](blender-craft
 Wealth Clock, Honey, Blueberry, Strawberry, Coconut, (Free) Royal Jelly, (Free) Ant Pass, (Free) Robo Pass, Treat and Glue dispensers, plus Honey Storm. The macro visits each when its cooldown is up.
 
 * **Buy Ant Pass** spends tickets.
-* **Collect Storm Tokens** gathers the storm's Honey Tokens in Clover with AI Gathering.
+* **Collect Storm Tokens** gathers the storm's Honey Tokens in Clover with Mixed AI.
 * **Use Gumdrops From Hotbar** uses your gumdrop hotbar slot for the glue dispenser instead of searching the inventory.
 * Coconut Crab can spawn at the Coconut Dispenser. Only turn it on if that's safe for you.
 
@@ -42,6 +42,6 @@ These are on the **Seasonal** page: Stockings, Feast, Gingerbread House, Samovar
 Turn on **Field Badges** or **Special Badges**. The macro gathers until the badge tier is done, then claims it. Badges run in their order in the **Tasks** list on the **Home** tab.
 
 * **Gather Until**: **Time**, **Backpack** or **Badge Level**.
-* **Use AI Gathering** means you don't need a pattern for each field.
+* **Use Mixed AI** (**Use AI Gathering** before 1.5.2) means you don't need a pattern for each field.
 * **Keep Badge Menu Open** stops once the tier is ready.
 * **Honey Badge** picks its field from **Hive Color**.
