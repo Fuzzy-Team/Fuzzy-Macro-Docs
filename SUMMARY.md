@@ -63,6 +63,7 @@
 * [Standalone tools](tools/standalone-tools.md)
 * [Auto Gifted Basic Bee](tools/auto-gifted-basic-bee.md)
 * [SSA Roller](tools/ssa-roller.md)
+* [Server Finder](tools/server-finder.md)
 
 ## Launcher
 

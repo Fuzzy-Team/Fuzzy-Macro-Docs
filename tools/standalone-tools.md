@@ -54,6 +54,10 @@ Moves Roblox to another public Bee Swarm server. Sign in to Roblox and stop the 
 
 **Public Servers** lists player counts and ping. Sort it emptiest or fullest first, and press **Refresh** or **Load More**. Roblox only allows a few list requests a minute, so you may have to wait before it loads again.
 
+## Server Finder (1.5.2)
+
+Lists private servers that players share, so you can join one or save it for rejoining. Unlike the other tools, you can browse and save while the macro runs. Only **Join now** needs it stopped. See [Server Finder](server-finder.md).
+
 ## Bond Calculator and Ticket Price Calculator
 
 These are **Bonds** and **Ticket Prices** in the list. They only calculate. They do not control the game, so you can use them any time.
