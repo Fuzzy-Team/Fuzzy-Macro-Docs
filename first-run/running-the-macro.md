@@ -36,6 +36,8 @@ If macOS won't open `run_macro.command`, see [The macro won't open](../troublesh
 
 ## Windows:
 
-Double-click **Fuzzy Macro** on your Desktop, or `run_macro.bat` in the macro folder.
+Double-click **Fuzzy Macro** on your Desktop, or the `run_macro.bat` file in the macro folder, and it should open up a new window. Versions before 1.5.2 also ask for administrator rights, so choose **Yes** there.
+
+If the macro says that Roblox is running as administrator, close Roblox and start the macro again. If you always run Roblox as administrator, right-click `run_macro.bat` and choose **Run as administrator**.
 
 If something goes wrong, see [Troubleshooting and getting support](../troubleshooting/getting-support.md).
