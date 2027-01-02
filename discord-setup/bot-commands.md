@@ -8,17 +8,22 @@ Set up the [Discord bot](discord-bot-setup.md) first.
 
 ## Keep remote control private
 
-By default, a blank command-permission category lets anyone who can use the bot in the server run that category’s commands. For a private server with only you, that may be fine. For any shared server, restrict the categories.
+If you made the Discord bot with your own Discord account, you can use every command without setting anything up. If the bot belongs to a team in the Discord Developer Portal, everyone on that team can too.
 
-1. With Developer Mode still enabled, right-click your Discord user and choose **Copy User ID**.
-2. In **Config → Routes & Permissions → Bot Command Permissions**, paste your user ID into each category you want to protect. Separate multiple user IDs with commas.
-3. At minimum, restrict **Macro Control**, **Task Interrupts**, **Configuration**, **System Actions**, **Profile Access**, and **Streaming**.
+Everyone else is blocked until you add them. The exception is **Public Info** (`/help` and `/ping`): while it is blank, anyone who can use the bot can run those two.
 
-The permission categories are designed around risk: observation commands include `/status` and `/screenshot`; control and configuration categories can start, stop, rejoin, or change macro settings. Public Info (`/help`, `/ping`), Observation, and Reports are the low-risk categories.
+To let someone else use a category:
 
-{% hint style="warning" %}
-A category you leave blank is open to everyone who can use the bot.
+1. With Developer Mode still enabled, right-click their Discord name and choose **Copy User ID**.
+2. In **Config → Routes & Permissions → Bot Command Permissions**, paste the ID into each category they should have. Separate multiple user IDs with commas.
+
+Observation commands include `/status` and `/screenshot`. **Macro Control**, **Task Interrupts**, **Configuration**, **System Actions**, **Profile Access**, and **Streaming** can start, stop or change your macro, or show your screen, so only add people you trust.
+
+{% hint style="info" %}
+If the bot tells you that you can't use a command, its reply shows your user ID and the category to add it to. This happens when the bot was made with a different Discord account.
 {% endhint %}
+
+These lists also apply to `fuzz!` commands and to the buttons on stop alerts.
 
 ## Slash or prefix commands
 
