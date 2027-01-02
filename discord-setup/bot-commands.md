@@ -47,13 +47,13 @@ From 1.5.1, the alerts that say the macro has stopped have two buttons if you us
 
 ### Control the macro with buttons
 
-`/panel` posts a message with **Start**, **Pause**, **Resume**, **Stop**, **Skip task**, **Rejoin**, **Screenshot** and **Refresh** buttons, and shows what the macro is doing. Pin it to keep it at hand. Its buttons keep working after the bot restarts. Each button needs the same permission as its command. It needs slash commands: with prefix commands you only get the status.
+`/panel` posts a message with **Start**, **Pause**, **Resume**, **Stop**, **Skip task**, **Rejoin**, **Screenshot** and **Refresh** buttons, and shows what the macro is doing. Pin it to keep it at hand. Its buttons keep working after the bot restarts. Each button needs the same permission as its command, and **Refresh** needs **Observation**. It needs slash commands: with prefix commands you only get the status.
 
 ### Run a task or gather now
 
-* `/runtask <task>` leaves the current task and runs one task right away, even if it is turned off. It covers collectibles, boosters, bugs, bosses and the Ant Challenge. A bug or boss that hasn't respawned yet is refused, with the time it should be back.
+* `/runtask <task>` leaves the current task and runs one task right away, even if it is turned off. It covers collectibles, boosters, bugs, bosses and the Ant Challenge, but not Honey Wreath. Beesmas collectibles only run during Beesmas, or with **Force Beesmas On**. A bug or boss that hasn't respawned yet is refused, with the time it should be back.
 * `/gather <field> [minutes]` gathers in any field, for up to 180 minutes or `infinite`. Without minutes it gathers once with the field's own settings. `/skip` or a new `/gather` ends it. `infinite` keeps repeating the field's own gather and still converts, but the other tasks in the list wait until you end it.
-* `/cooldownreset <item>` clears a saved cooldown, so the macro tries that item again.
+* `/cooldownreset <item>` clears the macro's own timer for that item, so it tries again. The game's cooldown and the wait between field boosters still apply.
 
 If the game disconnects during a request, the macro goes back to its normal tasks. `/runtask` and `/gather` don't work in Alt mode or while the macro hops servers. All three need the **Task Interrupts** permission.
 
@@ -63,7 +63,7 @@ If the game disconnects during a request, the macro goes back to its normal task
 
 ### Switch profiles
 
-`/swapprofile` works while the macro is stopped. It refuses a profile that has no Discord bot set up, or one where you don't have the **Profile Access** permission, because you couldn't switch back from Discord.
+`/swapprofile` works while the macro is stopped. It refuses a profile that has no Discord bot set up, because you couldn't switch back from Discord. The bot's owner can switch to any other profile. Everyone else has to be listed under **Profile Access** in the profile they switch to.
 
 ### See who is in your server
 
