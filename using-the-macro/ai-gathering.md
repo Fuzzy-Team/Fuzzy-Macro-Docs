@@ -1,5 +1,5 @@
 ---
-description: Use Mixed AI, Blue AI, Red AI and BloomsAI, pick token priorities and see what the model detects.
+description: Use Mixed AI, Blue AI, Red AI, White AI and BloomsAI, pick token priorities and see what the model detects.
 ---
 
 # AI Gathering
@@ -19,12 +19,14 @@ Before 1.5.2, Mixed AI was called **Fuzzy AI Gather**. If you already used it, y
 | **Mixed AI** | Any hive | All |
 | **Blue AI** | Blue hives | Blue Flower, Bamboo, Pine Tree, Stump, Clover, Cactus, Mountain Top |
 | **Red AI** | Red hives | Mushroom, Strawberry, Rose, Pepper |
+| **White AI** | White hives | Sunflower, Dandelion, Spider, Pineapple, Pumpkin, Coconut |
 
-**Shape** only lists Blue AI and Red AI in their own fields. In any other field, the macro runs Mixed AI instead.
+**Shape** only lists Blue AI, Red AI and White AI in their own fields. In any other field, the macro runs Mixed AI instead.
 
 * **Mixed AI** collects tokens in your order.
 * **Blue AI** stays under your balloons and takes the tokens near them first. During a Pop Star it pops bubbles until Bubble Bloat reaches **Bubble Bloat to Keep**. That setting is per field and starts at x3. **Off** never walks to bubbles.
 * **Red AI** hits Precise Bee's targets first and picks up tokens in between.
+* **White AI** plays the targets like Red AI, but ignores Scorching Star. After it takes a Triangulate token near a mark, it walks across the mark so the triangle covers it. Gummy Bee's Glob and Gumdrop Barrage come right after the targets in its starting token order.
 
 ## Hive colors (1.5.0)
 
@@ -33,7 +35,7 @@ In the token list, pick **All**, **Red**, **Blue** or **White**.
 * Picking a color hides the other colors' tokens and stops the macro collecting them, for every field and sprout. The choice is saved in your profile.
 * Red, Blue and White each keep their own order for each field, starting from a preset. Click the selected color again to restore its preset, then **Save Tokens**.
 * **All** uses the field's normal ranking and labels tokens that only some hive colors use.
-* From 1.5.2, Blue AI saves its own color, which starts on **Blue**. Red AI always uses the red order.
+* From 1.5.2, Blue AI saves its own color, which starts on **Blue**. Red AI always uses the red order, and White AI the white one.
 
 Related tokens, such as the bear morphs, share one row. Hover over its icon to see what's in it.
 
