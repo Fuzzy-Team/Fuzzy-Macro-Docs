@@ -46,10 +46,6 @@ From 1.5.1, the alerts that say the macro has stopped have two buttons if you us
 
 ### See who is in your server
 
-`/players` (`fuzz!players` with prefix commands) sends a picture of the People page in Roblox's menu, so you can see who is in your server while you're away. It needs the Observation permission, and Roblox has to be open.
+`/players` (`fuzz!players`) presses Esc to capture Roblox's People page while Roblox is open, and sends nothing if the menu is already open on another page.
 
-The macro opens the menu with Esc, takes the picture and closes the menu again. If the menu is already open on another page, it sends no picture.
-
-* **While the macro is running:** the picture arrives between tasks or gather patterns, which can take a few minutes. If the macro is stopped or paused first, the bot tells you, and you can use the command again.
-* **While it is stopped or paused:** the picture arrives right away, and Roblox is brought to the front.
-* **With the virtual display on:** the command only works while the macro is running.
+While the macro is running, it waits for a gap between tasks or gather patterns. When stopped or paused, it answers right away, except with the virtual display on, where it works only while running.

@@ -9,13 +9,12 @@ Fuzzy Macro is built on Existance Macro. To switch and keep your settings, see [
 | Area                    | Existance Macro                                     | Fuzzy Macro                                                                               |
 | ----------------------- | --------------------------------------------------- | ----------------------------------------------------------------------------------------- |
 | Operating systems       | macOS only                                          | macOS + Windows                                                                           |
-| Quest support           | Polar Bear, Honey Bee, Bucko Bee, Riley Bee         | Adds Brown Bear, Black Bear, Panda Bear, Science Bear, Mother Bear, Spirit Bear and Onett |
+| Quest support           | Polar Bear, Honey Bee, Bucko Bee, Riley Bee         | Adds Brown Bear, Black Bear, Panda Bear, Science Bear, Mother Bear, Spirit Bear, Onett and Bee Bear |
 | Boss support            | Vicious Bee, Stump Snail, Coconut Crab              | Adds King Beetle and Tunnel Bear                                                          |
 | AI support              | None                                                | AI Gather + AI sprinkler detection                                                        |
 | Gather logic            | Traditional patterns                                | Many patterns and AI token chasing + customizable token priorities                        |
 | Theme system            | None                                                | Multiple bee based themes + a Custom theme with six colors                                |
-| Update channels         | Main and experimental branches                      | Stable + Beta channels + commit-hash updates                                              |
-| Update UI               | One-click updater                                   | Visible update progress + frontend update detection                                       |
+| Updates                 | Main and experimental branches, one-click updater   | Stable + Beta channels, commit-hash updates, visible progress, frontend update detection  |
 | Auto planter system     | Auto planters with nectar priorities                | Auto Planters V2 with degradation tracking + nectar upkeep                                |
 | Import/export systems   | None                                                | You can import/export Gather settings, planter settings, pattern imports                  |
 | Scheduler systems       | Simple scheduled rejoins                            | Advanced scheduled rejoins + timed macro stop                                             |
@@ -24,9 +23,8 @@ Fuzzy Macro is built on Existance Macro. To switch and keep your settings, see [
 | Rich presence           | None                                                | Discord Rich Presence support                                                             |
 | Hotbar systems          | Minimal                                             | Hotbar Buff tool + redesigned hotbar UI                                                   |
 | Task management         | Simple task flow                                    | Priority queue + drag-and-drop ordering + task rules + Boost/Resources modes              |
-| Debug tooling           | Minimal                                             | Debug export tools + richer diagnostics                                                   |
+| Diagnostics and logging | Minimal debug tooling and basic logs                | Debug export, crash diagnostics, signal logging, quieter logs                             |
 | Installation system     | Older/manual flow                                   | Simplified installer + migration scripts                                                  |
-| Error reporting         | Basic                                               | Crash diagnostics + signal logging                                                        |
 | Scaling support         | Basic (Doesn't work on a lot of screen resolutions) | Reworked resolution/scaling handling                                                      |
 | Pattern systems         | Standard field patterns                             | Hive Hub Support + many new patterns + **AI gather**                                      |
 | Memory Match support    | Basic                                               | Rewritten logic with smarter tile tracking                                                |
@@ -36,9 +34,5 @@ Fuzzy Macro is built on Existance Macro. To switch and keep your settings, see [
 | Display handling        | No virtual display                                  | Optional virtual display (1920x1080, 1600x900 or 1366x768)                                |
 | Blender support         | 3 slots                                             | Reorderable craft queue with up to 20 slots                                               |
 | Anti-stuck systems      | Minimal                                             | Max convert timers + retry systems                                                        |
-| Logging systems         | Basic                                               | Better diagnostics + quieter logging                                                      |
-| Beta infrastructure     | Experimental branch                                 | Dedicated beta update/testing system                                                      |
 | Reports                 | Hourly report images                                | Hourly and session reports + an interactive report with statistics                        |
 | Ongoing development     | No commits since October 2025                       | Active development                                                                        |
-
-Updated as of Fuzzy Macro version 1.5.0.

@@ -8,15 +8,7 @@ The macro includes an automatic AHK-to-Python converter for Natro Macro patterns
 
 ## Automatic Conversion
 
-Place `.ahk` pattern files in `settings/patterns/`. On macro startup:
-
-```python
-# Macro automatically converts .ahk files to .py
-ahkPatterns = [x for x in os.listdir(patterns_dir) if ".ahk" in x]
-for pattern in ahkPatterns: 
-    python = ahkPatternToPython(ahk)
-    # Saves as .py file with same name
-```
+Place `.ahk` pattern files in `settings/patterns/`. The macro converts `.ahk` files to `.py` on startup.
 
 You can also use **Import Patterns** on the Gather tab and pick `.py` or `.ahk` files. An `.ahk` file is converted right away, so you see an error immediately if it cannot be converted. At startup the macro only converts `.ahk` files that changed since the last conversion.
 
@@ -85,7 +77,7 @@ self.keyboard.walk(tclrkey, 1.5)
 | `reps`        | `width`       |
 | `a_index`     | `i`           |
 | `&&`          | `and`         |
-| \`            |               |
+| `\|\|`        | `or`          |
 | `;` (comment) | `#` (comment) |
 | `:=`          | `=`           |
 | `sqrt`        | `math.sqrt`   |
@@ -117,18 +109,7 @@ Loop %reps%
 }
 ```
 
-**After (Python):**
-
-```python
-# Simple zigzag pattern
-for i in range(width):
-    self.keyboard.walk("w", 0.5)
-    self.keyboard.walk("a", 0.2)
-    self.keyboard.walk("s", 0.5)
-    self.keyboard.walk("a", 0.2)
-```
-
-**Better (Python with proper keys):**
+**After (Python with proper keys):**
 
 ```python
 # Simple zigzag pattern (respects inversions)

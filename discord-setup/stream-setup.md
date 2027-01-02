@@ -47,6 +47,17 @@ With Discord Bot mode, you can also use `/stream enable`, `/stream disable`, `/s
 
 The **Pin Stream URL in Discord** setting requires **Use Both** delivery mode: a webhook posts the stream message and the bot pins it. Configure both the bot and webhook guides before enabling this option.
 
+## Stream quality and performance
+
+With **Enable Stream** turned on, four settings control CPU, battery and bandwidth use. Changes apply while the stream is running.
+
+* **Frame Rate (FPS)**: caps frames per second (default `15`).
+* **Max Width**: caps stream width in pixels on high-resolution displays (default `1280`).
+* **Resolution Scale**: scales the screen before **Max Width** applies (default `75%`).
+* **JPEG Quality**: sets image compression (default `Medium`).
+
+Quality and resolution may drop temporarily if your device falls behind the target frame rate. Capture runs only while a viewer has the stream page open.
+
 ## Safety notes
 
 Anyone with the stream link can view the shared screen. Keep it private, avoid sharing it publicly, and disable the stream when you no longer need it.

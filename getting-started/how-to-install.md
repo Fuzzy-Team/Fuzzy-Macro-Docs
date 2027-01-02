@@ -8,6 +8,10 @@ Coming from Existance Macro on macOS? Follow [Migrating from Existance Macro](mi
 
 You install the Fuzzy Macro Launcher first, then use it to install Fuzzy Macro. If you'd rather use a terminal, see the [command-line installer](command-line-installer.md).
 
+## Video tutorial
+
+{% embed url="https://youtu.be/YpfYIJvlgYo" %}
+
 ## Requirements
 
 macOS 13 or newer on Apple silicon, macOS 10.12 or newer on Intel, or Windows 10 or newer.
@@ -20,7 +24,7 @@ macOS 13 or newer on Apple silicon, macOS 10.12 or newer on Intel, or Windows 10
 4. Open Fuzzy Macro Launcher.
 
 {% hint style="info" %}
-Windows Defender may flag the launcher as a trojan and remove it. Microsoft checked version 0.9.2 and confirmed it was a false alarm. If it happens, [update Defender and download the launcher again](../troubleshooting/install-errors.md#windows-defender-flags-the-launcher-as-a-trojan). This is a different message from the SmartScreen warning.
+Windows Defender may flag the launcher as a trojan and remove it. This isn't the SmartScreen warning. [How to fix it](../troubleshooting/install-errors.md#windows-defender-flags-the-launcher-as-a-trojan).
 {% endhint %}
 
 You don't need the `.zip` files on that page. The launcher uses them to update itself.
@@ -71,6 +75,8 @@ Fuzzy Macro 1.4.0 and older can't press keys or click on macOS 27.3 and later. U
 
 The launcher keeps each copy of Fuzzy Macro as an instance. It looks for copies already on your computer and lists them under **Instances**. If yours is there, select it and press **Launch**. Otherwise, make a new one.
 
+If it doesn't find a copy during first-time setup, the launcher asks **Install Fuzzy Macro?** On a Mac this comes after the permissions screen. Press **Install** and continue from step 2 below, or press **Not Now** to do it later. This isn't in launcher 0.10.0 or older.
+
 ![No instances yet, with the New Instance button](../.gitbook/assets/launcher/no-instances.png)
 
 1. Press **New Instance**.
@@ -85,5 +91,5 @@ Have a Fuzzy Macro folder the launcher didn't find? Press **+** and choose **Add
 ## Next steps
 
 {% hint style="success" %}
-After installing, go through **Computer and Roblox Setup**, starting with [Display Settings](../setup/display-settings.md), then **First Run**, starting with [Important settings](../first-run/important-settings.md). **You can skip these if you have used Existance Macro previously.**
+After installing, go through **Computer and Roblox Setup**, starting with [Display Settings](../setup/display-settings.md), then **First Run**, starting with [Important settings](../first-run/important-settings.md).
 {% endhint %}

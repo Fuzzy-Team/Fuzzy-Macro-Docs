@@ -14,69 +14,9 @@ Paths are navigation scripts that move your character from one location to anoth
 * Any location → Quest givers
 * Vicious Bee travel and combat
 
-Paths are stored as Python scripts (`.py`) or macOS Automator workflows (`.workflow`) in subdirectories under the `paths/` folder.
+Paths are stored as Python scripts (`.py`) in subfolders under `paths/`. On macOS, a same-named `.workflow` file runs *instead of* the `.py` file.
 
-## Path Types & Directory Structure
-
-```
-paths/
-├── boss/                # Boss and challenge routes (ant_challenge, king_beetle, tunnel_bear)
-│
-├── cannon_to_field/     # From the red cannon to field center
-│   ├── sunflower.py
-│   ├── dandelion.py
-│   ├── mushroom.py
-│   └── ... 
-│
-├── ramp_to_field/       # From the hive ramp to a field, used by Walk to Fields
-│   └── ...
-│
-├── collect/             # Navigation to dispensers and collectibles
-│   ├── wealth_clock.py
-│   ├── blueberry_dispenser.py
-│   ├── glue_dispenser.py
-│   ├── blender.py
-│   └── ... 
-│
-├── field_to_hive/       # Return paths from fields
-│   └── ... 
-│
-├── field_to_hive_fast/  # Shorter return paths, used by Faster Walk Home
-│   └── ...
-│
-├── field_to_field/      # Straight walks between fields after placing a planter
-│   └── <from field>/<to field>.py
-│
-├── planter_to_center/   # From a planter spot to the center of its field
-│   └── ...
-│
-├── mob_runs/            # Inter-field navigation during mob runs
-│   ├── clover.py
-│   ├── spider.py
-│   └── ...
-│
-├── planters/            # Planter placement locations
-│   └── ...
-│
-├── quests/              # Quest giver navigation
-│   ├── polar bear.py
-│   ├── bucko bee.py
-│   ├── riley bee.py
-│   └── ...
-│
-└── vic/                 # Vicious Bee hunt paths
-    ├── travel/          # Walks between the Stinger Hunt fields
-    │   ├── cactus_to_rose.py
-    │   ├── edge_to_spider.py
-    │   └── ...
-    └── kill_vic/        # Combat paths for each field
-        ├── pepper.py
-        ├── rose.py
-        ├── cactus.py
-        └── ...
-```
-
-### Path Type Details
+## Path Types
 
 | Path Type             | Purpose                                      | Execution Context              |
 | --------------------- | -------------------------------------------- | ------------------------------ |
@@ -85,13 +25,11 @@ paths/
 | **collect**           | Walk to dispensers/collectibles              | Usually after `cannon()`. The Honey Dispenser and Gingerbread House start at the hive |
 | **field\_to\_hive**   | Return from field to hive                    |                                |
 | **field\_to\_hive\_fast** | Shorter return from field to hive       | When Faster Walk Home is on and a file exists for the field |
-| **field\_to\_field**  | Walk from one field's center to another      | Turned off in the macro for now. Starts facing north at the center of the first field |
-| **planter\_to\_center** | Walk from a planter spot to its field center | Before a field\_to\_field path |
 | **boss**              | Boss and challenge routes                    | During King Beetle, Tunnel Bear and Ant Challenge |
 | **mob\_runs**         | Move between areas during mob combat         | After killing mob in field     |
 | **planters**          | Position for planter placement               | During planter cycles          |
 | **quests**            | Navigate to quest givers                     | Usually after `cannon()`. Mother Bear starts at the hive |
-| **vic/travel**        | Walk between the Stinger Hunt fields         | During Stinger Hunt            |
+| **vic/travel**        | Walk between the Stinger Hunt fields (`<from>_to_<to>.py`) | During Stinger Hunt |
 | **vic/kill\_vic**     | Fight Vicious Bee once it is found           | During Vicious Bee combat      |
 
 `cannon()` walks from the hive to the red cannon and stops when its E prompt shows. It doesn't fire it, so a path that starts there has to press E itself.
@@ -160,20 +98,8 @@ self.keyboard.multiWalk(["s", "d"], 2.0)  # Walk diagonally backward-right
 
 # Press key once
 self.keyboard.press(key)
-# Examples:
-self.keyboard.press(".")          # Rotate camera right
-self.keyboard.press("space")      # Jump
-```
-
-**Camera Control**
-
-```python
-self.keyboard.press(",")          # Rotate left
-self.keyboard.press(".")          # Rotate right
-self.keyboard.press("pageup")     # Rotate up
-self.keyboard.press("pagedown")   # Rotate down
-self.keyboard.press("i")          # Zoom in
-self.keyboard.press("o")          # Zoom out
+# Common keys: "," / "." (rotate left/right), "pageup" / "pagedown" (up/down),
+# "i" / "o" (zoom in/out), "space" (jump)
 ```
 
 **Timing & Sleeps**
