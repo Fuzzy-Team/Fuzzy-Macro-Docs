@@ -45,11 +45,11 @@ With Discord Bot mode, you can also use `/stream enable`, `/stream disable`, `/s
 
 ## Showing AI detections
 
-Turn on **Show AI Detections on Stream** to see what the AI sees. While Fuzzy AI Gather or Blooms AI is gathering, the stream shows a box around each token it detects, its current target and your sprinkler. It works even if **Show AI Detections Over Roblox** is off, and applies from the next gather.
+Turn on **Show AI Detections on Stream** to see what the AI sees. While an AI pattern is gathering, the stream shows a box around each thing it detects, including your sprinkler, and marks its current target. Red AI doesn't mark a target. It works even if **Show AI Detections Over Roblox** is off, and applies from the next gather.
 
 ## Pinning the stream link
 
-The **Pin Stream URL in Discord** setting requires **Use Both** delivery mode: a webhook posts the stream message and the bot pins it. Configure both the bot and webhook guides before enabling this option.
+**Pin Stream URL in Discord** works with the **Use Discord Bot** and **Use Both** delivery modes. The bot has to be able to read messages and pin them in that channel.
 
 ## Safety notes
 
