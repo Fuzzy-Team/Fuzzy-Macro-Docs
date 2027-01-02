@@ -69,7 +69,7 @@ Further down is buff uptime. Click a buff to show or hide it, and hover over a p
 
 Drag across a graph to zoom, and use the arrow keys to move the readout. **Export CSV** and **Export JSON** download the data.
 
-**Compare** overlays up to five past sessions or hours on the same graphs, or shows them side by side. The dashboard keeps your last 10 sessions.
+**Compare** overlays up to five sessions or hours on the same graphs, or shows two side by side. Fuzzy Macro keeps your last 10 sessions and 24 hours by default. To keep more, change **Past Sessions to Keep** and **Past Hours to Keep** in **Config → Reports**. 0 keeps them all.
 
 ![Comparing two sessions](../.gitbook/assets/remote/reports-compare.png)
 

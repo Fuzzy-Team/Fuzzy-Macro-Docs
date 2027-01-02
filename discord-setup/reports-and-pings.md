@@ -18,7 +18,7 @@ The settings below are on the **Setup & Messages**, **Reports** and **Pings & So
 
 ## Reports
 
-**Buff Uptime Options** picks the buffs to track. **Side Buff Options** picks up to 5 for the side card. **Card Report Layout** (1.5.0) gives the first 9 buffs their own graphs. For live reports in a browser, see [Fuzzy Remote](../remote/using-the-dashboard.md). To work out what a report is telling you, see [Reading hourly reports](../guides/reading-hourly-reports.md).
+**Buff Uptime Options** picks the buffs to track. **Side Buff Options** picks up to 5 for the side card. **Card Report Layout** (1.5.0) gives the first 9 buffs their own graphs. **Past Sessions to Keep** and **Past Hours to Keep** set how many finished reports stay in the interactive report. 0 keeps them all. All profiles share these reports, so the profile that keeps the most decides. For live reports in a browser, see [Fuzzy Remote](../remote/using-the-dashboard.md). To work out what a report is telling you, see [Reading hourly reports](../guides/reading-hourly-reports.md).
 
 ## Statistics (1.5.0)
 
