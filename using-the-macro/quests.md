@@ -18,7 +18,7 @@ Quests only run in **Normal** and **Quest** modes. See [Macro modes and task ord
 
 **Only Beesmas Quests**, under it, leaves normal quests alone during Beesmas. Polar Bear's normal quests are still done.
 
-**Bee Bear** (1.5.2) only has Beesmas quests, so they need **Do Beesmas Quests** on and are skipped outside Beesmas. They give ten quests, one after another. Some tasks are left for you, such as buying from their catalog, decorating and using stickers. The macro hands the quest in once you've done those and takes the next one.
+**Bee Bear** (1.5.2) only has Beesmas quests, so they only show up in the app during Beesmas or with **Force Beesmas On**. They also need **Do Beesmas Quests** on. They give ten quests, one after another. Some tasks are left for you, such as buying from their catalog, decorating and using stickers. The macro hands the quest in once you've done those and takes the next one.
 
 While **Do Beesmas Quests** is off, the macro answers No when a bear asks to take items during Beesmas, even with **Give Items to Bears** on. It can't tell which quest is asking.
 
