@@ -4,7 +4,7 @@ description: Fuzzy Macro's standalone tools, including the auto clicker, what ea
 
 # Standalone tools
 
-The **Tools** tab holds small tools that run on their own. Stop the main macro before you use one, and stop the tool before you start the macro. The macro stop keybind (F3 by default) stops them. Alarms are the exception and run with or without the macro.
+The **Tools** tab holds small tools that run on their own. Stop the main macro before you use one, and stop the tool before you start the macro. The macro stop keybind (F3 by default) stops them. Alarms and the Boost Tracker are the exceptions and run with or without the macro.
 
 Keybinds for starting tools are under **Config → Keybinds & Mini Window**: **Start Hotbar Buff**, **Start Auto Clicker** and **Start Gifted Basic Bee**. Click a box and press the keys you want. Backspace or Delete clears it while recording.
 
@@ -30,6 +30,14 @@ Presses hotbar slots on a timer while you play. For each slot from 1 to 7:
 Click **Start** or press F4. Each enabled slot shows its countdown or whether it's waiting for buffs. Roblox may ignore a press while an item is on cooldown.
 
 Presses hold while another app is in front, and the tool stops when the macro starts. Press F2 before clicking into chat: it freezes the timers, while switching apps or opening chat lets them count down. If you opened chat with `/`, press Enter or Escape in Roblox to resume. Change these keybinds under **Config → Keybinds & Mini Window**.
+
+## Boost Tracker
+
+Shows your boosts in a small window you can keep beside Roblox: Precision, Super Smoothie, Scorching Star, Pop Star, Gummy Star, Focus, Bomb Combo and Balloon Aura, with stack counts where they apply and the time since the tracker first saw each one. It reads the buff bar about once a second, so Roblox has to be in front, unless it runs on the macro's virtual display.
+
+Click **Start** while the macro is stopped. Tracking starts and the window opens. **Open Window** opens it again if you close it. **Always on Top** keeps the window over Roblox, but not when it opens in your browser, and **Open Full Window** brings the main window back. A count the tracker can't read shows as **x?**, and if it can't read the buff bar it says why.
+
+It keeps running while the macro does. Open its window before you start the macro. The window stops staying on top during a run so it doesn't cover what the macro reads.
 
 ## Alarms (1.5.0)
 
