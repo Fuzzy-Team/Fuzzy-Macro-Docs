@@ -4,6 +4,8 @@ description: Reinstall Fuzzy Macro without losing your profiles, patterns or dat
 
 # Reinstall macro
 
+If your version has the [Testing Library](../using-the-macro/updates.md#if-fuzzy-wont-open), try **Disable All Tests** or **Restore Last Working Version** first. Both work even when the macro won’t open. The commit and version controls below are for older installations.
+
 ## Fuzzy Macro Launcher (recommended)
 
 If you use the [Fuzzy Macro Launcher](../launcher/fuzzy-macro-launcher.md), select your instance and open its **...** menu:

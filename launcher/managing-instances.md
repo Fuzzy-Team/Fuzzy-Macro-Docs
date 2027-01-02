@@ -10,14 +10,15 @@ Press **New Instance** to install a version of Fuzzy Macro. Turn on **Include be
 
 ## Run and manage an instance
 
-Pick an instance on the left to see its version, a **Launch** button and its log. Use **Change Version** to switch to another release.
+Pick an instance on the left to see its version, a **Launch** button and its log. For versions with the [Testing Library](../using-the-macro/updates.md), **Updates & Support** opens the macro’s channel choices. Use **Testing Library** to turn individual tests on or off.
 
 The **...** menu has everything else:
 
 - **Open Folder**, **Health Check** and **Run History**
 - **Schedule**, to run the macro at set times
 - **Copy Start Link**
-- **Change Version**, **Update from a Commit** and **Go Back** to the version you had before
+- **Disable All Tests** and **Restore Last Working Version** on versions with the Testing Library
+- **Change Version**, **Update from a Commit** and **Go Back** on older versions
 - **Repair**, **Duplicate**, **Back Up** and **Rename**
 - **Remove**, which stops listing the instance and leaves its folder, or **Delete**, which moves its files to the Trash
 
@@ -26,12 +27,12 @@ Only one instance can run at a time.
 ![An instance with its ... menu open](../.gitbook/assets/launcher/instance-menu.png)
 
 {% hint style="info" %}
-**Update from a Commit** installs an unreleased build from GitHub. Commits aren't releases, so they can be unfinished. Your profiles and patterns are kept.
+Close the macro and turn off **Keep Running** before recovery. **Disable All Tests** keeps your settings. **Restore Last Working Version** also restores the profiles and patterns from before your last change.
 {% endhint %}
 
 ## Schedule
 
-**Schedule** starts Fuzzy Macro at one time and closes it at another, every day. The launcher has to be open, so turn on **Open at startup** and **Stay open in the background** if you rely on it. **Update before starting** installs the newest version first. If that fails, it starts the one you have.
+**Schedule** starts Fuzzy Macro at one time and closes it at another, every day. The launcher has to be open, so turn on **Open at startup** and **Stay open in the background** if you rely on it. On older versions, **Update before starting** installs the newest version first. If that fails, it starts the one you have.
 
 **Copy Start Link** gives you a link that launches the instance. Open it from Shortcuts, Terminal or a Stream Deck.
 
@@ -41,7 +42,7 @@ The log under each instance can be searched or cut down to **Errors only**. You 
 
 **Health Check** looks at permissions, Roblox, the Python environment, disk space and the macro's files. Press **Copy Report** and paste it into your support message. **Export Debug…** saves a debug folder to attach as well. See [Getting support](../troubleshooting/getting-support.md).
 
-**Repair** has two choices. **Repair Install** puts the version's files back and keeps your profiles and patterns. **Repair Environment** replaces the Python environment in `fuzzy-macro-env`, which every instance and `run_macro` share.
+On versions with the Testing Library, use recovery to undo an update. **Repair Install** is reserved for older installations or the first upgrade. **Repair Install** puts the version's files back and keeps your profiles and patterns. **Repair Environment** replaces the Python environment in `fuzzy-macro-env`, which every instance and `run_macro` share.
 
 ## Settings
 
